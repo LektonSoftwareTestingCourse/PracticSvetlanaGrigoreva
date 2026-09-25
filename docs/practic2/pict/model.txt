@@ -1,0 +1,12 @@
+card_status: ACTIVE, INACTIVE, BLOCKED, EXPIRED
+amount_vs_daily: below, equal, above
+amount_vs_monthly: below, equal, above
+amount_vs_balance: below, equal, above
+expiry: valid, current_month, expired
+terminal_type: POS, ATM, ECOM
+mcc: grocery, restaurant, electronics, travel
+
+# Р”Р»СЏ РЅРµР°РєС‚РёРІРЅРѕР№ РєР°СЂС‚С‹ РїСЂРѕРІРµСЂРєРё РґРµРЅРµР¶РЅС‹С… РѕРіСЂР°РЅРёС‡РµРЅРёР№ РЅРµ РІС‹РїРѕР»РЅСЏСЋС‚СЃСЏ.
+IF [card_status] <> "ACTIVE" THEN [amount_vs_daily] = "below" AND [amount_vs_monthly] = "below" AND [amount_vs_balance] = "below";
+# Р•СЃР»Рё СЃСЂРѕРє РёСЃС‚С‘Рє, РґРѕ РїСЂРѕРІРµСЂРєРё Р±Р°Р»Р°РЅСЃР° Р°Р»РіРѕСЂРёС‚Рј РЅРµ РґРѕС…РѕРґРёС‚.
+IF [expiry] = "expired" THEN [amount_vs_balance] = "below";

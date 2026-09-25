@@ -1,0 +1,14 @@
+operation: create, get, update, delete
+pan: valid, invalid_luhn, invalid_length, not_found
+expiry_format: valid_MMYY, invalid_month, invalid_length
+status: ACTIVE, INACTIVE, BLOCKED, EXPIRED
+daily_limit: positive, zero, negative
+monthly_limit: greater_than_daily, equal_daily, less_than_daily
+balance: positive, zero, negative
+
+# PAN РїРµСЂРµРґР°С‘С‚СЃСЏ РєР»РёРµРЅС‚РѕРј С‚РѕР»СЊРєРѕ РґР»СЏ РѕРїРµСЂР°С†РёР№ РЅР°Рґ СЃСѓС‰РµСЃС‚РІСѓСЋС‰РµР№ РєР°СЂС‚РѕР№.
+IF [operation] = "create" THEN [pan] = "valid" AND [status] = "ACTIVE";
+# РџСЂРё С‡С‚РµРЅРёРё Рё СѓРґР°Р»РµРЅРёРё С‚РµР»Рѕ СЃ Р»РёРјРёС‚Р°РјРё Рё Р±Р°Р»Р°РЅСЃРѕРј РЅРµ РёСЃРїРѕР»СЊР·СѓРµС‚СЃСЏ.
+IF [operation] IN {"get", "delete"} THEN [daily_limit] = "positive" AND [monthly_limit] = "greater_than_daily" AND [balance] = "positive";
+# РЎСЂРѕРє РґРµР№СЃС‚РІРёСЏ РіРµРЅРµСЂРёСЂСѓРµС‚СЃСЏ СЃРµСЂРІРµСЂРѕРј РїСЂРё СЃРѕР·РґР°РЅРёРё РєР°СЂС‚С‹.
+IF [operation] = "create" THEN [expiry_format] = "valid_MMYY";
