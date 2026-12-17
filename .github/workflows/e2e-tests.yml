@@ -1,13 +1,16 @@
-name: Practice 7 E2E
+name: E2E tests
 
 on:
   push:
-    branches: [lab7]
+    branches: [lab7, lab8]
   workflow_dispatch:
 
 jobs:
   e2e-tests:
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      actions: read
     steps:
       - uses: actions/checkout@v6
       - uses: actions/setup-java@v5
@@ -34,6 +37,12 @@ jobs:
         run: >
           mvn -B -ntp -f services/pom.xml -pl e2e-tests -am test
           -Dtest=Practice7E2eTest -Dsurefire.failIfNoSpecifiedTests=false -DskipE2eTests=false
+
+      - name: Publish Allure report
+        if: always()
+        uses: ./.github/actions/allure
+        with:
+          module: e2e-tests
 
       - name: Show service logs on failure
         if: failure()

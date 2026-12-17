@@ -1,0 +1,49 @@
+name: Allure
+description: Restore module history and publish the Allure report
+inputs:
+  module:
+    description: Maven module under services
+    required: true
+runs:
+  using: composite
+  steps:
+    - name: Restore previous Allure history
+      if: always()
+      shell: bash
+      env:
+        GH_TOKEN: ${{ github.token }}
+        MODULE: ${{ inputs.module }}
+      run: |
+        results="services/$MODULE/target/allure-results"
+        mkdir -p "$results"
+        name="allure-history-$MODULE"
+        previous=$(gh api "repos/$GITHUB_REPOSITORY/actions/artifacts?name=$name&per_page=100" |
+          jq -r --arg branch "${GITHUB_HEAD_REF:-$GITHUB_REF_NAME}" '
+            [.artifacts[] | select(.expired == false and .workflow_run.head_branch == $branch)]
+            | max_by(.created_at) | .workflow_run.id // empty')
+        if [[ -n "$previous" ]]; then
+          gh run download "$previous" -n "$name" -D "$results/history"
+        fi
+
+    - name: Generate Allure report
+      if: always()
+      shell: bash
+      run: mvn -B -ntp -f services/pom.xml -Pall,allure-ci -pl ${{ inputs.module }} allure:report
+
+    - name: Upload Allure report
+      if: always()
+      uses: actions/upload-artifact@v4
+      with:
+        name: allure-report-${{ inputs.module }}
+        path: services/${{ inputs.module }}/target/site/allure-maven-plugin
+        retention-days: 30
+        if-no-files-found: error
+
+    - name: Upload Allure history
+      if: always()
+      uses: actions/upload-artifact@v4
+      with:
+        name: allure-history-${{ inputs.module }}
+        path: services/${{ inputs.module }}/target/site/allure-maven-plugin/history
+        retention-days: 30
+        if-no-files-found: error
