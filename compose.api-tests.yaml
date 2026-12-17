@@ -1,5 +1,15 @@
 # Isolated HTTP API test stack; only its own volume is removed.
 name: smp-lab5
+
+# On shared CI runners the ten JVMs can take over a minute to start together.
+# A successful probe still marks a service ready immediately.
+x-java-health: &java-health
+  test: ["CMD", "wget", "-qO-", "http://localhost:8080/health"]
+  start_period: 120s
+  interval: 15s
+  timeout: 5s
+  retries: 3
+
 services:
   postgres:
     image: postgres:16-alpine
@@ -43,15 +53,8 @@ services:
     networks:
     - smp-network
     healthcheck:
-      test:
-      - CMD
-      - wget
-      - -qO-
-      - http://localhost:8080/actuator/health
-      interval: 15s
-      timeout: 5s
-      retries: 3
-      start_period: 30s
+      <<: *java-health
+      test: ["CMD", "wget", "-qO-", "http://localhost:8080/actuator/health"]
     ports:
     - 127.0.0.1:18096:8080
   card-management:
@@ -76,16 +79,7 @@ services:
         condition: service_healthy
     networks:
     - smp-network
-    healthcheck:
-      test:
-      - CMD
-      - wget
-      - -qO-
-      - http://localhost:8080/health
-      interval: 15s
-      timeout: 5s
-      retries: 3
-      start_period: 40s
+    healthcheck: *java-health
     ports:
     - 127.0.0.1:18081:8080
   authorization:
@@ -108,16 +102,7 @@ services:
         condition: service_started
     networks:
     - smp-network
-    healthcheck:
-      test:
-      - CMD
-      - wget
-      - -qO-
-      - http://localhost:8080/health
-      interval: 15s
-      timeout: 5s
-      retries: 3
-      start_period: 40s
+    healthcheck: *java-health
     ports:
     - 127.0.0.1:18083:8080
   transaction-logger:
@@ -145,16 +130,7 @@ services:
         condition: service_healthy
     networks:
     - smp-network
-    healthcheck:
-      test:
-      - CMD
-      - wget
-      - -qO-
-      - http://localhost:8080/health
-      interval: 15s
-      timeout: 5s
-      retries: 3
-      start_period: 40s
+    healthcheck: *java-health
     ports:
     - 127.0.0.1:18088:8080
   switch:
@@ -179,16 +155,7 @@ services:
         condition: service_healthy
     networks:
     - smp-network
-    healthcheck:
-      test:
-      - CMD
-      - wget
-      - -qO-
-      - http://localhost:8080/health
-      interval: 15s
-      timeout: 5s
-      retries: 3
-      start_period: 40s
+    healthcheck: *java-health
     ports:
     - 127.0.0.1:18082:8080
   gateway:
@@ -215,16 +182,7 @@ services:
     - transaction-logger
     networks:
     - smp-network
-    healthcheck:
-      test:
-      - CMD
-      - wget
-      - -qO-
-      - http://localhost:8080/health
-      interval: 15s
-      timeout: 5s
-      retries: 3
-      start_period: 40s
+    healthcheck: *java-health
     ports:
     - 127.0.0.1:18080:8080
   merchant-acquirer:
@@ -245,16 +203,7 @@ services:
     - gateway
     networks:
     - smp-network
-    healthcheck:
-      test:
-      - CMD
-      - wget
-      - -qO-
-      - http://localhost:8080/health
-      interval: 15s
-      timeout: 5s
-      retries: 3
-      start_period: 40s
+    healthcheck: *java-health
     ports:
     - 127.0.0.1:18084:8080
   terminal-simulator:
@@ -270,16 +219,7 @@ services:
     - card-management
     networks:
     - smp-network
-    healthcheck:
-      test:
-      - CMD
-      - wget
-      - -qO-
-      - http://localhost:8080/health
-      interval: 15s
-      timeout: 5s
-      retries: 3
-      start_period: 40s
+    healthcheck: *java-health
     ports:
     - 127.0.0.1:18085:8080
   authorization-fault:
@@ -303,15 +243,8 @@ services:
     networks:
     - smp-network
     healthcheck:
-      test:
-      - CMD
-      - wget
-      - -qO-
-      - http://localhost:8080/v3/api-docs
-      interval: 15s
-      timeout: 5s
-      retries: 3
-      start_period: 40s
+      <<: *java-health
+      test: ["CMD", "wget", "-qO-", "http://localhost:8080/v3/api-docs"]
     ports:
     - 127.0.0.1:18093:8080
     extra_hosts:
@@ -342,15 +275,8 @@ services:
     networks:
     - smp-network
     healthcheck:
-      test:
-      - CMD
-      - wget
-      - -qO-
-      - http://localhost:8080/actuator/health
-      interval: 15s
-      timeout: 5s
-      retries: 3
-      start_period: 40s
+      <<: *java-health
+      test: ["CMD", "wget", "-qO-", "http://localhost:8080/actuator/health"]
     ports:
     - 127.0.0.1:18094:8080
 networks:
