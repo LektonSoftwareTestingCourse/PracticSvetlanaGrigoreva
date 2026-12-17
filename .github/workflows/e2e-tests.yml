@@ -1,0 +1,38 @@
+name: Practice 7 E2E
+
+on:
+  push:
+    branches: [lab7]
+  workflow_dispatch:
+
+jobs:
+  e2e-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+          cache: maven
+
+      - name: Build services
+        run: |
+          cp .env.example .env
+          docker compose build
+
+      - name: Start stack and wait for health checks
+        run: docker compose up -d --wait --wait-timeout 240
+
+      - name: Run five E2E scenarios
+        run: >
+          mvn -B -ntp -f services/pom.xml -pl e2e-tests -am test
+          -Dtest=Practice7E2eTest -Dsurefire.failIfNoSpecifiedTests=false -DskipE2eTests=false
+
+      - name: Show service logs on failure
+        if: failure()
+        run: docker compose logs --tail=100
+
+      - name: Stop stack
+        if: always()
+        run: docker compose down -v
