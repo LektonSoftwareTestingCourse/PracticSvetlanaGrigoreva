@@ -6,7 +6,7 @@
 |---:|---:|---:|---:|
 | 5 | 5 | 3 | 4 |
 
-[Набор TestNG](../../services/e2e-tests/src/test/java/com/processing/e2e/tests/Practice7E2eTest.java) · [Джоб `e2e-tests`](../../.github/workflows/e2e-tests.yml). GitHub Actions не запускался. Результаты получены локально.
+[Набор TestNG](../../services/e2e-tests/src/test/java/com/processing/e2e/tests/Practice7E2eTest.java) · [Джоб `e2e-tests`](../../.github/workflows/e2e-tests.yml). В таблице приведены результаты локальных прогонов.
 
 Обычная сборка прошла два запуска подряд и проверку в порядке SC-004 → SC-001 → SC-002 → SC-003 → SC-005. После возврата с `practice-7-bugs` прошли 5 из 5 тестов.
 
