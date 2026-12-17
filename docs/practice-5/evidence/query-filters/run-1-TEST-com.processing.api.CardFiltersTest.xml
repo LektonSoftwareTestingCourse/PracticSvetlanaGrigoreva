@@ -1,0 +1,404 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.2" name="com.processing.api.CardFiltersTest" time="7.619" tests="16" errors="0" skipped="0" failures="0">
+  <properties/>
+  <testcase name="pairwiseCardFilters(int)[1]" classname="com.processing.api.CardFiltersTest" time="0.648">
+    <system-out><![CDATA[Request method:	GET
+Request URI:	http://localhost:18081/api/bins/610023
+Request method:	POST
+Request URI:	http://localhost:18081/api/bins
+Request method:	POST
+Request URI:	http://localhost:18080/api/cards
+Request method:	POST
+Request URI:	http://localhost:18080/api/cards
+Request method:	POST
+Request URI:	http://localhost:18080/api/cards
+Request method:	GET
+Request URI:	http://localhost:18080/api/cards?issuerId=TCE7222E36&limit=1&offset=0
+Request method:	GET
+Request URI:	http://localhost:18080/api/cards?bin=610023&offset=3
+Request method:	DELETE
+Request URI:	http://localhost:18080/api/cards/6100237020567925
+Request method:	DELETE
+Request URI:	http://localhost:18080/api/cards/6100234333982016
+Request method:	DELETE
+Request URI:	http://localhost:18080/api/cards/6100237602110755
+Request method:	DELETE
+Request URI:	http://localhost:18081/api/bins/610023
+]]></system-out>
+  </testcase>
+  <testcase name="pairwiseCardFilters(int)[2]" classname="com.processing.api.CardFiltersTest" time="0.534">
+    <system-out><![CDATA[Request method:	GET
+Request URI:	http://localhost:18081/api/bins/638979
+Request method:	POST
+Request URI:	http://localhost:18081/api/bins
+Request method:	POST
+Request URI:	http://localhost:18080/api/cards
+Request method:	POST
+Request URI:	http://localhost:18080/api/cards
+Request method:	POST
+Request URI:	http://localhost:18080/api/cards
+Request method:	GET
+Request URI:	http://localhost:18080/api/cards?issuerId=T504E67496&bin=638979&startDate=2000-01-01T00%3A00%3A00Z&limit=10000&offset=0
+Request method:	GET
+Request URI:	http://localhost:18080/api/cards?bin=638979&offset=3
+Request method:	DELETE
+Request URI:	http://localhost:18080/api/cards/6389796355967952
+Request method:	DELETE
+Request URI:	http://localhost:18080/api/cards/6389792229559810
+Request method:	DELETE
+Request URI:	http://localhost:18080/api/cards/6389791216238784
+Request method:	DELETE
+Request URI:	http://localhost:18081/api/bins/638979
+]]></system-out>
+  </testcase>
+  <testcase name="pairwiseCardFilters(int)[3]" classname="com.processing.api.CardFiltersTest" time="0.435">
+    <system-out><![CDATA[Request method:	GET
+Request URI:	http://localhost:18081/api/bins/607541
+Request method:	POST
+Request URI:	http://localhost:18081/api/bins
+Request method:	POST
+Request URI:	http://localhost:18080/api/cards
+Request method:	POST
+Request URI:	http://localhost:18080/api/cards
+Request method:	POST
+Request URI:	http://localhost:18080/api/cards
+Request method:	GET
+Request URI:	http://localhost:18080/api/cards?issuerId=T20E5825F0&status=ACTIVE&startDate=2000-01-01T00%3A00%3A00Z&limit=1&offset=1
+Request method:	GET
+Request URI:	http://localhost:18080/api/cards?bin=607541&offset=3
+Request method:	DELETE
+Request URI:	http://localhost:18080/api/cards/6075415006159021
+Request method:	DELETE
+Request URI:	http://localhost:18080/api/cards/6075418761212654
+Request method:	DELETE
+Request URI:	http://localhost:18080/api/cards/6075415431505293
+Request method:	DELETE
+Request URI:	http://localhost:18081/api/bins/607541
+]]></system-out>
+  </testcase>
+  <testcase name="pairwiseCardFilters(int)[4]" classname="com.processing.api.CardFiltersTest" time="0.618">
+    <system-out><![CDATA[Request method:	GET
+Request URI:	http://localhost:18081/api/bins/712461
+Request method:	POST
+Request URI:	http://localhost:18081/api/bins
+Request method:	POST
+Request URI:	http://localhost:18080/api/cards
+Request method:	POST
+Request URI:	http://localhost:18080/api/cards
+Request method:	POST
+Request URI:	http://localhost:18080/api/cards
+Request method:	GET
+Request URI:	http://localhost:18080/api/cards?issuerId=T9BF5F1780&bin=712461&status=ACTIVE&limit=10000&offset=1
+Request method:	GET
+Request URI:	http://localhost:18080/api/cards?bin=712461&offset=3
+Request method:	DELETE
+Request URI:	http://localhost:18080/api/cards/7124618532497885
+Request method:	DELETE
+Request URI:	http://localhost:18080/api/cards/7124614398700462
+Request method:	DELETE
+Request URI:	http://localhost:18080/api/cards/7124617011404511
+Request method:	DELETE
+Request URI:	http://localhost:18081/api/bins/712461
+]]></system-out>
+  </testcase>
+  <testcase name="pairwiseCardFilters(int)[5]" classname="com.processing.api.CardFiltersTest" time="0.447">
+    <system-out><![CDATA[Request method:	GET
+Request URI:	http://localhost:18081/api/bins/870223
+Request method:	POST
+Request URI:	http://localhost:18081/api/bins
+Request method:	POST
+Request URI:	http://localhost:18080/api/cards
+Request method:	POST
+Request URI:	http://localhost:18080/api/cards
+Request method:	POST
+Request URI:	http://localhost:18080/api/cards
+Request method:	GET
+Request URI:	http://localhost:18080/api/cards?issuerId=T96616F222&endDate=2099-01-01T00%3A00%3A00Z&limit=10000&offset=1
+Request method:	GET
+Request URI:	http://localhost:18080/api/cards?bin=870223&offset=3
+Request method:	DELETE
+Request URI:	http://localhost:18080/api/cards/8702236998360949
+Request method:	DELETE
+Request URI:	http://localhost:18080/api/cards/8702233767962534
+Request method:	DELETE
+Request URI:	http://localhost:18080/api/cards/8702234480145779
+Request method:	DELETE
+Request URI:	http://localhost:18081/api/bins/870223
+]]></system-out>
+  </testcase>
+  <testcase name="pairwiseCardFilters(int)[6]" classname="com.processing.api.CardFiltersTest" time="0.481">
+    <system-out><![CDATA[Request method:	GET
+Request URI:	http://localhost:18081/api/bins/809588
+Request method:	POST
+Request URI:	http://localhost:18081/api/bins
+Request method:	POST
+Request URI:	http://localhost:18080/api/cards
+Request method:	POST
+Request URI:	http://localhost:18080/api/cards
+Request method:	POST
+Request URI:	http://localhost:18080/api/cards
+Request method:	GET
+Request URI:	http://localhost:18080/api/cards?issuerId=TF8B397FF8&bin=809588&startDate=2000-01-01T00%3A00%3A00Z&endDate=2099-01-01T00%3A00%3A00Z&limit=1&offset=1
+Request method:	GET
+Request URI:	http://localhost:18080/api/cards?bin=809588&offset=3
+Request method:	DELETE
+Request URI:	http://localhost:18080/api/cards/8095882443884283
+Request method:	DELETE
+Request URI:	http://localhost:18080/api/cards/8095881405381460
+Request method:	DELETE
+Request URI:	http://localhost:18080/api/cards/8095883988705503
+Request method:	DELETE
+Request URI:	http://localhost:18081/api/bins/809588
+]]></system-out>
+  </testcase>
+  <testcase name="pairwiseCardFilters(int)[7]" classname="com.processing.api.CardFiltersTest" time="0.457">
+    <system-out><![CDATA[Request method:	GET
+Request URI:	http://localhost:18081/api/bins/778406
+Request method:	POST
+Request URI:	http://localhost:18081/api/bins
+Request method:	POST
+Request URI:	http://localhost:18080/api/cards
+Request method:	POST
+Request URI:	http://localhost:18080/api/cards
+Request method:	POST
+Request URI:	http://localhost:18080/api/cards
+Request method:	GET
+Request URI:	http://localhost:18080/api/cards?issuerId=T953E6609C&status=ACTIVE&startDate=2000-01-01T00%3A00%3A00Z&endDate=2099-01-01T00%3A00%3A00Z&limit=10000&offset=0
+Request method:	GET
+Request URI:	http://localhost:18080/api/cards?bin=778406&offset=3
+Request method:	DELETE
+Request URI:	http://localhost:18080/api/cards/7784065791242704
+Request method:	DELETE
+Request URI:	http://localhost:18080/api/cards/7784065748087897
+Request method:	DELETE
+Request URI:	http://localhost:18080/api/cards/7784068609906429
+Request method:	DELETE
+Request URI:	http://localhost:18081/api/bins/778406
+]]></system-out>
+  </testcase>
+  <testcase name="pairwiseCardFilters(int)[8]" classname="com.processing.api.CardFiltersTest" time="0.522">
+    <system-out><![CDATA[Request method:	GET
+Request URI:	http://localhost:18081/api/bins/811878
+Request method:	POST
+Request URI:	http://localhost:18081/api/bins
+Request method:	POST
+Request URI:	http://localhost:18080/api/cards
+Request method:	POST
+Request URI:	http://localhost:18080/api/cards
+Request method:	POST
+Request URI:	http://localhost:18080/api/cards
+Request method:	GET
+Request URI:	http://localhost:18080/api/cards?issuerId=T875CC3ADC&bin=811878&status=ACTIVE&endDate=2099-01-01T00%3A00%3A00Z&limit=1&offset=0
+Request method:	GET
+Request URI:	http://localhost:18080/api/cards?bin=811878&offset=3
+Request method:	DELETE
+Request URI:	http://localhost:18080/api/cards/8118784228382751
+Request method:	DELETE
+Request URI:	http://localhost:18080/api/cards/8118781219092308
+Request method:	DELETE
+Request URI:	http://localhost:18080/api/cards/8118783120721462
+Request method:	DELETE
+Request URI:	http://localhost:18081/api/bins/811878
+]]></system-out>
+  </testcase>
+  <testcase name="pairwiseCardFilters(int)[9]" classname="com.processing.api.CardFiltersTest" time="0.581">
+    <system-out><![CDATA[Request method:	GET
+Request URI:	http://localhost:18081/api/bins/621785
+Request method:	POST
+Request URI:	http://localhost:18081/api/bins
+Request method:	POST
+Request URI:	http://localhost:18080/api/cards
+Request method:	POST
+Request URI:	http://localhost:18080/api/cards
+Request method:	POST
+Request URI:	http://localhost:18080/api/cards
+Request method:	GET
+Request URI:	http://localhost:18080/api/cards?issuerId=TF7E2A1523&limit=1&offset=0
+Request method:	GET
+Request URI:	http://localhost:18080/api/cards?bin=621785&offset=3
+Request method:	DELETE
+Request URI:	http://localhost:18080/api/cards/6217857913958491
+Request method:	DELETE
+Request URI:	http://localhost:18080/api/cards/6217854238219386
+Request method:	DELETE
+Request URI:	http://localhost:18080/api/cards/6217853226254470
+Request method:	DELETE
+Request URI:	http://localhost:18081/api/bins/621785
+]]></system-out>
+  </testcase>
+  <testcase name="pairwiseCardFilters(int)[10]" classname="com.processing.api.CardFiltersTest" time="0.479">
+    <system-out><![CDATA[Request method:	GET
+Request URI:	http://localhost:18081/api/bins/764240
+Request method:	POST
+Request URI:	http://localhost:18081/api/bins
+Request method:	POST
+Request URI:	http://localhost:18080/api/cards
+Request method:	POST
+Request URI:	http://localhost:18080/api/cards
+Request method:	POST
+Request URI:	http://localhost:18080/api/cards
+Request method:	GET
+Request URI:	http://localhost:18080/api/cards?issuerId=TB816D81FF&bin=764240&startDate=2000-01-01T00%3A00%3A00Z&limit=10000&offset=0
+Request method:	GET
+Request URI:	http://localhost:18080/api/cards?bin=764240&offset=3
+Request method:	DELETE
+Request URI:	http://localhost:18080/api/cards/7642403341549520
+Request method:	DELETE
+Request URI:	http://localhost:18080/api/cards/7642403092958292
+Request method:	DELETE
+Request URI:	http://localhost:18080/api/cards/7642405383227725
+Request method:	DELETE
+Request URI:	http://localhost:18081/api/bins/764240
+]]></system-out>
+  </testcase>
+  <testcase name="pairwiseCardFilters(int)[11]" classname="com.processing.api.CardFiltersTest" time="0.391">
+    <system-out><![CDATA[Request method:	GET
+Request URI:	http://localhost:18081/api/bins/899977
+Request method:	POST
+Request URI:	http://localhost:18081/api/bins
+Request method:	POST
+Request URI:	http://localhost:18080/api/cards
+Request method:	POST
+Request URI:	http://localhost:18080/api/cards
+Request method:	POST
+Request URI:	http://localhost:18080/api/cards
+Request method:	GET
+Request URI:	http://localhost:18080/api/cards?issuerId=TD4B664E50&status=ACTIVE&startDate=2000-01-01T00%3A00%3A00Z&limit=1&offset=1
+Request method:	GET
+Request URI:	http://localhost:18080/api/cards?bin=899977&offset=3
+Request method:	DELETE
+Request URI:	http://localhost:18080/api/cards/8999775603864904
+Request method:	DELETE
+Request URI:	http://localhost:18080/api/cards/8999777349786714
+Request method:	DELETE
+Request URI:	http://localhost:18080/api/cards/8999772796324101
+Request method:	DELETE
+Request URI:	http://localhost:18081/api/bins/899977
+]]></system-out>
+  </testcase>
+  <testcase name="pairwiseCardFilters(int)[12]" classname="com.processing.api.CardFiltersTest" time="0.365">
+    <system-out><![CDATA[Request method:	GET
+Request URI:	http://localhost:18081/api/bins/615740
+Request method:	POST
+Request URI:	http://localhost:18081/api/bins
+Request method:	POST
+Request URI:	http://localhost:18080/api/cards
+Request method:	POST
+Request URI:	http://localhost:18080/api/cards
+Request method:	POST
+Request URI:	http://localhost:18080/api/cards
+Request method:	GET
+Request URI:	http://localhost:18080/api/cards?issuerId=T7D8EE3EA5&bin=615740&status=ACTIVE&limit=10000&offset=1
+Request method:	GET
+Request URI:	http://localhost:18080/api/cards?bin=615740&offset=3
+Request method:	DELETE
+Request URI:	http://localhost:18080/api/cards/6157408162471281
+Request method:	DELETE
+Request URI:	http://localhost:18080/api/cards/6157401761532280
+Request method:	DELETE
+Request URI:	http://localhost:18080/api/cards/6157405148132490
+Request method:	DELETE
+Request URI:	http://localhost:18081/api/bins/615740
+]]></system-out>
+  </testcase>
+  <testcase name="pairwiseCardFilters(int)[13]" classname="com.processing.api.CardFiltersTest" time="0.457">
+    <system-out><![CDATA[Request method:	GET
+Request URI:	http://localhost:18081/api/bins/849469
+Request method:	POST
+Request URI:	http://localhost:18081/api/bins
+Request method:	POST
+Request URI:	http://localhost:18080/api/cards
+Request method:	POST
+Request URI:	http://localhost:18080/api/cards
+Request method:	POST
+Request URI:	http://localhost:18080/api/cards
+Request method:	GET
+Request URI:	http://localhost:18080/api/cards?issuerId=T058BF2EAE&endDate=2099-01-01T00%3A00%3A00Z&limit=10000&offset=1
+Request method:	GET
+Request URI:	http://localhost:18080/api/cards?bin=849469&offset=3
+Request method:	DELETE
+Request URI:	http://localhost:18080/api/cards/8494693687939544
+Request method:	DELETE
+Request URI:	http://localhost:18080/api/cards/8494698195942401
+Request method:	DELETE
+Request URI:	http://localhost:18080/api/cards/8494694087258154
+Request method:	DELETE
+Request URI:	http://localhost:18081/api/bins/849469
+]]></system-out>
+  </testcase>
+  <testcase name="pairwiseCardFilters(int)[14]" classname="com.processing.api.CardFiltersTest" time="0.397">
+    <system-out><![CDATA[Request method:	GET
+Request URI:	http://localhost:18081/api/bins/686830
+Request method:	POST
+Request URI:	http://localhost:18081/api/bins
+Request method:	POST
+Request URI:	http://localhost:18080/api/cards
+Request method:	POST
+Request URI:	http://localhost:18080/api/cards
+Request method:	POST
+Request URI:	http://localhost:18080/api/cards
+Request method:	GET
+Request URI:	http://localhost:18080/api/cards?issuerId=TCE2586971&bin=686830&startDate=2000-01-01T00%3A00%3A00Z&endDate=2099-01-01T00%3A00%3A00Z&limit=1&offset=1
+Request method:	GET
+Request URI:	http://localhost:18080/api/cards?bin=686830&offset=3
+Request method:	DELETE
+Request URI:	http://localhost:18080/api/cards/6868301857576029
+Request method:	DELETE
+Request URI:	http://localhost:18080/api/cards/6868309044168055
+Request method:	DELETE
+Request URI:	http://localhost:18080/api/cards/6868302702156587
+Request method:	DELETE
+Request URI:	http://localhost:18081/api/bins/686830
+]]></system-out>
+  </testcase>
+  <testcase name="pairwiseCardFilters(int)[15]" classname="com.processing.api.CardFiltersTest" time="0.392">
+    <system-out><![CDATA[Request method:	GET
+Request URI:	http://localhost:18081/api/bins/728995
+Request method:	POST
+Request URI:	http://localhost:18081/api/bins
+Request method:	POST
+Request URI:	http://localhost:18080/api/cards
+Request method:	POST
+Request URI:	http://localhost:18080/api/cards
+Request method:	POST
+Request URI:	http://localhost:18080/api/cards
+Request method:	GET
+Request URI:	http://localhost:18080/api/cards?issuerId=T65987ABEA&status=ACTIVE&startDate=2000-01-01T00%3A00%3A00Z&endDate=2099-01-01T00%3A00%3A00Z&limit=10000&offset=0
+Request method:	GET
+Request URI:	http://localhost:18080/api/cards?bin=728995&offset=3
+Request method:	DELETE
+Request URI:	http://localhost:18080/api/cards/7289957256966381
+Request method:	DELETE
+Request URI:	http://localhost:18080/api/cards/7289953473505755
+Request method:	DELETE
+Request URI:	http://localhost:18080/api/cards/7289954308158281
+Request method:	DELETE
+Request URI:	http://localhost:18081/api/bins/728995
+]]></system-out>
+  </testcase>
+  <testcase name="pairwiseCardFilters(int)[16]" classname="com.processing.api.CardFiltersTest" time="0.397">
+    <system-out><![CDATA[Request method:	GET
+Request URI:	http://localhost:18081/api/bins/696494
+Request method:	POST
+Request URI:	http://localhost:18081/api/bins
+Request method:	POST
+Request URI:	http://localhost:18080/api/cards
+Request method:	POST
+Request URI:	http://localhost:18080/api/cards
+Request method:	POST
+Request URI:	http://localhost:18080/api/cards
+Request method:	GET
+Request URI:	http://localhost:18080/api/cards?issuerId=T6D90BFF43&bin=696494&status=ACTIVE&endDate=2099-01-01T00%3A00%3A00Z&limit=1&offset=0
+Request method:	GET
+Request URI:	http://localhost:18080/api/cards?bin=696494&offset=3
+Request method:	DELETE
+Request URI:	http://localhost:18080/api/cards/6964944426962908
+Request method:	DELETE
+Request URI:	http://localhost:18080/api/cards/6964945093761424
+Request method:	DELETE
+Request URI:	http://localhost:18080/api/cards/6964949895143922
+Request method:	DELETE
+Request URI:	http://localhost:18081/api/bins/696494
+]]></system-out>
+  </testcase>
+</testsuite>

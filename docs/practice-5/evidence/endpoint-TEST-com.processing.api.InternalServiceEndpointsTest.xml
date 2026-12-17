@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.2" name="com.processing.api.InternalServiceEndpointsTest" time="0.166" tests="7" errors="0" skipped="0" failures="0">
+  <properties/>
+  <testcase name="binLookupUsedByAuthorization" classname="com.processing.api.InternalServiceEndpointsTest" time="0.028">
+    <system-out><![CDATA[Request method:	GET
+Request URI:	http://localhost:18096/api/bin/400000
+]]></system-out>
+  </testcase>
+  <testcase name="serviceHealth(RequestSpecification, String)[1]" classname="com.processing.api.InternalServiceEndpointsTest" time="0.022">
+    <system-out><![CDATA[Request method:	GET
+Request URI:	http://localhost:18081/health
+]]></system-out>
+  </testcase>
+  <testcase name="serviceHealth(RequestSpecification, String)[2]" classname="com.processing.api.InternalServiceEndpointsTest" time="0.03">
+    <system-out><![CDATA[Request method:	GET
+Request URI:	http://localhost:18082/health
+]]></system-out>
+  </testcase>
+  <testcase name="serviceHealth(RequestSpecification, String)[3]" classname="com.processing.api.InternalServiceEndpointsTest" time="0.02">
+    <system-out><![CDATA[Request method:	GET
+Request URI:	http://localhost:18083/health
+]]></system-out>
+  </testcase>
+  <testcase name="serviceHealth(RequestSpecification, String)[4]" classname="com.processing.api.InternalServiceEndpointsTest" time="0.021">
+    <system-out><![CDATA[Request method:	GET
+Request URI:	http://localhost:18088/health
+]]></system-out>
+  </testcase>
+  <testcase name="serviceHealth(RequestSpecification, String)[5]" classname="com.processing.api.InternalServiceEndpointsTest" time="0.02">
+    <system-out><![CDATA[Request method:	GET
+Request URI:	http://localhost:18084/health
+]]></system-out>
+  </testcase>
+  <testcase name="serviceHealth(RequestSpecification, String)[6]" classname="com.processing.api.InternalServiceEndpointsTest" time="0.018">
+    <system-out><![CDATA[Request method:	GET
+Request URI:	http://localhost:18085/health
+]]></system-out>
+  </testcase>
+</testsuite>

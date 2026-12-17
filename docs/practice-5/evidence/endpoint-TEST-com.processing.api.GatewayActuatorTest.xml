@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.2" name="com.processing.api.GatewayActuatorTest" time="0.369" tests="5" errors="0" skipped="0" failures="0">
+  <properties/>
+  <testcase name="discoveryLinks" classname="com.processing.api.GatewayActuatorTest" time="0.062">
+    <system-out><![CDATA[Request method:	GET
+Request URI:	http://localhost:18080/actuator
+]]></system-out>
+  </testcase>
+  <testcase name="infoDocument" classname="com.processing.api.GatewayActuatorTest" time="0.025">
+    <system-out><![CDATA[Request method:	GET
+Request URI:	http://localhost:18080/actuator/info
+]]></system-out>
+  </testcase>
+  <testcase name="prometheusText" classname="com.processing.api.GatewayActuatorTest" time="0.07">
+    <system-out><![CDATA[Request method:	GET
+Request URI:	http://localhost:18080/actuator/prometheus
+]]></system-out>
+  </testcase>
+  <testcase name="metricNamesAndDetails" classname="com.processing.api.GatewayActuatorTest" time="0.075">
+    <system-out><![CDATA[Request method:	GET
+Request URI:	http://localhost:18080/actuator/metrics
+Request method:	GET
+Request URI:	http://localhost:18080/actuator/metrics/jvm.memory.used
+]]></system-out>
+  </testcase>
+  <testcase name="healthAndComponentPaths" classname="com.processing.api.GatewayActuatorTest" time="0.136">
+    <system-out><![CDATA[Request method:	GET
+Request URI:	http://localhost:18080/actuator/health
+Request method:	GET
+Request URI:	http://localhost:18080/actuator/health/discoveryComposite
+Request method:	GET
+Request URI:	http://localhost:18080/actuator/health/diskSpace
+Request method:	GET
+Request URI:	http://localhost:18080/actuator/health/ping
+Request method:	GET
+Request URI:	http://localhost:18080/actuator/health/reactiveDiscoveryClients
+Request method:	GET
+Request URI:	http://localhost:18080/actuator/health/refreshScope
+Request method:	GET
+Request URI:	http://localhost:18080/actuator/health/ssl
+]]></system-out>
+  </testcase>
+</testsuite>

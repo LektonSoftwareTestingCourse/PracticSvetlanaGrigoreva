@@ -1,0 +1,277 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.2" name="com.processing.api.SearchTest" time="2.558" tests="31" errors="0" skipped="0" failures="0">
+  <properties/>
+  <testcase name="defaultsAndOffsetPastEnd" classname="com.processing.api.SearchTest" time="0.076">
+    <system-out><![CDATA[Request method:	POST
+Request URI:	http://localhost:18088/api/internal/log
+Request method:	GET
+Request URI:	http://localhost:18080/api/transactions/search?pan=4000009030022186
+Request method:	GET
+Request URI:	http://localhost:18080/api/transactions/search?pan=4000009030022186&offset=1
+]]></system-out>
+  </testcase>
+  <testcase name="invalidPagination(String, String, String)[1]" classname="com.processing.api.SearchTest" time="0.035">
+    <system-out><![CDATA[Request method:	GET
+Request URI:	http://localhost:18080/api/transactions/search?limit=0
+]]></system-out>
+  </testcase>
+  <testcase name="invalidPagination(String, String, String)[2]" classname="com.processing.api.SearchTest" time="0.033">
+    <system-out><![CDATA[Request method:	GET
+Request URI:	http://localhost:18080/api/transactions/search?limit=-1
+]]></system-out>
+  </testcase>
+  <testcase name="invalidPagination(String, String, String)[3]" classname="com.processing.api.SearchTest" time="0.027">
+    <system-out><![CDATA[Request method:	GET
+Request URI:	http://localhost:18080/api/transactions/search?limit=501
+]]></system-out>
+  </testcase>
+  <testcase name="invalidPagination(String, String, String)[4]" classname="com.processing.api.SearchTest" time="0.034">
+    <system-out><![CDATA[Request method:	GET
+Request URI:	http://localhost:18080/api/transactions/search?offset=-1
+]]></system-out>
+  </testcase>
+  <testcase name="invertedDateRange" classname="com.processing.api.SearchTest" time="0.033">
+    <system-out><![CDATA[Request method:	GET
+Request URI:	http://localhost:18080/api/transactions/search?dateTo=2026-12-01&dateFrom=2026-12-02
+]]></system-out>
+  </testcase>
+  <testcase name="csvExport" classname="com.processing.api.SearchTest" time="0.072">
+    <system-out><![CDATA[Request method:	POST
+Request URI:	http://localhost:18088/api/internal/log
+Request method:	GET
+Request URI:	http://localhost:18080/api/transactions/export?pan=4000009128670471&offset=1&limit=1
+]]></system-out>
+  </testcase>
+  <testcase name="unmatchedFilter(String, String)[1]" classname="com.processing.api.SearchTest" time="0.121">
+    <system-out><![CDATA[Request method:	POST
+Request URI:	http://localhost:18088/api/internal/log
+Request method:	GET
+Request URI:	http://localhost:18080/api/transactions/search?pan=9999999999999999&merchantId=Mab6f1502de3944
+]]></system-out>
+  </testcase>
+  <testcase name="unmatchedFilter(String, String)[2]" classname="com.processing.api.SearchTest" time="0.072">
+    <system-out><![CDATA[Request method:	POST
+Request URI:	http://localhost:18088/api/internal/log
+Request method:	GET
+Request URI:	http://localhost:18080/api/transactions/search?pan=4000004725044092&merchantId=M2b3c50e47c734b&status=DECLINED
+]]></system-out>
+  </testcase>
+  <testcase name="unmatchedFilter(String, String)[3]" classname="com.processing.api.SearchTest" time="0.071">
+    <system-out><![CDATA[Request method:	POST
+Request URI:	http://localhost:18088/api/internal/log
+Request method:	GET
+Request URI:	http://localhost:18080/api/transactions/search?pan=4000001789724210&merchantId=NOMATCH
+]]></system-out>
+  </testcase>
+  <testcase name="unmatchedFilter(String, String)[4]" classname="com.processing.api.SearchTest" time="0.038">
+    <system-out><![CDATA[Request method:	POST
+Request URI:	http://localhost:18088/api/internal/log
+Request method:	GET
+Request URI:	http://localhost:18080/api/transactions/search?pan=4000008948976223&merchantId=M844b07c2f85349&issuerId=NONE
+]]></system-out>
+  </testcase>
+  <testcase name="unmatchedFilter(String, String)[5]" classname="com.processing.api.SearchTest" time="0.043">
+    <system-out><![CDATA[Request method:	POST
+Request URI:	http://localhost:18088/api/internal/log
+Request method:	GET
+Request URI:	http://localhost:18080/api/transactions/search?pan=4000005588190011&merchantId=Mb97d5768802f47&mcc=9999
+]]></system-out>
+  </testcase>
+  <testcase name="unmatchedFilter(String, String)[6]" classname="com.processing.api.SearchTest" time="0.065">
+    <system-out><![CDATA[Request method:	POST
+Request URI:	http://localhost:18088/api/internal/log
+Request method:	GET
+Request URI:	http://localhost:18080/api/transactions/search?pan=4000003326726305&merchantId=M6fca42cacef646&declineReason=NOMATCH
+]]></system-out>
+  </testcase>
+  <testcase name="unmatchedFilter(String, String)[7]" classname="com.processing.api.SearchTest" time="0.082">
+    <system-out><![CDATA[Request method:	POST
+Request URI:	http://localhost:18088/api/internal/log
+Request method:	GET
+Request URI:	http://localhost:18080/api/transactions/search?pan=4000000141176228&merchantId=M91ad78ebf7e243&dateFrom=2099-01-01
+]]></system-out>
+  </testcase>
+  <testcase name="unmatchedFilter(String, String)[8]" classname="com.processing.api.SearchTest" time="0.052">
+    <system-out><![CDATA[Request method:	POST
+Request URI:	http://localhost:18088/api/internal/log
+Request method:	GET
+Request URI:	http://localhost:18080/api/transactions/search?pan=4000004435997840&merchantId=M2c4b12e3ecf34d&dateTo=2000-01-01
+]]></system-out>
+  </testcase>
+  <testcase name="pairwiseFilters(int)[1]" classname="com.processing.api.SearchTest" time="0.103">
+    <system-out><![CDATA[Request method:	POST
+Request URI:	http://localhost:18088/api/internal/log
+Request method:	POST
+Request URI:	http://localhost:18088/api/internal/log
+Request method:	POST
+Request URI:	http://localhost:18088/api/internal/log
+Request method:	GET
+Request URI:	http://localhost:18080/api/transactions/search?merchantId=M9e607e8b91a146&limit=1&offset=0
+]]></system-out>
+  </testcase>
+  <testcase name="pairwiseFilters(int)[2]" classname="com.processing.api.SearchTest" time="0.094">
+    <system-out><![CDATA[Request method:	POST
+Request URI:	http://localhost:18088/api/internal/log
+Request method:	POST
+Request URI:	http://localhost:18088/api/internal/log
+Request method:	POST
+Request URI:	http://localhost:18088/api/internal/log
+Request method:	GET
+Request URI:	http://localhost:18080/api/transactions/search?merchantId=M9f5b5ca2f0e246&pan=4000003321245716&dateFrom=2026-12-17&issuerId=ISS001&declineReason=BLOCKED&limit=1&offset=1
+]]></system-out>
+  </testcase>
+  <testcase name="pairwiseFilters(int)[3]" classname="com.processing.api.SearchTest" time="0.1">
+    <system-out><![CDATA[Request method:	POST
+Request URI:	http://localhost:18088/api/internal/log
+Request method:	POST
+Request URI:	http://localhost:18088/api/internal/log
+Request method:	POST
+Request URI:	http://localhost:18088/api/internal/log
+Request method:	GET
+Request URI:	http://localhost:18080/api/transactions/search?merchantId=M2ebfac3c2f2147&status=DECLINED&dateFrom=2026-12-17&mcc=5411&declineReason=BLOCKED&limit=1&offset=0
+]]></system-out>
+  </testcase>
+  <testcase name="pairwiseFilters(int)[4]" classname="com.processing.api.SearchTest" time="0.115">
+    <system-out><![CDATA[Request method:	POST
+Request URI:	http://localhost:18088/api/internal/log
+Request method:	POST
+Request URI:	http://localhost:18088/api/internal/log
+Request method:	POST
+Request URI:	http://localhost:18088/api/internal/log
+Request method:	GET
+Request URI:	http://localhost:18080/api/transactions/search?merchantId=Ma1e0f198bbb547&pan=4000004905280257&status=DECLINED&issuerId=ISS001&mcc=5411&limit=1&offset=1
+]]></system-out>
+  </testcase>
+  <testcase name="pairwiseFilters(int)[5]" classname="com.processing.api.SearchTest" time="0.099">
+    <system-out><![CDATA[Request method:	POST
+Request URI:	http://localhost:18088/api/internal/log
+Request method:	POST
+Request URI:	http://localhost:18088/api/internal/log
+Request method:	POST
+Request URI:	http://localhost:18088/api/internal/log
+Request method:	GET
+Request URI:	http://localhost:18080/api/transactions/search?merchantId=M3b27fc0a5f2b49&dateTo=2026-12-17&issuerId=ISS001&mcc=5411&declineReason=BLOCKED&limit=1&offset=0
+]]></system-out>
+  </testcase>
+  <testcase name="pairwiseFilters(int)[6]" classname="com.processing.api.SearchTest" time="0.104">
+    <system-out><![CDATA[Request method:	POST
+Request URI:	http://localhost:18088/api/internal/log
+Request method:	POST
+Request URI:	http://localhost:18088/api/internal/log
+Request method:	POST
+Request URI:	http://localhost:18088/api/internal/log
+Request method:	GET
+Request URI:	http://localhost:18080/api/transactions/search?merchantId=M25bc33d5b4cf47&pan=4000006699686640&dateFrom=2026-12-17&dateTo=2026-12-17&mcc=5411&limit=1&offset=1
+]]></system-out>
+  </testcase>
+  <testcase name="pairwiseFilters(int)[7]" classname="com.processing.api.SearchTest" time="0.08">
+    <system-out><![CDATA[Request method:	POST
+Request URI:	http://localhost:18088/api/internal/log
+Request method:	POST
+Request URI:	http://localhost:18088/api/internal/log
+Request method:	POST
+Request URI:	http://localhost:18088/api/internal/log
+Request method:	GET
+Request URI:	http://localhost:18080/api/transactions/search?merchantId=M69a6ee78700e4e&status=DECLINED&dateFrom=2026-12-17&dateTo=2026-12-17&issuerId=ISS001&limit=1&offset=0
+]]></system-out>
+  </testcase>
+  <testcase name="pairwiseFilters(int)[8]" classname="com.processing.api.SearchTest" time="0.09">
+    <system-out><![CDATA[Request method:	POST
+Request URI:	http://localhost:18088/api/internal/log
+Request method:	POST
+Request URI:	http://localhost:18088/api/internal/log
+Request method:	POST
+Request URI:	http://localhost:18088/api/internal/log
+Request method:	GET
+Request URI:	http://localhost:18080/api/transactions/search?merchantId=M1476ef7ab3b24c&pan=4000000097522726&status=DECLINED&dateTo=2026-12-17&declineReason=BLOCKED&limit=1&offset=1
+]]></system-out>
+  </testcase>
+  <testcase name="pairwiseFilters(int)[9]" classname="com.processing.api.SearchTest" time="0.129">
+    <system-out><![CDATA[Request method:	POST
+Request URI:	http://localhost:18088/api/internal/log
+Request method:	POST
+Request URI:	http://localhost:18088/api/internal/log
+Request method:	POST
+Request URI:	http://localhost:18088/api/internal/log
+Request method:	GET
+Request URI:	http://localhost:18080/api/transactions/search?merchantId=M9c2a97134bc845&limit=500&offset=1
+]]></system-out>
+  </testcase>
+  <testcase name="pairwiseFilters(int)[10]" classname="com.processing.api.SearchTest" time="0.117">
+    <system-out><![CDATA[Request method:	POST
+Request URI:	http://localhost:18088/api/internal/log
+Request method:	POST
+Request URI:	http://localhost:18088/api/internal/log
+Request method:	POST
+Request URI:	http://localhost:18088/api/internal/log
+Request method:	GET
+Request URI:	http://localhost:18080/api/transactions/search?merchantId=Md7f786ee4d1947&pan=4000004233904037&dateFrom=2026-12-17&issuerId=ISS001&declineReason=BLOCKED&limit=500&offset=0
+]]></system-out>
+  </testcase>
+  <testcase name="pairwiseFilters(int)[11]" classname="com.processing.api.SearchTest" time="0.079">
+    <system-out><![CDATA[Request method:	POST
+Request URI:	http://localhost:18088/api/internal/log
+Request method:	POST
+Request URI:	http://localhost:18088/api/internal/log
+Request method:	POST
+Request URI:	http://localhost:18088/api/internal/log
+Request method:	GET
+Request URI:	http://localhost:18080/api/transactions/search?merchantId=Mf27093a6b5f948&status=DECLINED&dateFrom=2026-12-17&mcc=5411&declineReason=BLOCKED&limit=500&offset=1
+]]></system-out>
+  </testcase>
+  <testcase name="pairwiseFilters(int)[12]" classname="com.processing.api.SearchTest" time="0.086">
+    <system-out><![CDATA[Request method:	POST
+Request URI:	http://localhost:18088/api/internal/log
+Request method:	POST
+Request URI:	http://localhost:18088/api/internal/log
+Request method:	POST
+Request URI:	http://localhost:18088/api/internal/log
+Request method:	GET
+Request URI:	http://localhost:18080/api/transactions/search?merchantId=Mf6ef218393324b&pan=4000006570395184&status=DECLINED&issuerId=ISS001&mcc=5411&limit=500&offset=0
+]]></system-out>
+  </testcase>
+  <testcase name="pairwiseFilters(int)[13]" classname="com.processing.api.SearchTest" time="0.122">
+    <system-out><![CDATA[Request method:	POST
+Request URI:	http://localhost:18088/api/internal/log
+Request method:	POST
+Request URI:	http://localhost:18088/api/internal/log
+Request method:	POST
+Request URI:	http://localhost:18088/api/internal/log
+Request method:	GET
+Request URI:	http://localhost:18080/api/transactions/search?merchantId=Ma75afc59254a4b&dateTo=2026-12-17&issuerId=ISS001&mcc=5411&declineReason=BLOCKED&limit=500&offset=1
+]]></system-out>
+  </testcase>
+  <testcase name="pairwiseFilters(int)[14]" classname="com.processing.api.SearchTest" time="0.114">
+    <system-out><![CDATA[Request method:	POST
+Request URI:	http://localhost:18088/api/internal/log
+Request method:	POST
+Request URI:	http://localhost:18088/api/internal/log
+Request method:	POST
+Request URI:	http://localhost:18088/api/internal/log
+Request method:	GET
+Request URI:	http://localhost:18080/api/transactions/search?merchantId=Mc6d345051f6e44&pan=4000002214999167&dateFrom=2026-12-17&dateTo=2026-12-17&mcc=5411&limit=500&offset=0
+]]></system-out>
+  </testcase>
+  <testcase name="pairwiseFilters(int)[15]" classname="com.processing.api.SearchTest" time="0.121">
+    <system-out><![CDATA[Request method:	POST
+Request URI:	http://localhost:18088/api/internal/log
+Request method:	POST
+Request URI:	http://localhost:18088/api/internal/log
+Request method:	POST
+Request URI:	http://localhost:18088/api/internal/log
+Request method:	GET
+Request URI:	http://localhost:18080/api/transactions/search?merchantId=M39f15a0faaab4b&status=DECLINED&dateFrom=2026-12-17&dateTo=2026-12-17&issuerId=ISS001&limit=500&offset=1
+]]></system-out>
+  </testcase>
+  <testcase name="pairwiseFilters(int)[16]" classname="com.processing.api.SearchTest" time="0.116">
+    <system-out><![CDATA[Request method:	POST
+Request URI:	http://localhost:18088/api/internal/log
+Request method:	POST
+Request URI:	http://localhost:18088/api/internal/log
+Request method:	POST
+Request URI:	http://localhost:18088/api/internal/log
+Request method:	GET
+Request URI:	http://localhost:18080/api/transactions/search?merchantId=Md7c3991834614d&pan=4000000356987355&status=DECLINED&dateTo=2026-12-17&declineReason=BLOCKED&limit=500&offset=0
+]]></system-out>
+  </testcase>
+</testsuite>

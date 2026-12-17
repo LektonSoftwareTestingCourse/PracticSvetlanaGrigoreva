@@ -1,0 +1,47 @@
+name: Practice 5 HTTP API contracts
+on:
+  push:
+    branches: [lab5, 'practice-5-*']
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: api-tests-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  api-contracts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+          cache: maven
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Build stack and run API contracts three times
+        shell: pwsh
+        run: ./scripts/run-api-tests.ps1 -KeepStack
+      - name: Prove three tests fail under intentional mutations
+        run: >-
+          python scripts/prove-api-tests.py
+          --database-url jdbc:postgresql://localhost:15432/smp_db
+          --gateway-url http://localhost:18080
+          --logger-url http://localhost:18088
+      - name: Remove isolated test stack
+        if: always()
+        run: docker compose -p smp-lab5 -f compose.api-tests.yaml down --volumes
+      - name: Upload HTTP test results and Compose diagnostics
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: practice-5-api-evidence
+          path: |
+            services/api-tests/target/evidence/
+            !services/api-tests/target/evidence/mutations/logger-mutant/BOOT-INF/lib/
+            !services/api-tests/target/evidence/mutations/logger-mutant/logger-mutant.jar
+          if-no-files-found: error

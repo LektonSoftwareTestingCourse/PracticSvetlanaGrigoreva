@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.2" name="com.processing.api.RateLimitIT" time="1.063" tests="1" errors="0" skipped="0" failures="0">
+  <properties/>
+  <testcase name="exhaustedBucketReturns429AndRecovers" classname="com.processing.api.RateLimitIT" time="1.063">
+    <system-out><![CDATA[Request method:	POST
+Request URI:	http://localhost:18094/api/transactions
+Request method:	POST
+Request URI:	http://localhost:18094/api/transactions
+Request method:	POST
+Request URI:	http://localhost:18094/api/transactions
+Request method:	POST
+Request URI:	http://localhost:18094/api/transactions
+Request method:	POST
+Request URI:	http://localhost:18094/api/transactions
+Request method:	POST
+Request URI:	http://localhost:18094/api/transactions
+Request method:	POST
+Request URI:	http://localhost:18094/api/transactions
+Request method:	POST
+Request URI:	http://localhost:18094/api/transactions
+Request method:	POST
+Request URI:	http://localhost:18094/api/transactions
+]]></system-out>
+  </testcase>
+</testsuite>

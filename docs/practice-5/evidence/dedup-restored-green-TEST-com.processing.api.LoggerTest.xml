@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.2" name="com.processing.api.LoggerTest" time="5.174" tests="1" errors="0" skipped="0" failures="0">
+  <properties/>
+  <testcase name="idempotentDelivery" classname="com.processing.api.LoggerTest" time="5.132">
+    <system-out><![CDATA[Request method:	POST
+Request URI:	http://localhost:18088/api/internal/log
+Request method:	POST
+Request URI:	http://localhost:18088/api/internal/log
+Request method:	GET
+Request URI:	http://localhost:18080/api/transactions/search?pan=4000001081254777
+]]></system-out>
+  </testcase>
+</testsuite>

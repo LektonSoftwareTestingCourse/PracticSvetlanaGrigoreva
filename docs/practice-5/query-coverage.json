@@ -1,0 +1,233 @@
+{
+  "scope": "Each query through Gateway was checked against its actual URI in all three runs. Each test prepares its own data through HTTP. The four suites are part of the main stage.",
+  "encoding": "One digit per field in order. Optional filters use 0 for omitted and 1 for present. Each test generates fresh IDs. For merchantId and issuerId, 1 means the first ID (M or T), 2 the second (N or U). Limit uses 0 for 1 and 1 for maximum. Offset uses 0 or 1. Granularity uses 0 for hour and 1 for day.",
+  "checks": "Expected results are computed from unfiltered HTTP snapshots. Cards have no defined order. Search and recent use createdAt descending. CSV applies filters but ignores client pagination. Charts use UTC buckets and a half-open time interval.",
+  "command": "pwsh -File scripts/run-api-tests.ps1",
+  "required_pairs": 542,
+  "covered_pairs": 542,
+  "endpoints": {
+    "/api/cards": {
+      "tests": 36,
+      "empty_selections": 5,
+      "fields": [
+        "bin",
+        "status",
+        "issuerId",
+        "startDate",
+        "endDate",
+        "limit",
+        "offset"
+      ],
+      "rows": [
+        "0000000",
+        "1001101",
+        "0101011",
+        "1100110",
+        "1111000",
+        "0110101",
+        "1010011",
+        "0011110",
+        "0020111",
+        "1021010",
+        "0121100",
+        "1120001",
+        "1111111",
+        "0110010",
+        "1010100",
+        "0011001"
+      ],
+      "required_pairs": 96,
+      "covered_pairs": 96
+    },
+    "/api/transactions/search": {
+      "tests": 42,
+      "empty_selections": 8,
+      "fields": [
+        "pan",
+        "status",
+        "dateFrom",
+        "dateTo",
+        "merchantId",
+        "issuerId",
+        "mcc",
+        "declineReason",
+        "limit",
+        "offset"
+      ],
+      "rows": [
+        "0000000000",
+        "1011100110",
+        "0110201101",
+        "1101101011",
+        "1110010011",
+        "0101110101",
+        "1000211110",
+        "0011111000",
+        "0001021111",
+        "1010121001",
+        "0111220010",
+        "1100120100",
+        "1111011100",
+        "0100111010",
+        "1001210001",
+        "0010110111"
+      ],
+      "required_pairs": 217,
+      "covered_pairs": 217,
+      "merchantId_issuerId_pairs": 9
+    },
+    "/api/transactions/export": {
+      "tests": 42,
+      "empty_selections": 8,
+      "fields": [
+        "pan",
+        "status",
+        "dateFrom",
+        "dateTo",
+        "merchantId",
+        "issuerId",
+        "mcc",
+        "declineReason",
+        "limit",
+        "offset"
+      ],
+      "rows": [
+        "0000000000",
+        "1011100110",
+        "0110201101",
+        "1101101011",
+        "1110010011",
+        "0101110101",
+        "1000211110",
+        "0011111000",
+        "0001021111",
+        "1010121001",
+        "0111220010",
+        "1100120100",
+        "1111011100",
+        "0100111010",
+        "1001210001",
+        "0010110111"
+      ],
+      "required_pairs": 217,
+      "covered_pairs": 217,
+      "merchantId_issuerId_pairs": 9
+    },
+    "/api/dashboard/charts": {
+      "tests": 18,
+      "empty_selections": 2,
+      "fields": [
+        "granularity",
+        "from",
+        "to"
+      ],
+      "rows": [
+        "000",
+        "100",
+        "010",
+        "110",
+        "001",
+        "101",
+        "011",
+        "111"
+      ],
+      "required_pairs": 12,
+      "covered_pairs": 12
+    },
+    "/api/dashboard/recent": {
+      "tests": 4,
+      "empty_selections": 0,
+      "limit": [
+        "omitted",
+        1,
+        20,
+        500
+      ]
+    }
+  },
+  "runs": [
+    {
+      "run": 1,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "suite_tests": {
+        "CardFiltersTest": 16,
+        "DashboardTest": 10,
+        "FilterCombinationsTest": 142,
+        "SearchTest": 31
+      },
+      "total_tests": 199,
+      "covered_pairs": 542,
+      "new_tests": 142,
+      "reports": [
+        "evidence/query-filters/run-1-TEST-com.processing.api.CardFiltersTest.xml",
+        "evidence/query-filters/run-1-TEST-com.processing.api.DashboardTest.xml",
+        "evidence/query-filters/run-1-TEST-com.processing.api.FilterCombinationsTest.xml",
+        "evidence/query-filters/run-1-TEST-com.processing.api.SearchTest.xml"
+      ]
+    },
+    {
+      "run": 2,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "suite_tests": {
+        "CardFiltersTest": 16,
+        "DashboardTest": 10,
+        "FilterCombinationsTest": 142,
+        "SearchTest": 31
+      },
+      "total_tests": 199,
+      "covered_pairs": 542,
+      "new_tests": 142,
+      "reports": [
+        "evidence/query-filters/run-2-TEST-com.processing.api.CardFiltersTest.xml",
+        "evidence/query-filters/run-2-TEST-com.processing.api.DashboardTest.xml",
+        "evidence/query-filters/run-2-TEST-com.processing.api.FilterCombinationsTest.xml",
+        "evidence/query-filters/run-2-TEST-com.processing.api.SearchTest.xml"
+      ]
+    },
+    {
+      "run": 3,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "suite_tests": {
+        "CardFiltersTest": 16,
+        "DashboardTest": 10,
+        "FilterCombinationsTest": 142,
+        "SearchTest": 31
+      },
+      "total_tests": 199,
+      "covered_pairs": 542,
+      "new_tests": 142,
+      "reports": [
+        "evidence/query-filters/run-3-TEST-com.processing.api.CardFiltersTest.xml",
+        "evidence/query-filters/run-3-TEST-com.processing.api.DashboardTest.xml",
+        "evidence/query-filters/run-3-TEST-com.processing.api.FilterCombinationsTest.xml",
+        "evidence/query-filters/run-3-TEST-com.processing.api.SearchTest.xml"
+      ]
+    }
+  ],
+  "sources_sha256": {
+    "services/api-tests/src/test/java/com/processing/api/CardFiltersTest.java": "4b2b7c1c8ab7aa485f44c7535043f4bd00e5c04fae8ff0db5a90cfead1cedded",
+    "services/api-tests/src/test/java/com/processing/api/DashboardTest.java": "34ffff74abcba22c4140b48bb77ad45afc88c0629eca55b697d910eaf51b7867",
+    "services/api-tests/src/test/java/com/processing/api/FilterCombinationsTest.java": "7ae704b804d0e930f1ad72f5f1578f5054920442853dad28878bf0fe8d29c15c",
+    "services/api-tests/src/test/java/com/processing/api/SearchTest.java": "b0f1462fa9c1d9320d3a6ec5947ea28b4384b6e776d3272665ce1ae296a28184",
+    "services/api-tests/src/test/java/com/processing/api/support/Api.java": "06f0f9fc9275e03d45b64183a8ebeadfcee191b6c498dbf04e34867fb45f2f98",
+    "services/api-tests/src/test/java/com/processing/api/support/Data.java": "765301c099b6fb4b5847f569742b2f3451ac1bba7da630a7406544cb68931c5a",
+    "services/api-tests/src/test/java/com/processing/api/support/QueryChecks.java": "4012fdd3876a22b665cbe18a72a57428701245e300f882ef1d5793455b8ecc0a",
+    "services/card-management/src/main/java/com/processing/cardmanagement/controllers/CardController.java": "1640fb759a373f595f9612cd3465dede62849050381488d20e4fb8649489c5c5",
+    "services/card-management/src/main/java/com/processing/cardmanagement/repositories/CardCriteriaBuilderJpaRepositoryImpl.java": "ff58897b8872fab904cb179e5dc81d2eed426fe0076c6c2a1d485cb369575758",
+    "services/card-management/src/main/java/com/processing/cardmanagement/services/CardServiceImpl.java": "b12386c29d1e17c84537daf7c9760519dadef619946686abb4a7c0ac30699db4",
+    "services/transaction-logger/src/main/java/com/processing/transactionlogger/controller/DashboardController.java": "060b7cbac876775bc0099f055c5a732013b9b9d0eeda6d37cf0ab7bcc2133179",
+    "services/transaction-logger/src/main/java/com/processing/transactionlogger/controller/TransactionController.java": "c5424b7d6f76f159d32e702ffe6f0deca35370f4a19e0d2350e1a7fd8abdaee4",
+    "services/transaction-logger/src/main/java/com/processing/transactionlogger/repository/TransactionRepository.java": "594942c1f4a85c599dd97e56478a6aa76ae3bbc441e6054fe7644add74ec94ac",
+    "services/transaction-logger/src/main/java/com/processing/transactionlogger/service/TransactionService.java": "4b19095cc508fe08cf467a714f1cbcbe8158ed14ff5e13f8241658370cb4f857",
+    "services/transaction-logger/src/main/java/com/processing/transactionlogger/specification/ChartsFilter.java": "b222f8fbc867631ae9d03b8cb7009fd989e8a0ecdf66ff3697d584023685eb6f",
+    "services/transaction-logger/src/main/java/com/processing/transactionlogger/specification/OffsetBasedPageRequest.java": "d42dad658f1fa15dc2441e8a8ccc008b2157f4d9d746204baab209475babea2e",
+    "services/transaction-logger/src/main/java/com/processing/transactionlogger/specification/TransactionFilter.java": "d965ee8cf7481f3a6d52d6e956d7d4f3ac1a3c24ca806ce52965bbf23afa7a02",
+    "services/transaction-logger/src/main/java/com/processing/transactionlogger/specification/TransactionSpecification.java": "92fd7a4a5070276d406b9d92b15c4ce395271361cfcf17eef0202392a41a2cb0"
+  }
+}

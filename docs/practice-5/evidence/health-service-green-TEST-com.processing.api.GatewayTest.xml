@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.2" name="com.processing.api.GatewayTest" time="5.283" tests="1" errors="0" skipped="0" failures="0">
+  <properties/>
+  <testcase name="healthContract" classname="com.processing.api.GatewayTest" time="5.209">
+    <system-out><![CDATA[Request method:	GET
+Request URI:	http://localhost:18080/health
+]]></system-out>
+  </testcase>
+</testsuite>

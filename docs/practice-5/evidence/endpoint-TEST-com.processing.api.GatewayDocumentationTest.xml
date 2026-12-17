@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.2" name="com.processing.api.GatewayDocumentationTest" time="1.139" tests="9" errors="0" skipped="0" failures="0">
+  <properties/>
+  <testcase name="yamlDocument" classname="com.processing.api.GatewayDocumentationTest" time="0.245">
+    <system-out><![CDATA[Request method:	GET
+Request URI:	http://localhost:18080/v3/api-docs.yaml
+]]></system-out>
+  </testcase>
+  <testcase name="openApiDocument(String, String)[1]" classname="com.processing.api.GatewayDocumentationTest" time="0.403">
+    <system-out><![CDATA[Request method:	GET
+Request URI:	http://localhost:18080/switch-docs
+]]></system-out>
+  </testcase>
+  <testcase name="openApiDocument(String, String)[2]" classname="com.processing.api.GatewayDocumentationTest" time="0.103">
+    <system-out><![CDATA[Request method:	GET
+Request URI:	http://localhost:18080/logger-docs
+]]></system-out>
+  </testcase>
+  <testcase name="openApiDocument(String, String)[3]" classname="com.processing.api.GatewayDocumentationTest" time="0.088">
+    <system-out><![CDATA[Request method:	GET
+Request URI:	http://localhost:18080/terminal-docs
+]]></system-out>
+  </testcase>
+  <testcase name="openApiDocument(String, String)[4]" classname="com.processing.api.GatewayDocumentationTest" time="0.061">
+    <system-out><![CDATA[Request method:	GET
+Request URI:	http://localhost:18080/merchant-docs
+]]></system-out>
+  </testcase>
+  <testcase name="openApiDocument(String, String)[5]" classname="com.processing.api.GatewayDocumentationTest" time="0.082">
+    <system-out><![CDATA[Request method:	GET
+Request URI:	http://localhost:18080/cards-docs
+]]></system-out>
+  </testcase>
+  <testcase name="openApiDocument(String, String)[6]" classname="com.processing.api.GatewayDocumentationTest" time="0.034">
+    <system-out><![CDATA[Request method:	GET
+Request URI:	http://localhost:18080/v3/api-docs
+]]></system-out>
+  </testcase>
+  <testcase name="swaggerConfiguration" classname="com.processing.api.GatewayDocumentationTest" time="0.031">
+    <system-out><![CDATA[Request method:	GET
+Request URI:	http://localhost:18080/v3/api-docs/swagger-config
+]]></system-out>
+  </testcase>
+  <testcase name="swaggerUiRedirectAndPage" classname="com.processing.api.GatewayDocumentationTest" time="0.084">
+    <system-out><![CDATA[Request method:	GET
+Request URI:	http://localhost:18080/docs
+Request method:	GET
+Request URI:	http://localhost:18080/docs
+]]></system-out>
+  </testcase>
+</testsuite>

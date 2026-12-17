@@ -1,0 +1,360 @@
+# Isolated HTTP API test stack; only its own volume is removed.
+name: smp-lab5
+services:
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: smp_user
+      POSTGRES_PASSWORD: smp_password
+      POSTGRES_DB: smp_db
+    volumes:
+    - pg_data:/var/lib/postgresql/data
+    networks:
+    - smp-network
+    healthcheck:
+      test:
+      - CMD-SHELL
+      - pg_isready -U smp_user -d smp_db
+      interval: 5s
+      timeout: 5s
+      retries: 5
+    ports:
+    - 127.0.0.1:15432:5432
+  rabbitmq:
+    image: rabbitmq:3.13-management
+    environment:
+    - RABBITMQ_DEFAULT_USER=smp
+    - RABBITMQ_DEFAULT_PASS=smp
+    networks:
+    - smp-network
+    healthcheck:
+      test:
+      - CMD
+      - rabbitmq-diagnostics
+      - check_running
+      interval: 15s
+      timeout: 10s
+      retries: 5
+      start_period: 20s
+  bin-lookup:
+    build:
+      context: .
+      dockerfile: services/bin-lookup/Dockerfile
+    networks:
+    - smp-network
+    healthcheck:
+      test:
+      - CMD
+      - wget
+      - -qO-
+      - http://localhost:8080/actuator/health
+      interval: 15s
+      timeout: 5s
+      retries: 3
+      start_period: 30s
+    ports:
+    - 127.0.0.1:18096:8080
+  card-management:
+    build:
+      context: .
+      dockerfile: services/card-management/Dockerfile
+    environment:
+    - SERVER_PORT=8080
+    - POSTGRES_HOST=postgres
+    - POSTGRES_PORT=5432
+    - POSTGRES_USER=smp_user
+    - POSTGRES_PASSWORD=smp_password
+    - POSTGRES_DB=smp_db
+    - SPRING_RABBITMQ_HOST=rabbitmq
+    - SPRING_RABBITMQ_PORT=5672
+    - SPRING_RABBITMQ_USERNAME=smp
+    - SPRING_RABBITMQ_PASSWORD=smp
+    depends_on:
+      postgres:
+        condition: service_healthy
+      rabbitmq:
+        condition: service_healthy
+    networks:
+    - smp-network
+    healthcheck:
+      test:
+      - CMD
+      - wget
+      - -qO-
+      - http://localhost:8080/health
+      interval: 15s
+      timeout: 5s
+      retries: 3
+      start_period: 40s
+    ports:
+    - 127.0.0.1:18081:8080
+  authorization:
+    build:
+      context: .
+      dockerfile: services/authorization/Dockerfile
+    environment:
+    - SERVER_PORT=8080
+    - POSTGRES_HOST=postgres
+    - POSTGRES_PORT=5432
+    - POSTGRES_USER=smp_user
+    - POSTGRES_PASSWORD=smp_password
+    - POSTGRES_DB=smp_db
+    - BIN_LOOKUP_URL=http://bin-lookup:8080
+    - CARD_MGMT_URL=http://card-management:8080
+    depends_on:
+      postgres:
+        condition: service_healthy
+      card-management:
+        condition: service_started
+    networks:
+    - smp-network
+    healthcheck:
+      test:
+      - CMD
+      - wget
+      - -qO-
+      - http://localhost:8080/health
+      interval: 15s
+      timeout: 5s
+      retries: 3
+      start_period: 40s
+    ports:
+    - 127.0.0.1:18083:8080
+  transaction-logger:
+    build:
+      context: .
+      dockerfile: services/transaction-logger/Dockerfile
+    environment:
+    - SERVER_PORT=8080
+    - SPRING_AMQP_DESERIALIZATION_TRUST_ALL=true
+    - POSTGRES_HOST=postgres
+    - POSTGRES_PORT=5432
+    - POSTGRES_USER=smp_user
+    - POSTGRES_PASSWORD=smp_password
+    - POSTGRES_DB=smp_db
+    - DASHBOARD_ORIGIN=http://localhost:3000
+    - SPRING_RABBITMQ_HOST=rabbitmq
+    - SPRING_RABBITMQ_PORT=5672
+    - SPRING_RABBITMQ_USERNAME=smp
+    - SPRING_RABBITMQ_PASSWORD=smp
+    - SPRING_DATASOURCE_HIKARI_CONNECTION_TIMEOUT=2000
+    depends_on:
+      postgres:
+        condition: service_healthy
+      rabbitmq:
+        condition: service_healthy
+    networks:
+    - smp-network
+    healthcheck:
+      test:
+      - CMD
+      - wget
+      - -qO-
+      - http://localhost:8080/health
+      interval: 15s
+      timeout: 5s
+      retries: 3
+      start_period: 40s
+    ports:
+    - 127.0.0.1:18088:8080
+  switch:
+    build:
+      context: .
+      dockerfile: services/switch/Dockerfile
+    environment:
+    - SERVER_PORT=8080
+    - AUTH_URL=http://authorization:8080
+    - LOGGER_URL=http://transaction-logger:8080
+    - MERCHANT_URL=http://merchant-acquirer:8080
+    - SPRING_RABBITMQ_HOST=rabbitmq
+    - SPRING_RABBITMQ_PORT=5672
+    - SPRING_RABBITMQ_USERNAME=smp
+    - SPRING_RABBITMQ_PASSWORD=smp
+    depends_on:
+      authorization:
+        condition: service_started
+      transaction-logger:
+        condition: service_started
+      rabbitmq:
+        condition: service_healthy
+    networks:
+    - smp-network
+    healthcheck:
+      test:
+      - CMD
+      - wget
+      - -qO-
+      - http://localhost:8080/health
+      interval: 15s
+      timeout: 5s
+      retries: 3
+      start_period: 40s
+    ports:
+    - 127.0.0.1:18082:8080
+  gateway:
+    build:
+      context: .
+      dockerfile: services/gateway/Dockerfile
+    stop_grace_period: 35s
+    environment:
+    - SERVER_PORT=8080
+    - GATEWAY_SHUTDOWN_DRAIN_PERIOD=2s
+    - TRANSACTIONS_RATE_LIMIT_CAPACITY=100
+    - TRANSACTIONS_RATE_LIMIT_REFILL_PER_SECOND=100
+    - TRANSACTIONS_RATE_LIMIT_BUCKET_TTL=10m
+    - TRANSACTIONS_RATE_LIMIT_MAX_BUCKETS=10000
+    - SWITCH_URL=http://switch:8080
+    - AUTH_URL=http://authorization:8080
+    - CARD_MGMT_URL=http://card-management:8080
+    - LOGGER_URL=http://transaction-logger:8080
+    - TERMINAL_SIM_URL=http://terminal-simulator:8080
+    - MERCHANT_SIM_URL=http://merchant-acquirer:8080
+    depends_on:
+    - switch
+    - card-management
+    - transaction-logger
+    networks:
+    - smp-network
+    healthcheck:
+      test:
+      - CMD
+      - wget
+      - -qO-
+      - http://localhost:8080/health
+      interval: 15s
+      timeout: 5s
+      retries: 3
+      start_period: 40s
+    ports:
+    - 127.0.0.1:18080:8080
+  merchant-acquirer:
+    build:
+      context: .
+      dockerfile: services/merchant-acquirer/Dockerfile
+    environment:
+    - SERVER_PORT=8080
+    - GATEWAY_URL=http://gateway:8080
+    - POSTGRES_HOST=postgres
+    - POSTGRES_PORT=5432
+    - POSTGRES_USER=smp_user
+    - POSTGRES_PASSWORD=smp_password
+    - POSTGRES_DB=smp_db
+    - SPRING_FLYWAY_BASELINE_ON_MIGRATE=true
+    - SPRING_FLYWAY_BASELINE_VERSION=0
+    depends_on:
+    - gateway
+    networks:
+    - smp-network
+    healthcheck:
+      test:
+      - CMD
+      - wget
+      - -qO-
+      - http://localhost:8080/health
+      interval: 15s
+      timeout: 5s
+      retries: 3
+      start_period: 40s
+    ports:
+    - 127.0.0.1:18084:8080
+  terminal-simulator:
+    build:
+      context: .
+      dockerfile: services/terminal-simulator/Dockerfile
+    environment:
+    - SERVER_PORT=8080
+    - GATEWAY_URL=http://gateway:8080
+    - CARD_MGMT_URL=http://card-management:8080
+    depends_on:
+    - gateway
+    - card-management
+    networks:
+    - smp-network
+    healthcheck:
+      test:
+      - CMD
+      - wget
+      - -qO-
+      - http://localhost:8080/health
+      interval: 15s
+      timeout: 5s
+      retries: 3
+      start_period: 40s
+    ports:
+    - 127.0.0.1:18085:8080
+  authorization-fault:
+    build:
+      context: .
+      dockerfile: services/authorization/Dockerfile
+    environment:
+    - SERVER_PORT=8080
+    - POSTGRES_HOST=postgres
+    - POSTGRES_PORT=5432
+    - POSTGRES_USER=smp_user
+    - POSTGRES_PASSWORD=smp_password
+    - POSTGRES_DB=smp_db
+    - BIN_LOOKUP_URL=http://bin-lookup:8080
+    - CARD_MGMT_URL=http://host.docker.internal:19091
+    depends_on:
+      postgres:
+        condition: service_healthy
+      card-management:
+        condition: service_started
+    networks:
+    - smp-network
+    healthcheck:
+      test:
+      - CMD
+      - wget
+      - -qO-
+      - http://localhost:8080/v3/api-docs
+      interval: 15s
+      timeout: 5s
+      retries: 3
+      start_period: 40s
+    ports:
+    - 127.0.0.1:18093:8080
+    extra_hosts:
+    - host.docker.internal:host-gateway
+  gateway-rate:
+    build:
+      context: .
+      dockerfile: services/gateway/Dockerfile
+    stop_grace_period: 35s
+    environment:
+    - SERVER_PORT=8080
+    - GATEWAY_SHUTDOWN_DRAIN_PERIOD=2s
+    - TRANSACTIONS_RATE_LIMIT_BUCKET_TTL=10m
+    - TRANSACTIONS_RATE_LIMIT_MAX_BUCKETS=10000
+    # Dedicated gateway for rate limits and connection refusal (no DNS dependency).
+    - SWITCH_URL=http://localhost:19110
+    - AUTH_URL=http://authorization:8080
+    - CARD_MGMT_URL=http://card-management:8080
+    - LOGGER_URL=http://transaction-logger:8080
+    - TERMINAL_SIM_URL=http://terminal-simulator:8080
+    - MERCHANT_SIM_URL=http://merchant-acquirer:8080
+    - TRANSACTIONS_RATE_LIMIT_CAPACITY=1
+    - TRANSACTIONS_RATE_LIMIT_REFILL_PER_SECOND=1
+    depends_on:
+    - switch
+    - card-management
+    - transaction-logger
+    networks:
+    - smp-network
+    healthcheck:
+      test:
+      - CMD
+      - wget
+      - -qO-
+      - http://localhost:8080/actuator/health
+      interval: 15s
+      timeout: 5s
+      retries: 3
+      start_period: 40s
+    ports:
+    - 127.0.0.1:18094:8080
+networks:
+  smp-network:
+    driver: bridge
+volumes:
+  pg_data: {}

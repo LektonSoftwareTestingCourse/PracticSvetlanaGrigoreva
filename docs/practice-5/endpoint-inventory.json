@@ -1,0 +1,1056 @@
+{
+  "sources": {
+    "docs/api-spec.md": "bed36c9660f4c89423b29f61e0a18affc2511962d4c3003e5d945ee813aa9744",
+    "services/authorization/src/main/java/com/processing/authorization/controller/AuthControllerImpl.java": "a26edafd510063241ba873ca3fd08185c2b19b2c493eabc4987b85f706f05986",
+    "services/authorization/src/main/java/com/processing/authorization/controller/HealthControllerImpl.java": "a6f799b1119a7aeeb5b0308c31311aa70c92a5c6adc53b29dbe58d6d6b8af8ce",
+    "services/bin-lookup/src/main/java/com/processing/binlookup/controller/BinLookupController.java": "0cf97d4630caea1316bd96aceac8da28b282960b8ac6ba620ad1eb7d639b17ed",
+    "services/card-management/src/main/java/com/processing/cardmanagement/controllers/BinIssuerController.java": "36b8a0057cf318bcb9381a32651c3a1835ff101ba31ab5976a4b8ff1e7f00282",
+    "services/card-management/src/main/java/com/processing/cardmanagement/controllers/CardController.java": "1640fb759a373f595f9612cd3465dede62849050381488d20e4fb8649489c5c5",
+    "services/card-management/src/main/java/com/processing/cardmanagement/controllers/CardGeneratorController.java": "feaf29067ffa0b81b08858a8cdc34906fd4b6aacb8bba2150052c8f68b1cc984",
+    "services/card-management/src/main/java/com/processing/cardmanagement/controllers/CardManagementHealthController.java": "b3d79ea71fa13c50f0431ce9989f37c6d1d0069f5ff09ca12e8a08ae67a8c91d",
+    "services/gateway/src/main/java/com/processing/gateway/health/HealthController.java": "7ae17326ef3e924fc5eafb6b835d8451818dbea32833e9c964feaea56d2722ea",
+    "services/gateway/src/main/resources/application.yml": "6f637637051cb758558fa0863eb018cbf5937e01f9777c0f0263aae05f7ebbea",
+    "services/merchant-acquirer/src/main/java/com/processing/merchantacquirer/controller/HealthController.java": "5e055cb27e2e603e6df956ab5904cc19d3fc225e76ca34adf8060defd38f18d0",
+    "services/merchant-acquirer/src/main/java/com/processing/merchantacquirer/controller/SimulationController.java": "e6888726a6dc468418a67106cbcca67aaba0ed31abc6a7218cf2523eab8e56e2",
+    "services/notification-service/src/main/java/com/processing/notification/controller/NotificationController.java": "2223689e4d7bebde41681d9835e266caa688e87ee72b4bf21b310c466dcf2ab7",
+    "services/switch/src/main/java/com/processing/controller/HealthController.java": "6bbfbfe9713ef27db14f67b3e80175220851e1ba127cda3401e60d81b4c7099a",
+    "services/switch/src/main/java/com/processing/controller/RouteController.java": "d48ccde96764714b2c9707d7ff66dd2aec2992a77c4535dd167f636833b0f943",
+    "services/terminal-simulator/src/main/java/com/processing/terminalsimulator/controller/HealthController.java": "af79a4f1a529a81ea374ea1c9f39dcadceb5ab3cd66907668d15419e73f0b8f7",
+    "services/terminal-simulator/src/main/java/com/processing/terminalsimulator/controller/TerminalSimulatorController.java": "566ac704c48dc5fe169d8970277e35cc5c0f2ed879bd793d952e4d9ed0a9b415",
+    "services/transaction-logger/src/main/java/com/processing/transactionlogger/controller/DashboardController.java": "060b7cbac876775bc0099f055c5a732013b9b9d0eeda6d37cf0ab7bcc2133179",
+    "services/transaction-logger/src/main/java/com/processing/transactionlogger/controller/HealthController.java": "531b95edb4f71e7f228d6253001c6ea62b24db76bb9a4ecd3bce1b02f2272d72",
+    "services/transaction-logger/src/main/java/com/processing/transactionlogger/controller/InternalTransactionController.java": "a163e3c7e2ffb4e33cf16d1d8adf0f9966682390d5e441d9c5c442cdb6142177",
+    "services/transaction-logger/src/main/java/com/processing/transactionlogger/controller/TransactionController.java": "c5424b7d6f76f159d32e702ffe6f0deca35370f4a19e0d2350e1a7fd8abdaee4"
+  },
+  "scope": "Все HTTP-эндпоинты Gateway и внутренние HTTP-эндпоинты цепочки авторизации и логирования. Статические JS/CSS/изображения Swagger UI — ресурсы, не самостоятельные API-контракты.",
+  "summary": {
+    "in_scope": 53,
+    "excluded": 2
+  },
+  "endpoints": [
+    {
+      "service": "authorization",
+      "method": "POST",
+      "path": "/api/internal/authorize",
+      "specification": [
+        "docs/api-spec.md:258"
+      ],
+      "controller": "services/authorization/src/main/java/com/processing/authorization/controller/AuthControllerImpl.java:38",
+      "gateway": [],
+      "in_scope": true,
+      "tests": [
+        "AuthorizationTest.businessDeclines",
+        "AuthorizationTest.balanceAndLimitInclusiveBoundary",
+        "BusinessDeclinePathsIT.unknownReasonAtEachClientOperation",
+        "BusinessDeclinePathsIT.unavailableDependencyAtEachClientOperation",
+        "BusinessDeclinePathsIT.unavailableDatabaseAfterRetry",
+        "BusinessDeclinePathsIT.unknownReasonForDeletedCardState",
+        "BusinessDeclinePathsIT.accumulatedDailyLimit",
+        "ValidationContractsIT.everyInputRule(String, JsonNode)"
+      ],
+      "exclusion": null
+    },
+    {
+      "service": "authorization",
+      "method": "POST",
+      "path": "/api/internal/rollback",
+      "specification": [],
+      "controller": "services/authorization/src/main/java/com/processing/authorization/controller/AuthControllerImpl.java:90",
+      "gateway": [],
+      "in_scope": true,
+      "tests": [
+        "AuthorizationTest.rollbackAndNoDelayedDebit",
+        "BusinessDeclinePathsIT.unknownReasonAtEachClientOperation",
+        "BusinessDeclinePathsIT.unavailableDependencyAtEachClientOperation",
+        "ValidationContractsIT.everyInputRule(String, JsonNode)"
+      ],
+      "exclusion": null
+    },
+    {
+      "service": "authorization",
+      "method": "GET",
+      "path": "/health",
+      "specification": [],
+      "controller": "services/authorization/src/main/java/com/processing/authorization/controller/HealthControllerImpl.java:29",
+      "gateway": [],
+      "in_scope": true,
+      "tests": [
+        "InternalServiceEndpointsTest.serviceHealth"
+      ],
+      "exclusion": null
+    },
+    {
+      "service": "bin-lookup",
+      "method": "GET",
+      "path": "/api/bin/{bin}",
+      "specification": [],
+      "controller": "services/bin-lookup/src/main/java/com/processing/binlookup/controller/BinLookupController.java:38",
+      "gateway": [],
+      "in_scope": true,
+      "tests": [
+        "InternalServiceEndpointsTest.binLookupUsedByAuthorization"
+      ],
+      "exclusion": null
+    },
+    {
+      "service": "card-management",
+      "method": "GET",
+      "path": "/api/bins",
+      "specification": [],
+      "controller": "services/card-management/src/main/java/com/processing/cardmanagement/controllers/BinIssuerController.java:31",
+      "gateway": [],
+      "in_scope": true,
+      "tests": [
+        "BinsTest.internalBinLifecycle"
+      ],
+      "exclusion": null
+    },
+    {
+      "service": "card-management",
+      "method": "GET",
+      "path": "/api/bins/{bin}",
+      "specification": [],
+      "controller": "services/card-management/src/main/java/com/processing/cardmanagement/controllers/BinIssuerController.java:43",
+      "gateway": [],
+      "in_scope": true,
+      "tests": [
+        "BinsTest.internalBinLifecycle"
+      ],
+      "exclusion": null
+    },
+    {
+      "service": "card-management",
+      "method": "POST",
+      "path": "/api/bins",
+      "specification": [],
+      "controller": "services/card-management/src/main/java/com/processing/cardmanagement/controllers/BinIssuerController.java:58",
+      "gateway": [],
+      "in_scope": true,
+      "tests": [
+        "BinsTest.internalBinLifecycle",
+        "ValidationContractsIT.everyInputRule(String, JsonNode)",
+        "ValidationContractsIT.nullableBinIsRejectedAfterDtoValidation(boolean)",
+        "ValidationContractsIT.issuerAnnotationIsNotAnActiveConstraint(String)"
+      ],
+      "exclusion": null
+    },
+    {
+      "service": "card-management",
+      "method": "DELETE",
+      "path": "/api/bins/{bin}",
+      "specification": [],
+      "controller": "services/card-management/src/main/java/com/processing/cardmanagement/controllers/BinIssuerController.java:70",
+      "gateway": [],
+      "in_scope": true,
+      "tests": [
+        "BinsTest.internalBinLifecycle"
+      ],
+      "exclusion": null
+    },
+    {
+      "service": "card-management",
+      "method": "POST",
+      "path": "/api/cards",
+      "specification": [
+        "docs/api-spec.md:43"
+      ],
+      "controller": "services/card-management/src/main/java/com/processing/cardmanagement/controllers/CardController.java:49",
+      "gateway": [
+        {
+          "route": "cards",
+          "path": "/api/cards"
+        }
+      ],
+      "in_scope": true,
+      "tests": [
+        "CardsTest.createReadPatchAndCache",
+        "ValidationContractsIT.everyInputRule(String, JsonNode)"
+      ],
+      "exclusion": null
+    },
+    {
+      "service": "card-management",
+      "method": "GET",
+      "path": "/api/cards/{pan}",
+      "specification": [
+        "docs/api-spec.md:99"
+      ],
+      "controller": "services/card-management/src/main/java/com/processing/cardmanagement/controllers/CardController.java:73",
+      "gateway": [
+        {
+          "route": "cards",
+          "path": "/api/cards/{pan}"
+        }
+      ],
+      "in_scope": true,
+      "tests": [
+        "CardsTest.createReadPatchAndCache",
+        "CardsTest.invalidPan",
+        "ValidationContractsIT.everyInputRule(String, JsonNode)",
+        "OutageContractsIT.switchDnsFailure",
+        "OutageContractsIT.brokerFailureRollsBackAndNeverAppears"
+      ],
+      "exclusion": null
+    },
+    {
+      "service": "card-management",
+      "method": "GET",
+      "path": "/api/cards",
+      "specification": [],
+      "controller": "services/card-management/src/main/java/com/processing/cardmanagement/controllers/CardController.java:85",
+      "gateway": [
+        {
+          "route": "cards",
+          "path": "/api/cards"
+        }
+      ],
+      "in_scope": true,
+      "tests": [
+        "CardFiltersTest.pairwiseCardFilters",
+        "CardsTest.listWithAllFilters",
+        "FilterCombinationsTest.allCardFactorsVary",
+        "FilterCombinationsTest.defaultParameters",
+        "FilterCombinationsTest.distinctCardIssuers",
+        "FilterCombinationsTest.eachCardStatus",
+        "FilterCombinationsTest.emptyCardSelection",
+        "FilterCombinationsTest.inclusiveCardDateBoundary",
+        "FilterCombinationsTest.invertedRanges",
+        "FilterCombinationsTest.offsetBeyondLastPage",
+        "ValidationContractsIT.everyInputRule(String, JsonNode)"
+      ],
+      "exclusion": null
+    },
+    {
+      "service": "card-management",
+      "method": "PATCH",
+      "path": "/api/cards/{pan}",
+      "specification": [],
+      "controller": "services/card-management/src/main/java/com/processing/cardmanagement/controllers/CardController.java:176",
+      "gateway": [
+        {
+          "route": "cards",
+          "path": "/api/cards/{pan}"
+        }
+      ],
+      "in_scope": true,
+      "tests": [
+        "CardsTest.createReadPatchAndCache",
+        "ValidationContractsIT.everyInputRule(String, JsonNode)",
+        "ValidationContractsIT.patchLimitRelationUsesRealDomain(int)"
+      ],
+      "exclusion": null
+    },
+    {
+      "service": "card-management",
+      "method": "DELETE",
+      "path": "/api/cards/{pan}",
+      "specification": [],
+      "controller": "services/card-management/src/main/java/com/processing/cardmanagement/controllers/CardController.java:200",
+      "gateway": [
+        {
+          "route": "cards",
+          "path": "/api/cards/{pan}"
+        }
+      ],
+      "in_scope": true,
+      "tests": [
+        "CardsTest.deleteTwice",
+        "ValidationContractsIT.everyInputRule(String, JsonNode)"
+      ],
+      "exclusion": null
+    },
+    {
+      "service": "card-management",
+      "method": "POST",
+      "path": "/api/cards/{pan}/reserve",
+      "specification": [],
+      "controller": "services/card-management/src/main/java/com/processing/cardmanagement/controllers/CardController.java:218",
+      "gateway": [
+        {
+          "route": "cards",
+          "path": "/api/cards/{pan}/reserve"
+        }
+      ],
+      "in_scope": true,
+      "tests": [
+        "ReservationsTest.reserveDuplicateAndRollback",
+        "ValidationContractsIT.everyInputRule(String, JsonNode)",
+        "ValidationContractsIT.nullableReserveAmountReachesActualFailure(boolean)"
+      ],
+      "exclusion": null
+    },
+    {
+      "service": "card-management",
+      "method": "POST",
+      "path": "/api/cards/{pan}/rollback",
+      "specification": [],
+      "controller": "services/card-management/src/main/java/com/processing/cardmanagement/controllers/CardController.java:242",
+      "gateway": [
+        {
+          "route": "cards",
+          "path": "/api/cards/{pan}/rollback"
+        }
+      ],
+      "in_scope": true,
+      "tests": [
+        "ReservationsTest.reserveDuplicateAndRollback",
+        "ValidationContractsIT.everyInputRule(String, JsonNode)"
+      ],
+      "exclusion": null
+    },
+    {
+      "service": "card-management",
+      "method": "POST",
+      "path": "/api/cards/bulk-update",
+      "specification": [],
+      "controller": "services/card-management/src/main/java/com/processing/cardmanagement/controllers/CardController.java:256",
+      "gateway": [
+        {
+          "route": "cards",
+          "path": "/api/cards/bulk-update"
+        }
+      ],
+      "in_scope": true,
+      "tests": [
+        "CardsTest.bulkUpdateOnlyOwnPan",
+        "ValidationContractsIT.everyInputRule(String, JsonNode)"
+      ],
+      "exclusion": null
+    },
+    {
+      "service": "card-management",
+      "method": "POST",
+      "path": "/api/cards/generate",
+      "specification": [
+        "docs/api-spec.md:79"
+      ],
+      "controller": "services/card-management/src/main/java/com/processing/cardmanagement/controllers/CardGeneratorController.java:41",
+      "gateway": [
+        {
+          "route": "cards",
+          "path": "/api/cards/generate"
+        }
+      ],
+      "in_scope": true,
+      "tests": [
+        "CardsTest.generate",
+        "ValidationContractsIT.generatorMaximumIsCheckedByRealService(int)",
+        "ValidationContractsIT.everyInputRule(String, JsonNode)"
+      ],
+      "exclusion": null
+    },
+    {
+      "service": "card-management",
+      "method": "GET",
+      "path": "/health",
+      "specification": [],
+      "controller": "services/card-management/src/main/java/com/processing/cardmanagement/controllers/CardManagementHealthController.java:22",
+      "gateway": [],
+      "in_scope": true,
+      "tests": [
+        "InternalServiceEndpointsTest.serviceHealth"
+      ],
+      "exclusion": null
+    },
+    {
+      "service": "gateway",
+      "method": "GET",
+      "path": "/health",
+      "specification": [
+        "docs/api-spec.md:21"
+      ],
+      "controller": "services/gateway/src/main/java/com/processing/gateway/health/HealthController.java:26",
+      "gateway": [],
+      "in_scope": true,
+      "tests": [
+        "GatewayTest.healthContract",
+        "OutageContractsIT.switchDnsFailure",
+        "OutageContractsIT.connectionRefusedOpensCircuit"
+      ],
+      "exclusion": null
+    },
+    {
+      "service": "merchant-acquirer",
+      "method": "GET",
+      "path": "/health",
+      "specification": [],
+      "controller": "services/merchant-acquirer/src/main/java/com/processing/merchantacquirer/controller/HealthController.java:34",
+      "gateway": [],
+      "in_scope": true,
+      "tests": [
+        "InternalServiceEndpointsTest.serviceHealth"
+      ],
+      "exclusion": null
+    },
+    {
+      "service": "merchant-acquirer",
+      "method": "POST",
+      "path": "/api/simulator/merchant/run",
+      "specification": [
+        "docs/api-spec.md:200"
+      ],
+      "controller": "services/merchant-acquirer/src/main/java/com/processing/merchantacquirer/controller/SimulationController.java:82",
+      "gateway": [
+        {
+          "route": "merchant",
+          "path": "/api/simulator/merchant/run"
+        }
+      ],
+      "in_scope": true,
+      "tests": [
+        "SimulatorTest.merchantScenarios",
+        "ValidationContractsIT.everyInputRule(String, JsonNode)"
+      ],
+      "exclusion": null
+    },
+    {
+      "service": "merchant-acquirer",
+      "method": "GET",
+      "path": "/api/simulator/merchants",
+      "specification": [],
+      "controller": "services/merchant-acquirer/src/main/java/com/processing/merchantacquirer/controller/SimulationController.java:98",
+      "gateway": [],
+      "in_scope": true,
+      "tests": [
+        "SimulatorTest.merchantListIsNotRoutedByGateway"
+      ],
+      "exclusion": null
+    },
+    {
+      "service": "merchant-acquirer",
+      "method": "POST",
+      "path": "/api/simulator/merchant/fee",
+      "specification": [],
+      "controller": "services/merchant-acquirer/src/main/java/com/processing/merchantacquirer/controller/SimulationController.java:121",
+      "gateway": [
+        {
+          "route": "merchant",
+          "path": "/api/simulator/merchant/fee"
+        }
+      ],
+      "in_scope": true,
+      "tests": [
+        "RemainingContractsTest.feeForOwnSimulation",
+        "ValidationContractsIT.everyInputRule(String, JsonNode)"
+      ],
+      "exclusion": null
+    },
+    {
+      "service": "notification-service",
+      "method": "GET",
+      "path": "/api/notifications",
+      "specification": [],
+      "controller": "services/notification-service/src/main/java/com/processing/notification/controller/NotificationController.java:35",
+      "gateway": [],
+      "in_scope": false,
+      "tests": [],
+      "exclusion": "Нет маршрута Gateway; просмотр асинхронных уведомлений не участвует в синхронной цепочке авторизации/логирования."
+    },
+    {
+      "service": "switch",
+      "method": "GET",
+      "path": "/health",
+      "specification": [],
+      "controller": "services/switch/src/main/java/com/processing/controller/HealthController.java:35",
+      "gateway": [],
+      "in_scope": true,
+      "tests": [
+        "InternalServiceEndpointsTest.serviceHealth"
+      ],
+      "exclusion": null
+    },
+    {
+      "service": "switch",
+      "method": "POST",
+      "path": "/api/internal/route",
+      "specification": [
+        "docs/api-spec.md:110",
+        "docs/api-spec.md:253"
+      ],
+      "controller": "services/switch/src/main/java/com/processing/controller/RouteController.java:44",
+      "gateway": [
+        {
+          "route": "switch",
+          "path": "/api/transactions"
+        }
+      ],
+      "in_scope": true,
+      "tests": [
+        "RoutingTest.internalRoute",
+        "GatewayTest.approvedThroughGatewayReachesSearch",
+        "SwitchValidationIT.missingValidAllowsInvalidDtoToReachService(String, Object)",
+        "OutageContractsIT.switchDnsFailure",
+        "OutageContractsIT.connectionRefusedOpensCircuit",
+        "OutageContractsIT.brokerFailureRollsBackAndNeverAppears"
+      ],
+      "exclusion": null
+    },
+    {
+      "service": "terminal-simulator",
+      "method": "GET",
+      "path": "/health",
+      "specification": [],
+      "controller": "services/terminal-simulator/src/main/java/com/processing/terminalsimulator/controller/HealthController.java:13",
+      "gateway": [],
+      "in_scope": true,
+      "tests": [
+        "InternalServiceEndpointsTest.serviceHealth"
+      ],
+      "exclusion": null
+    },
+    {
+      "service": "terminal-simulator",
+      "method": "POST",
+      "path": "/api/simulator/terminal/run",
+      "specification": [
+        "docs/api-spec.md:175"
+      ],
+      "controller": "services/terminal-simulator/src/main/java/com/processing/terminalsimulator/controller/TerminalSimulatorController.java:23",
+      "gateway": [
+        {
+          "route": "terminal",
+          "path": "/api/simulator/terminal/run"
+        }
+      ],
+      "in_scope": true,
+      "tests": [
+        "SimulatorTest.terminalScenarios",
+        "ValidationContractsIT.everyInputRule(String, JsonNode)"
+      ],
+      "exclusion": null
+    },
+    {
+      "service": "terminal-simulator",
+      "method": "POST",
+      "path": "/api/simulator/terminal/start-continuous",
+      "specification": [],
+      "controller": "services/terminal-simulator/src/main/java/com/processing/terminalsimulator/controller/TerminalSimulatorController.java:29",
+      "gateway": [
+        {
+          "route": "terminal",
+          "path": "/api/simulator/terminal/start-continuous"
+        }
+      ],
+      "in_scope": true,
+      "tests": [
+        "ContinuousSimulatorTest.continuousLifecycle",
+        "ValidationContractsIT.everyInputRule(String, JsonNode)"
+      ],
+      "exclusion": null
+    },
+    {
+      "service": "terminal-simulator",
+      "method": "POST",
+      "path": "/api/simulator/terminal/stop",
+      "specification": [],
+      "controller": "services/terminal-simulator/src/main/java/com/processing/terminalsimulator/controller/TerminalSimulatorController.java:38",
+      "gateway": [
+        {
+          "route": "terminal",
+          "path": "/api/simulator/terminal/stop"
+        }
+      ],
+      "in_scope": true,
+      "tests": [
+        "ContinuousSimulatorTest.continuousLifecycle"
+      ],
+      "exclusion": null
+    },
+    {
+      "service": "transaction-logger",
+      "method": "GET",
+      "path": "/api/dashboard/stats",
+      "specification": [
+        "docs/api-spec.md:220"
+      ],
+      "controller": "services/transaction-logger/src/main/java/com/processing/transactionlogger/controller/DashboardController.java:44",
+      "gateway": [
+        {
+          "route": "dashboard",
+          "path": "/api/dashboard/stats"
+        }
+      ],
+      "in_scope": true,
+      "tests": [
+        "DashboardTest.statsInvariants",
+        "OutageContractsIT.loggerDatabaseUnavailable"
+      ],
+      "exclusion": null
+    },
+    {
+      "service": "transaction-logger",
+      "method": "GET",
+      "path": "/api/dashboard/recent",
+      "specification": [
+        "docs/api-spec.md:237"
+      ],
+      "controller": "services/transaction-logger/src/main/java/com/processing/transactionlogger/controller/DashboardController.java:58",
+      "gateway": [
+        {
+          "route": "dashboard",
+          "path": "/api/dashboard/recent"
+        }
+      ],
+      "in_scope": true,
+      "tests": [
+        "DashboardTest.recentBoundary",
+        "FilterCombinationsTest.defaultParameters",
+        "FilterCombinationsTest.recentPageBoundaries",
+        "ValidationContractsIT.everyInputRule(String, JsonNode)",
+        "OutageContractsIT.loggerDatabaseUnavailable"
+      ],
+      "exclusion": null
+    },
+    {
+      "service": "transaction-logger",
+      "method": "GET",
+      "path": "/api/dashboard/charts",
+      "specification": [],
+      "controller": "services/transaction-logger/src/main/java/com/processing/transactionlogger/controller/DashboardController.java:75",
+      "gateway": [
+        {
+          "route": "dashboard",
+          "path": "/api/dashboard/charts"
+        }
+      ],
+      "in_scope": true,
+      "tests": [
+        "DashboardTest.charts",
+        "FilterCombinationsTest.allChartFactorsVary",
+        "FilterCombinationsTest.chartHalfOpenBoundary",
+        "FilterCombinationsTest.defaultParameters",
+        "FilterCombinationsTest.emptyChartSelection",
+        "FilterCombinationsTest.invertedRanges",
+        "ValidationContractsIT.everyInputRule(String, JsonNode)",
+        "OutageContractsIT.loggerDatabaseUnavailable"
+      ],
+      "exclusion": null
+    },
+    {
+      "service": "transaction-logger",
+      "method": "GET",
+      "path": "/health",
+      "specification": [],
+      "controller": "services/transaction-logger/src/main/java/com/processing/transactionlogger/controller/HealthController.java:29",
+      "gateway": [],
+      "in_scope": true,
+      "tests": [
+        "InternalServiceEndpointsTest.serviceHealth",
+        "OutageContractsIT.loggerDatabaseUnavailable"
+      ],
+      "exclusion": null
+    },
+    {
+      "service": "transaction-logger",
+      "method": "POST",
+      "path": "/api/internal/log",
+      "specification": [
+        "docs/api-spec.md:263"
+      ],
+      "controller": "services/transaction-logger/src/main/java/com/processing/transactionlogger/controller/InternalTransactionController.java:42",
+      "gateway": [],
+      "in_scope": true,
+      "tests": [
+        "LoggerTest.idempotentDelivery",
+        "ValidationContractsIT.everyInputRule(String, JsonNode)",
+        "OutageContractsIT.loggerDatabaseUnavailable"
+      ],
+      "exclusion": null
+    },
+    {
+      "service": "transaction-logger",
+      "method": "GET",
+      "path": "/api/transactions/search",
+      "specification": [
+        "docs/api-spec.md:147"
+      ],
+      "controller": "services/transaction-logger/src/main/java/com/processing/transactionlogger/controller/TransactionController.java:50",
+      "gateway": [
+        {
+          "route": "logger",
+          "path": "/api/transactions/search"
+        }
+      ],
+      "in_scope": true,
+      "tests": [
+        "FilterCombinationsTest.allTransactionFactorsVary",
+        "FilterCombinationsTest.defaultParameters",
+        "FilterCombinationsTest.distinctMerchantsAndIssuers",
+        "FilterCombinationsTest.eachTransactionStatus",
+        "FilterCombinationsTest.emptyTransactionSelection",
+        "FilterCombinationsTest.fullTextClasses",
+        "FilterCombinationsTest.invertedRanges",
+        "FilterCombinationsTest.offsetBeyondLastPage",
+        "FilterCombinationsTest.utcTransactionDateBoundaries",
+        "SearchTest.pairwiseFilters",
+        "ValidationContractsIT.everyInputRule(String, JsonNode)",
+        "OutageContractsIT.brokerFailureRollsBackAndNeverAppears",
+        "OutageContractsIT.loggerDatabaseUnavailable"
+      ],
+      "exclusion": null
+    },
+    {
+      "service": "transaction-logger",
+      "method": "GET",
+      "path": "/api/transactions/export",
+      "specification": [],
+      "controller": "services/transaction-logger/src/main/java/com/processing/transactionlogger/controller/TransactionController.java:70",
+      "gateway": [
+        {
+          "route": "logger",
+          "path": "/api/transactions/export"
+        }
+      ],
+      "in_scope": true,
+      "tests": [
+        "FilterCombinationsTest.allTransactionFactorsVary",
+        "FilterCombinationsTest.defaultParameters",
+        "FilterCombinationsTest.distinctMerchantsAndIssuers",
+        "FilterCombinationsTest.eachTransactionStatus",
+        "FilterCombinationsTest.emptyTransactionSelection",
+        "FilterCombinationsTest.fullTextClasses",
+        "FilterCombinationsTest.invertedRanges",
+        "FilterCombinationsTest.offsetBeyondLastPage",
+        "FilterCombinationsTest.utcTransactionDateBoundaries",
+        "SearchTest.csvExport",
+        "ValidationContractsIT.everyInputRule(String, JsonNode)",
+        "OutageContractsIT.loggerDatabaseUnavailable"
+      ],
+      "exclusion": null
+    },
+    {
+      "service": "gateway",
+      "method": "GET",
+      "path": "/v3/api-docs",
+      "specification": [],
+      "controller": null,
+      "gateway": [
+        {
+          "source": "Springdoc API JSON",
+          "path": "/v3/api-docs"
+        }
+      ],
+      "in_scope": true,
+      "tests": [
+        "GatewayDocumentationTest.openApiDocument"
+      ],
+      "exclusion": null
+    },
+    {
+      "service": "gateway",
+      "method": "GET",
+      "path": "/v3/api-docs.yaml",
+      "specification": [],
+      "controller": null,
+      "gateway": [
+        {
+          "source": "Springdoc API YAML",
+          "path": "/v3/api-docs.yaml"
+        }
+      ],
+      "in_scope": true,
+      "tests": [
+        "GatewayDocumentationTest.yamlDocument"
+      ],
+      "exclusion": null
+    },
+    {
+      "service": "gateway",
+      "method": "GET",
+      "path": "/v3/api-docs/swagger-config",
+      "specification": [],
+      "controller": null,
+      "gateway": [
+        {
+          "source": "springdoc.swagger-ui.urls",
+          "path": "/v3/api-docs/swagger-config"
+        }
+      ],
+      "in_scope": true,
+      "tests": [
+        "GatewayDocumentationTest.swaggerConfiguration"
+      ],
+      "exclusion": null
+    },
+    {
+      "service": "gateway",
+      "method": "GET",
+      "path": "/docs",
+      "specification": [],
+      "controller": null,
+      "gateway": [
+        {
+          "source": "springdoc.swagger-ui.path",
+          "path": "/docs"
+        }
+      ],
+      "in_scope": true,
+      "tests": [
+        "GatewayDocumentationTest.swaggerUiRedirectAndPage"
+      ],
+      "exclusion": null
+    },
+    {
+      "service": "gateway",
+      "method": "GET",
+      "path": "/webjars/swagger-ui/index.html",
+      "specification": [],
+      "controller": null,
+      "gateway": [
+        {
+          "source": "Целевая HTML-страница redirect /docs",
+          "path": "/webjars/swagger-ui/index.html"
+        }
+      ],
+      "in_scope": true,
+      "tests": [
+        "GatewayDocumentationTest.swaggerUiRedirectAndPage"
+      ],
+      "exclusion": null
+    },
+    {
+      "service": "gateway",
+      "method": "GET",
+      "path": "/actuator",
+      "specification": [],
+      "controller": null,
+      "gateway": [
+        {
+          "source": "Actuator discovery",
+          "path": "/actuator"
+        }
+      ],
+      "in_scope": true,
+      "tests": [
+        "GatewayActuatorTest.discoveryLinks"
+      ],
+      "exclusion": null
+    },
+    {
+      "service": "gateway",
+      "method": "GET",
+      "path": "/actuator/health",
+      "specification": [],
+      "controller": null,
+      "gateway": [
+        {
+          "source": "management.endpoints.web.exposure.include",
+          "path": "/actuator/health"
+        }
+      ],
+      "in_scope": true,
+      "tests": [
+        "GatewayActuatorTest.healthAndComponentPaths"
+      ],
+      "exclusion": null
+    },
+    {
+      "service": "gateway",
+      "method": "GET",
+      "path": "/actuator/health/{*path}",
+      "specification": [],
+      "controller": null,
+      "gateway": [
+        {
+          "source": "Actuator discovery health-path",
+          "path": "/actuator/health/{*path}"
+        }
+      ],
+      "in_scope": true,
+      "tests": [
+        "GatewayActuatorTest.healthAndComponentPaths"
+      ],
+      "exclusion": null
+    },
+    {
+      "service": "gateway",
+      "method": "GET",
+      "path": "/actuator/info",
+      "specification": [],
+      "controller": null,
+      "gateway": [
+        {
+          "source": "management.endpoints.web.exposure.include",
+          "path": "/actuator/info"
+        }
+      ],
+      "in_scope": true,
+      "tests": [
+        "GatewayActuatorTest.infoDocument"
+      ],
+      "exclusion": null
+    },
+    {
+      "service": "gateway",
+      "method": "GET",
+      "path": "/actuator/metrics",
+      "specification": [],
+      "controller": null,
+      "gateway": [
+        {
+          "source": "management.endpoints.web.exposure.include",
+          "path": "/actuator/metrics"
+        }
+      ],
+      "in_scope": true,
+      "tests": [
+        "GatewayActuatorTest.metricNamesAndDetails"
+      ],
+      "exclusion": null
+    },
+    {
+      "service": "gateway",
+      "method": "GET",
+      "path": "/actuator/metrics/{requiredMetricName}",
+      "specification": [],
+      "controller": null,
+      "gateway": [
+        {
+          "source": "Actuator discovery metrics-requiredMetricName",
+          "path": "/actuator/metrics/{requiredMetricName}"
+        }
+      ],
+      "in_scope": true,
+      "tests": [
+        "GatewayActuatorTest.metricNamesAndDetails"
+      ],
+      "exclusion": null
+    },
+    {
+      "service": "gateway",
+      "method": "GET",
+      "path": "/actuator/prometheus",
+      "specification": [],
+      "controller": null,
+      "gateway": [
+        {
+          "source": "management.endpoints.web.exposure.include",
+          "path": "/actuator/prometheus"
+        }
+      ],
+      "in_scope": true,
+      "tests": [
+        "GatewayActuatorTest.prometheusText"
+      ],
+      "exclusion": null
+    },
+    {
+      "service": "gateway",
+      "method": "GET",
+      "path": "/switch-docs",
+      "specification": [],
+      "controller": null,
+      "gateway": [
+        {
+          "source": "spring.cloud.gateway.routes: switch-docs",
+          "path": "/switch-docs"
+        }
+      ],
+      "in_scope": true,
+      "tests": [
+        "GatewayDocumentationTest.openApiDocument",
+        "HttpStatusContractsIT.malformedUpstreamOpenApiIs502",
+        "HttpStatusContractsIT.unavailableOpenApiCurrentlyUsesDefault500",
+        "HttpStatusContractsIT.openApiDuringGatewayShutdown"
+      ],
+      "exclusion": null
+    },
+    {
+      "service": "gateway",
+      "method": "GET",
+      "path": "/logger-docs",
+      "specification": [],
+      "controller": null,
+      "gateway": [
+        {
+          "source": "spring.cloud.gateway.routes: logger-docs",
+          "path": "/logger-docs"
+        }
+      ],
+      "in_scope": true,
+      "tests": [
+        "GatewayDocumentationTest.openApiDocument",
+        "HttpStatusContractsIT.malformedUpstreamOpenApiIs502",
+        "HttpStatusContractsIT.unavailableOpenApiCurrentlyUsesDefault500",
+        "HttpStatusContractsIT.openApiDuringGatewayShutdown"
+      ],
+      "exclusion": null
+    },
+    {
+      "service": "gateway",
+      "method": "GET",
+      "path": "/terminal-docs",
+      "specification": [],
+      "controller": null,
+      "gateway": [
+        {
+          "source": "spring.cloud.gateway.routes: terminal-docs",
+          "path": "/terminal-docs"
+        }
+      ],
+      "in_scope": true,
+      "tests": [
+        "GatewayDocumentationTest.openApiDocument",
+        "HttpStatusContractsIT.malformedUpstreamOpenApiIs502",
+        "HttpStatusContractsIT.unavailableOpenApiCurrentlyUsesDefault500",
+        "HttpStatusContractsIT.openApiDuringGatewayShutdown"
+      ],
+      "exclusion": null
+    },
+    {
+      "service": "gateway",
+      "method": "GET",
+      "path": "/merchant-docs",
+      "specification": [],
+      "controller": null,
+      "gateway": [
+        {
+          "source": "spring.cloud.gateway.routes: merchant-docs",
+          "path": "/merchant-docs"
+        }
+      ],
+      "in_scope": true,
+      "tests": [
+        "GatewayDocumentationTest.openApiDocument",
+        "HttpStatusContractsIT.malformedUpstreamOpenApiIs502",
+        "HttpStatusContractsIT.unavailableOpenApiCurrentlyUsesDefault500",
+        "HttpStatusContractsIT.openApiDuringGatewayShutdown"
+      ],
+      "exclusion": null
+    },
+    {
+      "service": "gateway",
+      "method": "GET",
+      "path": "/cards-docs",
+      "specification": [],
+      "controller": null,
+      "gateway": [
+        {
+          "source": "spring.cloud.gateway.routes: cards-docs",
+          "path": "/cards-docs"
+        }
+      ],
+      "in_scope": true,
+      "tests": [
+        "GatewayDocumentationTest.openApiDocument",
+        "HttpStatusContractsIT.malformedUpstreamOpenApiIs502",
+        "HttpStatusContractsIT.unavailableOpenApiCurrentlyUsesDefault500",
+        "HttpStatusContractsIT.openApiDuringGatewayShutdown"
+      ],
+      "exclusion": null
+    },
+    {
+      "service": "transaction-logger",
+      "method": "WS",
+      "path": "/ws/transactions",
+      "specification": [
+        "docs/api-spec.md:245"
+      ],
+      "controller": null,
+      "gateway": [],
+      "in_scope": false,
+      "tests": [],
+      "exclusion": "WebSocket исключён условием практики: область работы ограничена синхронными HTTP-контрактами."
+    }
+  ]
+}

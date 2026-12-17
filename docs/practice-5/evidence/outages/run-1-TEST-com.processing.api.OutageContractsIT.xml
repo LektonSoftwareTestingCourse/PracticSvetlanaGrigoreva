@@ -1,0 +1,470 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.2" name="com.processing.api.OutageContractsIT" time="103.978" tests="4" errors="0" skipped="0" failures="0">
+  <properties/>
+  <testcase name="loggerDatabaseUnavailable" classname="com.processing.api.OutageContractsIT" time="27.352">
+    <system-out><![CDATA[Request method:	POST
+Request URI:	http://localhost:18088/api/internal/log
+Request method:	GET
+Request URI:	http://localhost:18088/api/transactions/search
+Request method:	GET
+Request URI:	http://localhost:18088/api/transactions/export
+Request method:	GET
+Request URI:	http://localhost:18088/api/dashboard/stats
+Request method:	GET
+Request URI:	http://localhost:18088/api/dashboard/recent
+Request method:	GET
+Request URI:	http://localhost:18088/api/dashboard/charts
+Request method:	GET
+Request URI:	http://localhost:18088/health
+Request method:	GET
+Request URI:	http://localhost:18088/health
+]]></system-out>
+  </testcase>
+  <testcase name="switchDnsFailure" classname="com.processing.api.OutageContractsIT" time="31.312">
+    <system-out><![CDATA[Request method:	POST
+Request URI:	http://localhost:18080/api/cards
+Request method:	PATCH
+Request URI:	http://localhost:18080/api/cards/4000003043624960
+Request method:	GET
+Request URI:	http://localhost:18080/health
+Request method:	GET
+Request URI:	http://localhost:18080/health
+Request method:	GET
+Request URI:	http://localhost:18080/health
+Request method:	GET
+Request URI:	http://localhost:18080/health
+Request method:	GET
+Request URI:	http://localhost:18080/health
+Request method:	GET
+Request URI:	http://localhost:18080/health
+Request method:	GET
+Request URI:	http://localhost:18080/health
+Request method:	GET
+Request URI:	http://localhost:18080/health
+Request method:	GET
+Request URI:	http://localhost:18080/health
+Request method:	GET
+Request URI:	http://localhost:18080/health
+Request method:	GET
+Request URI:	http://localhost:18080/health
+Request method:	GET
+Request URI:	http://localhost:18080/health
+Request method:	GET
+Request URI:	http://localhost:18080/health
+Request method:	GET
+Request URI:	http://localhost:18080/health
+Request method:	POST
+Request URI:	http://localhost:18080/api/transactions
+Request method:	GET
+Request URI:	http://localhost:18081/api/cards/4000003043624960
+Request method:	GET
+Request URI:	http://localhost:18080/health
+]]></system-out>
+    <system-err><![CDATA[дек. 17, 2026 10:13:44 PM org.apache.http.impl.client.DefaultHttpClient tryExecute
+INFO: I/O exception (org.apache.http.NoHttpResponseException) caught when processing request to {}->http://localhost:18080: The target server failed to respond
+дек. 17, 2026 10:13:44 PM org.apache.http.impl.client.DefaultHttpClient tryExecute
+INFO: Retrying request to {}->http://localhost:18080
+дек. 17, 2026 10:13:44 PM org.apache.http.impl.client.DefaultHttpClient tryExecute
+INFO: I/O exception (org.apache.http.NoHttpResponseException) caught when processing request to {}->http://localhost:18080: The target server failed to respond
+дек. 17, 2026 10:13:44 PM org.apache.http.impl.client.DefaultHttpClient tryExecute
+INFO: Retrying request to {}->http://localhost:18080
+дек. 17, 2026 10:13:44 PM org.apache.http.impl.client.DefaultHttpClient tryExecute
+INFO: I/O exception (org.apache.http.NoHttpResponseException) caught when processing request to {}->http://localhost:18080: The target server failed to respond
+дек. 17, 2026 10:13:44 PM org.apache.http.impl.client.DefaultHttpClient tryExecute
+INFO: Retrying request to {}->http://localhost:18080
+дек. 17, 2026 10:13:44 PM org.apache.http.impl.client.DefaultHttpClient tryExecute
+INFO: I/O exception (org.apache.http.NoHttpResponseException) caught when processing request to {}->http://localhost:18080: The target server failed to respond
+дек. 17, 2026 10:13:44 PM org.apache.http.impl.client.DefaultHttpClient tryExecute
+INFO: Retrying request to {}->http://localhost:18080
+дек. 17, 2026 10:13:44 PM org.apache.http.impl.client.DefaultHttpClient tryExecute
+INFO: I/O exception (org.apache.http.NoHttpResponseException) caught when processing request to {}->http://localhost:18080: The target server failed to respond
+дек. 17, 2026 10:13:44 PM org.apache.http.impl.client.DefaultHttpClient tryExecute
+INFO: Retrying request to {}->http://localhost:18080
+дек. 17, 2026 10:13:44 PM org.apache.http.impl.client.DefaultHttpClient tryExecute
+INFO: I/O exception (org.apache.http.NoHttpResponseException) caught when processing request to {}->http://localhost:18080: The target server failed to respond
+дек. 17, 2026 10:13:44 PM org.apache.http.impl.client.DefaultHttpClient tryExecute
+INFO: Retrying request to {}->http://localhost:18080
+дек. 17, 2026 10:13:45 PM org.apache.http.impl.client.DefaultHttpClient tryExecute
+INFO: I/O exception (org.apache.http.NoHttpResponseException) caught when processing request to {}->http://localhost:18080: The target server failed to respond
+дек. 17, 2026 10:13:45 PM org.apache.http.impl.client.DefaultHttpClient tryExecute
+INFO: Retrying request to {}->http://localhost:18080
+дек. 17, 2026 10:13:45 PM org.apache.http.impl.client.DefaultHttpClient tryExecute
+INFO: I/O exception (org.apache.http.NoHttpResponseException) caught when processing request to {}->http://localhost:18080: The target server failed to respond
+дек. 17, 2026 10:13:45 PM org.apache.http.impl.client.DefaultHttpClient tryExecute
+INFO: Retrying request to {}->http://localhost:18080
+дек. 17, 2026 10:13:45 PM org.apache.http.impl.client.DefaultHttpClient tryExecute
+INFO: I/O exception (org.apache.http.NoHttpResponseException) caught when processing request to {}->http://localhost:18080: The target server failed to respond
+дек. 17, 2026 10:13:45 PM org.apache.http.impl.client.DefaultHttpClient tryExecute
+INFO: Retrying request to {}->http://localhost:18080
+дек. 17, 2026 10:13:45 PM org.apache.http.impl.client.DefaultHttpClient tryExecute
+INFO: I/O exception (org.apache.http.NoHttpResponseException) caught when processing request to {}->http://localhost:18080: The target server failed to respond
+дек. 17, 2026 10:13:45 PM org.apache.http.impl.client.DefaultHttpClient tryExecute
+INFO: Retrying request to {}->http://localhost:18080
+дек. 17, 2026 10:13:45 PM org.apache.http.impl.client.DefaultHttpClient tryExecute
+INFO: I/O exception (org.apache.http.NoHttpResponseException) caught when processing request to {}->http://localhost:18080: The target server failed to respond
+дек. 17, 2026 10:13:45 PM org.apache.http.impl.client.DefaultHttpClient tryExecute
+INFO: Retrying request to {}->http://localhost:18080
+дек. 17, 2026 10:13:45 PM org.apache.http.impl.client.DefaultHttpClient tryExecute
+INFO: I/O exception (org.apache.http.NoHttpResponseException) caught when processing request to {}->http://localhost:18080: The target server failed to respond
+дек. 17, 2026 10:13:45 PM org.apache.http.impl.client.DefaultHttpClient tryExecute
+INFO: Retrying request to {}->http://localhost:18080
+дек. 17, 2026 10:13:46 PM org.apache.http.impl.client.DefaultHttpClient tryExecute
+INFO: I/O exception (org.apache.http.NoHttpResponseException) caught when processing request to {}->http://localhost:18080: The target server failed to respond
+дек. 17, 2026 10:13:46 PM org.apache.http.impl.client.DefaultHttpClient tryExecute
+INFO: Retrying request to {}->http://localhost:18080
+дек. 17, 2026 10:13:46 PM org.apache.http.impl.client.DefaultHttpClient tryExecute
+INFO: I/O exception (org.apache.http.NoHttpResponseException) caught when processing request to {}->http://localhost:18080: The target server failed to respond
+дек. 17, 2026 10:13:46 PM org.apache.http.impl.client.DefaultHttpClient tryExecute
+INFO: Retrying request to {}->http://localhost:18080
+дек. 17, 2026 10:13:46 PM org.apache.http.impl.client.DefaultHttpClient tryExecute
+INFO: I/O exception (org.apache.http.NoHttpResponseException) caught when processing request to {}->http://localhost:18080: The target server failed to respond
+дек. 17, 2026 10:13:46 PM org.apache.http.impl.client.DefaultHttpClient tryExecute
+INFO: Retrying request to {}->http://localhost:18080
+дек. 17, 2026 10:13:46 PM org.apache.http.impl.client.DefaultHttpClient tryExecute
+INFO: I/O exception (org.apache.http.NoHttpResponseException) caught when processing request to {}->http://localhost:18080: The target server failed to respond
+дек. 17, 2026 10:13:46 PM org.apache.http.impl.client.DefaultHttpClient tryExecute
+INFO: Retrying request to {}->http://localhost:18080
+дек. 17, 2026 10:13:46 PM org.apache.http.impl.client.DefaultHttpClient tryExecute
+INFO: I/O exception (org.apache.http.NoHttpResponseException) caught when processing request to {}->http://localhost:18080: The target server failed to respond
+дек. 17, 2026 10:13:46 PM org.apache.http.impl.client.DefaultHttpClient tryExecute
+INFO: Retrying request to {}->http://localhost:18080
+дек. 17, 2026 10:13:46 PM org.apache.http.impl.client.DefaultHttpClient tryExecute
+INFO: I/O exception (org.apache.http.NoHttpResponseException) caught when processing request to {}->http://localhost:18080: The target server failed to respond
+дек. 17, 2026 10:13:46 PM org.apache.http.impl.client.DefaultHttpClient tryExecute
+INFO: Retrying request to {}->http://localhost:18080
+дек. 17, 2026 10:13:47 PM org.apache.http.impl.client.DefaultHttpClient tryExecute
+INFO: I/O exception (org.apache.http.NoHttpResponseException) caught when processing request to {}->http://localhost:18080: The target server failed to respond
+дек. 17, 2026 10:13:47 PM org.apache.http.impl.client.DefaultHttpClient tryExecute
+INFO: Retrying request to {}->http://localhost:18080
+дек. 17, 2026 10:13:47 PM org.apache.http.impl.client.DefaultHttpClient tryExecute
+INFO: I/O exception (org.apache.http.NoHttpResponseException) caught when processing request to {}->http://localhost:18080: The target server failed to respond
+дек. 17, 2026 10:13:47 PM org.apache.http.impl.client.DefaultHttpClient tryExecute
+INFO: Retrying request to {}->http://localhost:18080
+дек. 17, 2026 10:13:47 PM org.apache.http.impl.client.DefaultHttpClient tryExecute
+INFO: I/O exception (org.apache.http.NoHttpResponseException) caught when processing request to {}->http://localhost:18080: The target server failed to respond
+дек. 17, 2026 10:13:47 PM org.apache.http.impl.client.DefaultHttpClient tryExecute
+INFO: Retrying request to {}->http://localhost:18080
+дек. 17, 2026 10:13:47 PM org.apache.http.impl.client.DefaultHttpClient tryExecute
+INFO: I/O exception (org.apache.http.NoHttpResponseException) caught when processing request to {}->http://localhost:18080: The target server failed to respond
+дек. 17, 2026 10:13:47 PM org.apache.http.impl.client.DefaultHttpClient tryExecute
+INFO: Retrying request to {}->http://localhost:18080
+дек. 17, 2026 10:13:47 PM org.apache.http.impl.client.DefaultHttpClient tryExecute
+INFO: I/O exception (org.apache.http.NoHttpResponseException) caught when processing request to {}->http://localhost:18080: The target server failed to respond
+дек. 17, 2026 10:13:47 PM org.apache.http.impl.client.DefaultHttpClient tryExecute
+INFO: Retrying request to {}->http://localhost:18080
+дек. 17, 2026 10:13:47 PM org.apache.http.impl.client.DefaultHttpClient tryExecute
+INFO: I/O exception (org.apache.http.NoHttpResponseException) caught when processing request to {}->http://localhost:18080: The target server failed to respond
+дек. 17, 2026 10:13:47 PM org.apache.http.impl.client.DefaultHttpClient tryExecute
+INFO: Retrying request to {}->http://localhost:18080
+дек. 17, 2026 10:13:48 PM org.apache.http.impl.client.DefaultHttpClient tryExecute
+INFO: I/O exception (org.apache.http.NoHttpResponseException) caught when processing request to {}->http://localhost:18080: The target server failed to respond
+дек. 17, 2026 10:13:48 PM org.apache.http.impl.client.DefaultHttpClient tryExecute
+INFO: Retrying request to {}->http://localhost:18080
+дек. 17, 2026 10:13:48 PM org.apache.http.impl.client.DefaultHttpClient tryExecute
+INFO: I/O exception (org.apache.http.NoHttpResponseException) caught when processing request to {}->http://localhost:18080: The target server failed to respond
+дек. 17, 2026 10:13:48 PM org.apache.http.impl.client.DefaultHttpClient tryExecute
+INFO: Retrying request to {}->http://localhost:18080
+дек. 17, 2026 10:13:48 PM org.apache.http.impl.client.DefaultHttpClient tryExecute
+INFO: I/O exception (org.apache.http.NoHttpResponseException) caught when processing request to {}->http://localhost:18080: The target server failed to respond
+дек. 17, 2026 10:13:48 PM org.apache.http.impl.client.DefaultHttpClient tryExecute
+INFO: Retrying request to {}->http://localhost:18080
+дек. 17, 2026 10:13:49 PM org.apache.http.impl.client.DefaultHttpClient tryExecute
+INFO: I/O exception (org.apache.http.NoHttpResponseException) caught when processing request to {}->http://localhost:18080: The target server failed to respond
+дек. 17, 2026 10:13:49 PM org.apache.http.impl.client.DefaultHttpClient tryExecute
+INFO: Retrying request to {}->http://localhost:18080
+дек. 17, 2026 10:13:49 PM org.apache.http.impl.client.DefaultHttpClient tryExecute
+INFO: I/O exception (org.apache.http.NoHttpResponseException) caught when processing request to {}->http://localhost:18080: The target server failed to respond
+дек. 17, 2026 10:13:49 PM org.apache.http.impl.client.DefaultHttpClient tryExecute
+INFO: Retrying request to {}->http://localhost:18080
+дек. 17, 2026 10:13:49 PM org.apache.http.impl.client.DefaultHttpClient tryExecute
+INFO: I/O exception (org.apache.http.NoHttpResponseException) caught when processing request to {}->http://localhost:18080: The target server failed to respond
+дек. 17, 2026 10:13:49 PM org.apache.http.impl.client.DefaultHttpClient tryExecute
+INFO: Retrying request to {}->http://localhost:18080
+дек. 17, 2026 10:13:49 PM org.apache.http.impl.client.DefaultHttpClient tryExecute
+INFO: I/O exception (org.apache.http.NoHttpResponseException) caught when processing request to {}->http://localhost:18080: The target server failed to respond
+дек. 17, 2026 10:13:49 PM org.apache.http.impl.client.DefaultHttpClient tryExecute
+INFO: Retrying request to {}->http://localhost:18080
+дек. 17, 2026 10:13:49 PM org.apache.http.impl.client.DefaultHttpClient tryExecute
+INFO: I/O exception (org.apache.http.NoHttpResponseException) caught when processing request to {}->http://localhost:18080: The target server failed to respond
+дек. 17, 2026 10:13:49 PM org.apache.http.impl.client.DefaultHttpClient tryExecute
+INFO: Retrying request to {}->http://localhost:18080
+дек. 17, 2026 10:13:49 PM org.apache.http.impl.client.DefaultHttpClient tryExecute
+INFO: I/O exception (org.apache.http.NoHttpResponseException) caught when processing request to {}->http://localhost:18080: The target server failed to respond
+дек. 17, 2026 10:13:49 PM org.apache.http.impl.client.DefaultHttpClient tryExecute
+INFO: Retrying request to {}->http://localhost:18080
+дек. 17, 2026 10:13:50 PM org.apache.http.impl.client.DefaultHttpClient tryExecute
+INFO: I/O exception (org.apache.http.NoHttpResponseException) caught when processing request to {}->http://localhost:18080: The target server failed to respond
+дек. 17, 2026 10:13:50 PM org.apache.http.impl.client.DefaultHttpClient tryExecute
+INFO: Retrying request to {}->http://localhost:18080
+дек. 17, 2026 10:13:50 PM org.apache.http.impl.client.DefaultHttpClient tryExecute
+INFO: I/O exception (org.apache.http.NoHttpResponseException) caught when processing request to {}->http://localhost:18080: The target server failed to respond
+дек. 17, 2026 10:13:50 PM org.apache.http.impl.client.DefaultHttpClient tryExecute
+INFO: Retrying request to {}->http://localhost:18080
+дек. 17, 2026 10:13:50 PM org.apache.http.impl.client.DefaultHttpClient tryExecute
+INFO: I/O exception (org.apache.http.NoHttpResponseException) caught when processing request to {}->http://localhost:18080: The target server failed to respond
+дек. 17, 2026 10:13:50 PM org.apache.http.impl.client.DefaultHttpClient tryExecute
+INFO: Retrying request to {}->http://localhost:18080
+дек. 17, 2026 10:13:50 PM org.apache.http.impl.client.DefaultHttpClient tryExecute
+INFO: I/O exception (org.apache.http.NoHttpResponseException) caught when processing request to {}->http://localhost:18080: The target server failed to respond
+дек. 17, 2026 10:13:50 PM org.apache.http.impl.client.DefaultHttpClient tryExecute
+INFO: Retrying request to {}->http://localhost:18080
+дек. 17, 2026 10:13:50 PM org.apache.http.impl.client.DefaultHttpClient tryExecute
+INFO: I/O exception (org.apache.http.NoHttpResponseException) caught when processing request to {}->http://localhost:18080: The target server failed to respond
+дек. 17, 2026 10:13:50 PM org.apache.http.impl.client.DefaultHttpClient tryExecute
+INFO: Retrying request to {}->http://localhost:18080
+дек. 17, 2026 10:13:50 PM org.apache.http.impl.client.DefaultHttpClient tryExecute
+INFO: I/O exception (org.apache.http.NoHttpResponseException) caught when processing request to {}->http://localhost:18080: The target server failed to respond
+дек. 17, 2026 10:13:50 PM org.apache.http.impl.client.DefaultHttpClient tryExecute
+INFO: Retrying request to {}->http://localhost:18080
+]]></system-err>
+  </testcase>
+  <testcase name="brokerFailureRollsBackAndNeverAppears" classname="com.processing.api.OutageContractsIT" time="34.129">
+    <system-out><![CDATA[Request method:	POST
+Request URI:	http://localhost:18080/api/cards
+Request method:	PATCH
+Request URI:	http://localhost:18080/api/cards/4000003896041080
+Request method:	POST
+Request URI:	http://localhost:18082/api/internal/route
+Request method:	GET
+Request URI:	http://localhost:18081/api/cards/4000003896041080
+Request method:	GET
+Request URI:	http://localhost:18088/api/transactions/search?pan=4000003896041080
+Request method:	GET
+Request URI:	http://localhost:18088/api/transactions/search?pan=4000003896041080
+Request method:	GET
+Request URI:	http://localhost:18088/api/transactions/search?pan=4000003896041080
+Request method:	GET
+Request URI:	http://localhost:18088/api/transactions/search?pan=4000003896041080
+Request method:	GET
+Request URI:	http://localhost:18088/api/transactions/search?pan=4000003896041080
+Request method:	GET
+Request URI:	http://localhost:18088/api/transactions/search?pan=4000003896041080
+Request method:	GET
+Request URI:	http://localhost:18088/api/transactions/search?pan=4000003896041080
+Request method:	GET
+Request URI:	http://localhost:18088/api/transactions/search?pan=4000003896041080
+Request method:	GET
+Request URI:	http://localhost:18088/api/transactions/search?pan=4000003896041080
+Request method:	GET
+Request URI:	http://localhost:18088/api/transactions/search?pan=4000003896041080
+Request method:	GET
+Request URI:	http://localhost:18088/api/transactions/search?pan=4000003896041080
+Request method:	GET
+Request URI:	http://localhost:18088/api/transactions/search?pan=4000003896041080
+Request method:	GET
+Request URI:	http://localhost:18088/api/transactions/search?pan=4000003896041080
+Request method:	GET
+Request URI:	http://localhost:18088/api/transactions/search?pan=4000003896041080
+Request method:	GET
+Request URI:	http://localhost:18088/api/transactions/search?pan=4000003896041080
+Request method:	GET
+Request URI:	http://localhost:18088/api/transactions/search?pan=4000003896041080
+Request method:	GET
+Request URI:	http://localhost:18088/api/transactions/search?pan=4000003896041080
+Request method:	GET
+Request URI:	http://localhost:18088/api/transactions/search?pan=4000003896041080
+Request method:	GET
+Request URI:	http://localhost:18088/api/transactions/search?pan=4000003896041080
+Request method:	GET
+Request URI:	http://localhost:18088/api/transactions/search?pan=4000003896041080
+Request method:	GET
+Request URI:	http://localhost:18088/api/transactions/search?pan=4000003896041080
+Request method:	GET
+Request URI:	http://localhost:18088/api/transactions/search?pan=4000003896041080
+Request method:	GET
+Request URI:	http://localhost:18088/api/transactions/search?pan=4000003896041080
+Request method:	GET
+Request URI:	http://localhost:18088/api/transactions/search?pan=4000003896041080
+Request method:	GET
+Request URI:	http://localhost:18088/api/transactions/search?pan=4000003896041080
+Request method:	GET
+Request URI:	http://localhost:18088/api/transactions/search?pan=4000003896041080
+Request method:	GET
+Request URI:	http://localhost:18088/api/transactions/search?pan=4000003896041080
+Request method:	GET
+Request URI:	http://localhost:18088/api/transactions/search?pan=4000003896041080
+]]></system-out>
+  </testcase>
+  <testcase name="connectionRefusedOpensCircuit" classname="com.processing.api.OutageContractsIT" time="11.146">
+    <system-out><![CDATA[Request method:	GET
+Request URI:	http://localhost:18094/health
+Request method:	GET
+Request URI:	http://localhost:18094/health
+Request method:	GET
+Request URI:	http://localhost:18094/health
+Request method:	GET
+Request URI:	http://localhost:18094/health
+Request method:	GET
+Request URI:	http://localhost:18094/health
+Request method:	GET
+Request URI:	http://localhost:18094/health
+Request method:	GET
+Request URI:	http://localhost:18094/health
+Request method:	GET
+Request URI:	http://localhost:18094/health
+Request method:	GET
+Request URI:	http://localhost:18094/health
+Request method:	GET
+Request URI:	http://localhost:18094/health
+Request method:	GET
+Request URI:	http://localhost:18094/health
+Request method:	GET
+Request URI:	http://localhost:18094/health
+Request method:	GET
+Request URI:	http://localhost:18094/health
+Request method:	POST
+Request URI:	http://localhost:18094/api/transactions
+Request method:	POST
+Request URI:	http://localhost:18094/api/transactions
+Request method:	POST
+Request URI:	http://localhost:18094/api/transactions
+Request method:	POST
+Request URI:	http://localhost:18094/api/transactions
+]]></system-out>
+    <system-err><![CDATA[дек. 17, 2026 10:14:43 PM org.apache.http.impl.client.DefaultHttpClient tryExecute
+INFO: I/O exception (org.apache.http.NoHttpResponseException) caught when processing request to {}->http://localhost:18094: The target server failed to respond
+дек. 17, 2026 10:14:43 PM org.apache.http.impl.client.DefaultHttpClient tryExecute
+INFO: Retrying request to {}->http://localhost:18094
+дек. 17, 2026 10:14:43 PM org.apache.http.impl.client.DefaultHttpClient tryExecute
+INFO: I/O exception (org.apache.http.NoHttpResponseException) caught when processing request to {}->http://localhost:18094: The target server failed to respond
+дек. 17, 2026 10:14:43 PM org.apache.http.impl.client.DefaultHttpClient tryExecute
+INFO: Retrying request to {}->http://localhost:18094
+дек. 17, 2026 10:14:43 PM org.apache.http.impl.client.DefaultHttpClient tryExecute
+INFO: I/O exception (org.apache.http.NoHttpResponseException) caught when processing request to {}->http://localhost:18094: The target server failed to respond
+дек. 17, 2026 10:14:43 PM org.apache.http.impl.client.DefaultHttpClient tryExecute
+INFO: Retrying request to {}->http://localhost:18094
+дек. 17, 2026 10:14:44 PM org.apache.http.impl.client.DefaultHttpClient tryExecute
+INFO: I/O exception (org.apache.http.NoHttpResponseException) caught when processing request to {}->http://localhost:18094: The target server failed to respond
+дек. 17, 2026 10:14:44 PM org.apache.http.impl.client.DefaultHttpClient tryExecute
+INFO: Retrying request to {}->http://localhost:18094
+дек. 17, 2026 10:14:44 PM org.apache.http.impl.client.DefaultHttpClient tryExecute
+INFO: I/O exception (org.apache.http.NoHttpResponseException) caught when processing request to {}->http://localhost:18094: The target server failed to respond
+дек. 17, 2026 10:14:44 PM org.apache.http.impl.client.DefaultHttpClient tryExecute
+INFO: Retrying request to {}->http://localhost:18094
+дек. 17, 2026 10:14:44 PM org.apache.http.impl.client.DefaultHttpClient tryExecute
+INFO: I/O exception (org.apache.http.NoHttpResponseException) caught when processing request to {}->http://localhost:18094: The target server failed to respond
+дек. 17, 2026 10:14:44 PM org.apache.http.impl.client.DefaultHttpClient tryExecute
+INFO: Retrying request to {}->http://localhost:18094
+дек. 17, 2026 10:14:44 PM org.apache.http.impl.client.DefaultHttpClient tryExecute
+INFO: I/O exception (org.apache.http.NoHttpResponseException) caught when processing request to {}->http://localhost:18094: The target server failed to respond
+дек. 17, 2026 10:14:44 PM org.apache.http.impl.client.DefaultHttpClient tryExecute
+INFO: Retrying request to {}->http://localhost:18094
+дек. 17, 2026 10:14:44 PM org.apache.http.impl.client.DefaultHttpClient tryExecute
+INFO: I/O exception (org.apache.http.NoHttpResponseException) caught when processing request to {}->http://localhost:18094: The target server failed to respond
+дек. 17, 2026 10:14:44 PM org.apache.http.impl.client.DefaultHttpClient tryExecute
+INFO: Retrying request to {}->http://localhost:18094
+дек. 17, 2026 10:14:44 PM org.apache.http.impl.client.DefaultHttpClient tryExecute
+INFO: I/O exception (org.apache.http.NoHttpResponseException) caught when processing request to {}->http://localhost:18094: The target server failed to respond
+дек. 17, 2026 10:14:44 PM org.apache.http.impl.client.DefaultHttpClient tryExecute
+INFO: Retrying request to {}->http://localhost:18094
+дек. 17, 2026 10:14:45 PM org.apache.http.impl.client.DefaultHttpClient tryExecute
+INFO: I/O exception (org.apache.http.NoHttpResponseException) caught when processing request to {}->http://localhost:18094: The target server failed to respond
+дек. 17, 2026 10:14:45 PM org.apache.http.impl.client.DefaultHttpClient tryExecute
+INFO: Retrying request to {}->http://localhost:18094
+дек. 17, 2026 10:14:45 PM org.apache.http.impl.client.DefaultHttpClient tryExecute
+INFO: I/O exception (org.apache.http.NoHttpResponseException) caught when processing request to {}->http://localhost:18094: The target server failed to respond
+дек. 17, 2026 10:14:45 PM org.apache.http.impl.client.DefaultHttpClient tryExecute
+INFO: Retrying request to {}->http://localhost:18094
+дек. 17, 2026 10:14:45 PM org.apache.http.impl.client.DefaultHttpClient tryExecute
+INFO: I/O exception (org.apache.http.NoHttpResponseException) caught when processing request to {}->http://localhost:18094: The target server failed to respond
+дек. 17, 2026 10:14:45 PM org.apache.http.impl.client.DefaultHttpClient tryExecute
+INFO: Retrying request to {}->http://localhost:18094
+дек. 17, 2026 10:14:45 PM org.apache.http.impl.client.DefaultHttpClient tryExecute
+INFO: I/O exception (org.apache.http.NoHttpResponseException) caught when processing request to {}->http://localhost:18094: The target server failed to respond
+дек. 17, 2026 10:14:45 PM org.apache.http.impl.client.DefaultHttpClient tryExecute
+INFO: Retrying request to {}->http://localhost:18094
+дек. 17, 2026 10:14:45 PM org.apache.http.impl.client.DefaultHttpClient tryExecute
+INFO: I/O exception (org.apache.http.NoHttpResponseException) caught when processing request to {}->http://localhost:18094: The target server failed to respond
+дек. 17, 2026 10:14:45 PM org.apache.http.impl.client.DefaultHttpClient tryExecute
+INFO: Retrying request to {}->http://localhost:18094
+дек. 17, 2026 10:14:45 PM org.apache.http.impl.client.DefaultHttpClient tryExecute
+INFO: I/O exception (org.apache.http.NoHttpResponseException) caught when processing request to {}->http://localhost:18094: The target server failed to respond
+дек. 17, 2026 10:14:45 PM org.apache.http.impl.client.DefaultHttpClient tryExecute
+INFO: Retrying request to {}->http://localhost:18094
+дек. 17, 2026 10:14:46 PM org.apache.http.impl.client.DefaultHttpClient tryExecute
+INFO: I/O exception (org.apache.http.NoHttpResponseException) caught when processing request to {}->http://localhost:18094: The target server failed to respond
+дек. 17, 2026 10:14:46 PM org.apache.http.impl.client.DefaultHttpClient tryExecute
+INFO: Retrying request to {}->http://localhost:18094
+дек. 17, 2026 10:14:46 PM org.apache.http.impl.client.DefaultHttpClient tryExecute
+INFO: I/O exception (org.apache.http.NoHttpResponseException) caught when processing request to {}->http://localhost:18094: The target server failed to respond
+дек. 17, 2026 10:14:46 PM org.apache.http.impl.client.DefaultHttpClient tryExecute
+INFO: Retrying request to {}->http://localhost:18094
+дек. 17, 2026 10:14:46 PM org.apache.http.impl.client.DefaultHttpClient tryExecute
+INFO: I/O exception (org.apache.http.NoHttpResponseException) caught when processing request to {}->http://localhost:18094: The target server failed to respond
+дек. 17, 2026 10:14:46 PM org.apache.http.impl.client.DefaultHttpClient tryExecute
+INFO: Retrying request to {}->http://localhost:18094
+дек. 17, 2026 10:14:47 PM org.apache.http.impl.client.DefaultHttpClient tryExecute
+INFO: I/O exception (org.apache.http.NoHttpResponseException) caught when processing request to {}->http://localhost:18094: The target server failed to respond
+дек. 17, 2026 10:14:47 PM org.apache.http.impl.client.DefaultHttpClient tryExecute
+INFO: Retrying request to {}->http://localhost:18094
+дек. 17, 2026 10:14:47 PM org.apache.http.impl.client.DefaultHttpClient tryExecute
+INFO: I/O exception (org.apache.http.NoHttpResponseException) caught when processing request to {}->http://localhost:18094: The target server failed to respond
+дек. 17, 2026 10:14:47 PM org.apache.http.impl.client.DefaultHttpClient tryExecute
+INFO: Retrying request to {}->http://localhost:18094
+дек. 17, 2026 10:14:47 PM org.apache.http.impl.client.DefaultHttpClient tryExecute
+INFO: I/O exception (org.apache.http.NoHttpResponseException) caught when processing request to {}->http://localhost:18094: The target server failed to respond
+дек. 17, 2026 10:14:47 PM org.apache.http.impl.client.DefaultHttpClient tryExecute
+INFO: Retrying request to {}->http://localhost:18094
+дек. 17, 2026 10:14:47 PM org.apache.http.impl.client.DefaultHttpClient tryExecute
+INFO: I/O exception (org.apache.http.NoHttpResponseException) caught when processing request to {}->http://localhost:18094: The target server failed to respond
+дек. 17, 2026 10:14:47 PM org.apache.http.impl.client.DefaultHttpClient tryExecute
+INFO: Retrying request to {}->http://localhost:18094
+дек. 17, 2026 10:14:47 PM org.apache.http.impl.client.DefaultHttpClient tryExecute
+INFO: I/O exception (org.apache.http.NoHttpResponseException) caught when processing request to {}->http://localhost:18094: The target server failed to respond
+дек. 17, 2026 10:14:47 PM org.apache.http.impl.client.DefaultHttpClient tryExecute
+INFO: Retrying request to {}->http://localhost:18094
+дек. 17, 2026 10:14:47 PM org.apache.http.impl.client.DefaultHttpClient tryExecute
+INFO: I/O exception (org.apache.http.NoHttpResponseException) caught when processing request to {}->http://localhost:18094: The target server failed to respond
+дек. 17, 2026 10:14:47 PM org.apache.http.impl.client.DefaultHttpClient tryExecute
+INFO: Retrying request to {}->http://localhost:18094
+дек. 17, 2026 10:14:48 PM org.apache.http.impl.client.DefaultHttpClient tryExecute
+INFO: I/O exception (org.apache.http.NoHttpResponseException) caught when processing request to {}->http://localhost:18094: The target server failed to respond
+дек. 17, 2026 10:14:48 PM org.apache.http.impl.client.DefaultHttpClient tryExecute
+INFO: Retrying request to {}->http://localhost:18094
+дек. 17, 2026 10:14:48 PM org.apache.http.impl.client.DefaultHttpClient tryExecute
+INFO: I/O exception (org.apache.http.NoHttpResponseException) caught when processing request to {}->http://localhost:18094: The target server failed to respond
+дек. 17, 2026 10:14:48 PM org.apache.http.impl.client.DefaultHttpClient tryExecute
+INFO: Retrying request to {}->http://localhost:18094
+дек. 17, 2026 10:14:48 PM org.apache.http.impl.client.DefaultHttpClient tryExecute
+INFO: I/O exception (org.apache.http.NoHttpResponseException) caught when processing request to {}->http://localhost:18094: The target server failed to respond
+дек. 17, 2026 10:14:48 PM org.apache.http.impl.client.DefaultHttpClient tryExecute
+INFO: Retrying request to {}->http://localhost:18094
+дек. 17, 2026 10:14:48 PM org.apache.http.impl.client.DefaultHttpClient tryExecute
+INFO: I/O exception (org.apache.http.NoHttpResponseException) caught when processing request to {}->http://localhost:18094: The target server failed to respond
+дек. 17, 2026 10:14:48 PM org.apache.http.impl.client.DefaultHttpClient tryExecute
+INFO: Retrying request to {}->http://localhost:18094
+дек. 17, 2026 10:14:48 PM org.apache.http.impl.client.DefaultHttpClient tryExecute
+INFO: I/O exception (org.apache.http.NoHttpResponseException) caught when processing request to {}->http://localhost:18094: The target server failed to respond
+дек. 17, 2026 10:14:48 PM org.apache.http.impl.client.DefaultHttpClient tryExecute
+INFO: Retrying request to {}->http://localhost:18094
+дек. 17, 2026 10:14:48 PM org.apache.http.impl.client.DefaultHttpClient tryExecute
+INFO: I/O exception (org.apache.http.NoHttpResponseException) caught when processing request to {}->http://localhost:18094: The target server failed to respond
+дек. 17, 2026 10:14:48 PM org.apache.http.impl.client.DefaultHttpClient tryExecute
+INFO: Retrying request to {}->http://localhost:18094
+дек. 17, 2026 10:14:49 PM org.apache.http.impl.client.DefaultHttpClient tryExecute
+INFO: I/O exception (org.apache.http.NoHttpResponseException) caught when processing request to {}->http://localhost:18094: The target server failed to respond
+дек. 17, 2026 10:14:49 PM org.apache.http.impl.client.DefaultHttpClient tryExecute
+INFO: Retrying request to {}->http://localhost:18094
+дек. 17, 2026 10:14:49 PM org.apache.http.impl.client.DefaultHttpClient tryExecute
+INFO: I/O exception (org.apache.http.NoHttpResponseException) caught when processing request to {}->http://localhost:18094: The target server failed to respond
+дек. 17, 2026 10:14:49 PM org.apache.http.impl.client.DefaultHttpClient tryExecute
+INFO: Retrying request to {}->http://localhost:18094
+дек. 17, 2026 10:14:49 PM org.apache.http.impl.client.DefaultHttpClient tryExecute
+INFO: I/O exception (org.apache.http.NoHttpResponseException) caught when processing request to {}->http://localhost:18094: The target server failed to respond
+дек. 17, 2026 10:14:49 PM org.apache.http.impl.client.DefaultHttpClient tryExecute
+INFO: Retrying request to {}->http://localhost:18094
+дек. 17, 2026 10:14:49 PM org.apache.http.impl.client.DefaultHttpClient tryExecute
+INFO: I/O exception (org.apache.http.NoHttpResponseException) caught when processing request to {}->http://localhost:18094: The target server failed to respond
+дек. 17, 2026 10:14:49 PM org.apache.http.impl.client.DefaultHttpClient tryExecute
+INFO: Retrying request to {}->http://localhost:18094
+дек. 17, 2026 10:14:49 PM org.apache.http.impl.client.DefaultHttpClient tryExecute
+INFO: I/O exception (org.apache.http.NoHttpResponseException) caught when processing request to {}->http://localhost:18094: The target server failed to respond
+дек. 17, 2026 10:14:49 PM org.apache.http.impl.client.DefaultHttpClient tryExecute
+INFO: Retrying request to {}->http://localhost:18094
+дек. 17, 2026 10:14:49 PM org.apache.http.impl.client.DefaultHttpClient tryExecute
+INFO: I/O exception (org.apache.http.NoHttpResponseException) caught when processing request to {}->http://localhost:18094: The target server failed to respond
+дек. 17, 2026 10:14:49 PM org.apache.http.impl.client.DefaultHttpClient tryExecute
+INFO: Retrying request to {}->http://localhost:18094
+]]></system-err>
+  </testcase>
+</testsuite>

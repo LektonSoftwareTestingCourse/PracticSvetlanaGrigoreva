@@ -1,0 +1,778 @@
+{
+  "command": "pwsh -File scripts/run-api-tests.ps1 -KeepStack",
+  "runs": [
+    {
+      "run": 1,
+      "suites": [
+        {
+          "name": "com.processing.api.AdditionalContractsTest",
+          "tests": "34",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0",
+          "time": "10.45"
+        },
+        {
+          "name": "com.processing.api.AuthorizationFailuresTest",
+          "tests": "20",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0",
+          "time": "2.929"
+        },
+        {
+          "name": "com.processing.api.AuthorizationTest",
+          "tests": "12",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0",
+          "time": "5.424"
+        },
+        {
+          "name": "com.processing.api.BinsTest",
+          "tests": "1",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0",
+          "time": "0.418"
+        },
+        {
+          "name": "com.processing.api.CardFiltersTest",
+          "tests": "16",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0",
+          "time": "7.619"
+        },
+        {
+          "name": "com.processing.api.CardsTest",
+          "tests": "36",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0",
+          "time": "3.425"
+        },
+        {
+          "name": "com.processing.api.ContinuousSimulatorTest",
+          "tests": "1",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0",
+          "time": "0.699"
+        },
+        {
+          "name": "com.processing.api.DashboardTest",
+          "tests": "10",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0",
+          "time": "0.602"
+        },
+        {
+          "name": "com.processing.api.FilterCombinationsTest",
+          "tests": "142",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0",
+          "time": "58.263"
+        },
+        {
+          "name": "com.processing.api.GatewayActuatorTest",
+          "tests": "5",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0",
+          "time": "0.507"
+        },
+        {
+          "name": "com.processing.api.GatewayDocumentationTest",
+          "tests": "9",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0",
+          "time": "3.93"
+        },
+        {
+          "name": "com.processing.api.GatewayTest",
+          "tests": "48",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0",
+          "time": "2.534"
+        },
+        {
+          "name": "com.processing.api.InternalServiceEndpointsTest",
+          "tests": "7",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0",
+          "time": "0.196"
+        },
+        {
+          "name": "com.processing.api.InternalValidationTest",
+          "tests": "45",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0",
+          "time": "1.685"
+        },
+        {
+          "name": "com.processing.api.LoggerTest",
+          "tests": "62",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0",
+          "time": "3.253"
+        },
+        {
+          "name": "com.processing.api.RemainingContractsTest",
+          "tests": "22",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0",
+          "time": "1.833"
+        },
+        {
+          "name": "com.processing.api.ReservationsTest",
+          "tests": "6",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0",
+          "time": "0.923"
+        },
+        {
+          "name": "com.processing.api.RoutingTest",
+          "tests": "4",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0",
+          "time": "0.876"
+        },
+        {
+          "name": "com.processing.api.SearchTest",
+          "tests": "31",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0",
+          "time": "2.809"
+        },
+        {
+          "name": "com.processing.api.SimulatorTest",
+          "tests": "13",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0",
+          "time": "7.734"
+        },
+        {
+          "name": "com.processing.api.BusinessDeclinePathsIT",
+          "tests": "10",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0",
+          "time": "8.424"
+        },
+        {
+          "name": "com.processing.api.ContentNegotiationIT",
+          "tests": "46",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0",
+          "time": "6.718"
+        },
+        {
+          "name": "com.processing.api.HttpStatusContractsIT",
+          "tests": "148",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0",
+          "time": "10.406"
+        },
+        {
+          "name": "com.processing.api.SwitchValidationIT",
+          "tests": "39",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0",
+          "time": "3.253"
+        },
+        {
+          "name": "com.processing.api.ValidationContractsIT",
+          "tests": "781",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0",
+          "time": "46.729"
+        },
+        {
+          "name": "com.processing.api.OutageContractsIT",
+          "tests": "4",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0",
+          "time": "103.978"
+        },
+        {
+          "name": "com.processing.api.RateLimitIT",
+          "tests": "1",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0",
+          "time": "1.063"
+        }
+      ],
+      "stages": {
+        "main": 524,
+        "http-status": 1024,
+        "outages": 5
+      },
+      "totals": {
+        "tests": 1553,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      }
+    },
+    {
+      "run": 2,
+      "suites": [
+        {
+          "name": "com.processing.api.AdditionalContractsTest",
+          "tests": "34",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0",
+          "time": "7.192"
+        },
+        {
+          "name": "com.processing.api.AuthorizationFailuresTest",
+          "tests": "20",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0",
+          "time": "2.99"
+        },
+        {
+          "name": "com.processing.api.AuthorizationTest",
+          "tests": "12",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0",
+          "time": "5.13"
+        },
+        {
+          "name": "com.processing.api.BinsTest",
+          "tests": "1",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0",
+          "time": "0.349"
+        },
+        {
+          "name": "com.processing.api.CardFiltersTest",
+          "tests": "16",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0",
+          "time": "6.539"
+        },
+        {
+          "name": "com.processing.api.CardsTest",
+          "tests": "36",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0",
+          "time": "2.424"
+        },
+        {
+          "name": "com.processing.api.ContinuousSimulatorTest",
+          "tests": "1",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0",
+          "time": "0.496"
+        },
+        {
+          "name": "com.processing.api.DashboardTest",
+          "tests": "10",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0",
+          "time": "0.629"
+        },
+        {
+          "name": "com.processing.api.FilterCombinationsTest",
+          "tests": "142",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0",
+          "time": "56.62"
+        },
+        {
+          "name": "com.processing.api.GatewayActuatorTest",
+          "tests": "5",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0",
+          "time": "0.477"
+        },
+        {
+          "name": "com.processing.api.GatewayDocumentationTest",
+          "tests": "9",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0",
+          "time": "1.312"
+        },
+        {
+          "name": "com.processing.api.GatewayTest",
+          "tests": "48",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0",
+          "time": "2.233"
+        },
+        {
+          "name": "com.processing.api.InternalServiceEndpointsTest",
+          "tests": "7",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0",
+          "time": "0.16"
+        },
+        {
+          "name": "com.processing.api.InternalValidationTest",
+          "tests": "45",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0",
+          "time": "1.174"
+        },
+        {
+          "name": "com.processing.api.LoggerTest",
+          "tests": "62",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0",
+          "time": "2.893"
+        },
+        {
+          "name": "com.processing.api.RemainingContractsTest",
+          "tests": "22",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0",
+          "time": "1.559"
+        },
+        {
+          "name": "com.processing.api.ReservationsTest",
+          "tests": "6",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0",
+          "time": "1.22"
+        },
+        {
+          "name": "com.processing.api.RoutingTest",
+          "tests": "4",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0",
+          "time": "0.753"
+        },
+        {
+          "name": "com.processing.api.SearchTest",
+          "tests": "31",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0",
+          "time": "2.791"
+        },
+        {
+          "name": "com.processing.api.SimulatorTest",
+          "tests": "13",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0",
+          "time": "7.347"
+        },
+        {
+          "name": "com.processing.api.BusinessDeclinePathsIT",
+          "tests": "10",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0",
+          "time": "8.818"
+        },
+        {
+          "name": "com.processing.api.ContentNegotiationIT",
+          "tests": "46",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0",
+          "time": "6.85"
+        },
+        {
+          "name": "com.processing.api.HttpStatusContractsIT",
+          "tests": "148",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0",
+          "time": "10.178"
+        },
+        {
+          "name": "com.processing.api.SwitchValidationIT",
+          "tests": "39",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0",
+          "time": "2.933"
+        },
+        {
+          "name": "com.processing.api.ValidationContractsIT",
+          "tests": "781",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0",
+          "time": "44.916"
+        },
+        {
+          "name": "com.processing.api.OutageContractsIT",
+          "tests": "4",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0",
+          "time": "100.395"
+        },
+        {
+          "name": "com.processing.api.RateLimitIT",
+          "tests": "1",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0",
+          "time": "1.124"
+        }
+      ],
+      "stages": {
+        "main": 524,
+        "http-status": 1024,
+        "outages": 5
+      },
+      "totals": {
+        "tests": 1553,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      }
+    },
+    {
+      "run": 3,
+      "suites": [
+        {
+          "name": "com.processing.api.AdditionalContractsTest",
+          "tests": "34",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0",
+          "time": "7.485"
+        },
+        {
+          "name": "com.processing.api.AuthorizationFailuresTest",
+          "tests": "20",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0",
+          "time": "3.135"
+        },
+        {
+          "name": "com.processing.api.AuthorizationTest",
+          "tests": "12",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0",
+          "time": "4.755"
+        },
+        {
+          "name": "com.processing.api.BinsTest",
+          "tests": "1",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0",
+          "time": "0.286"
+        },
+        {
+          "name": "com.processing.api.CardFiltersTest",
+          "tests": "16",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0",
+          "time": "6.506"
+        },
+        {
+          "name": "com.processing.api.CardsTest",
+          "tests": "36",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0",
+          "time": "2.854"
+        },
+        {
+          "name": "com.processing.api.ContinuousSimulatorTest",
+          "tests": "1",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0",
+          "time": "0.294"
+        },
+        {
+          "name": "com.processing.api.DashboardTest",
+          "tests": "10",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0",
+          "time": "0.577"
+        },
+        {
+          "name": "com.processing.api.FilterCombinationsTest",
+          "tests": "142",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0",
+          "time": "59.204"
+        },
+        {
+          "name": "com.processing.api.GatewayActuatorTest",
+          "tests": "5",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0",
+          "time": "0.369"
+        },
+        {
+          "name": "com.processing.api.GatewayDocumentationTest",
+          "tests": "9",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0",
+          "time": "1.139"
+        },
+        {
+          "name": "com.processing.api.GatewayTest",
+          "tests": "48",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0",
+          "time": "2.178"
+        },
+        {
+          "name": "com.processing.api.InternalServiceEndpointsTest",
+          "tests": "7",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0",
+          "time": "0.166"
+        },
+        {
+          "name": "com.processing.api.InternalValidationTest",
+          "tests": "45",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0",
+          "time": "1.53"
+        },
+        {
+          "name": "com.processing.api.LoggerTest",
+          "tests": "62",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0",
+          "time": "2.571"
+        },
+        {
+          "name": "com.processing.api.RemainingContractsTest",
+          "tests": "22",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0",
+          "time": "1.287"
+        },
+        {
+          "name": "com.processing.api.ReservationsTest",
+          "tests": "6",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0",
+          "time": "0.865"
+        },
+        {
+          "name": "com.processing.api.RoutingTest",
+          "tests": "4",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0",
+          "time": "0.779"
+        },
+        {
+          "name": "com.processing.api.SearchTest",
+          "tests": "31",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0",
+          "time": "2.558"
+        },
+        {
+          "name": "com.processing.api.SimulatorTest",
+          "tests": "13",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0",
+          "time": "7.279"
+        },
+        {
+          "name": "com.processing.api.BusinessDeclinePathsIT",
+          "tests": "10",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0",
+          "time": "8.413"
+        },
+        {
+          "name": "com.processing.api.ContentNegotiationIT",
+          "tests": "46",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0",
+          "time": "6.512"
+        },
+        {
+          "name": "com.processing.api.HttpStatusContractsIT",
+          "tests": "148",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0",
+          "time": "10.294"
+        },
+        {
+          "name": "com.processing.api.SwitchValidationIT",
+          "tests": "39",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0",
+          "time": "2.937"
+        },
+        {
+          "name": "com.processing.api.ValidationContractsIT",
+          "tests": "781",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0",
+          "time": "46.589"
+        },
+        {
+          "name": "com.processing.api.OutageContractsIT",
+          "tests": "4",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0",
+          "time": "112.449"
+        },
+        {
+          "name": "com.processing.api.RateLimitIT",
+          "tests": "1",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0",
+          "time": "1.164"
+        }
+      ],
+      "stages": {
+        "main": 524,
+        "http-status": 1024,
+        "outages": 5
+      },
+      "totals": {
+        "tests": 1553,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      }
+    }
+  ],
+  "source_sha256": {
+    ".github/workflows/api-tests.yml": "6693060e6132c43f73a3e122f6c2a6d8b00b4f149135d8b01dfe2258dff97bdf",
+    "compose.api-tests.yaml": "3ed83c4c3efecd267e43a62e0ba35bca1ffdc5b6123f32030b146087eac5bd87",
+    "scripts/prove-api-tests.py": "4aa6068c05281ee3642037ab199b9129e6ffe70eaa4a7083a700bab5d3450418",
+    "scripts/run-api-tests.ps1": "0dadd91cd9ac839be0e7ab6e616542a671e858a8eb8890406240fdc19abc3b63",
+    "scripts/run-http-status-tests.py": "b5c05b06601b61f0af3a247801c2376b7b3cd999c9f7a395371a6dab6c801bee",
+    "services/api-tests/pom.xml": "8b5d521b0eda1c9b86677718e4817a9bc465f107f6ab35641db2695d1359b20e",
+    "services/api-tests/src/fixture/java/com/processing/apifixture/FaultFixtureLauncher.java": "f9bd2fd24442fe245096e6eb05b70b7110a9a2a0a1b38169b037691a5bea7b9a",
+    "services/api-tests/src/test/java/com/processing/api/AdditionalContractsTest.java": "70e0964b498430dd033ac7459a8cfaf65452b7fb40519a4b7bb4b3065c178fbd",
+    "services/api-tests/src/test/java/com/processing/api/AuthorizationFailuresTest.java": "eb668389c8e90aa009719d847b22dc6d291cede060320defa8e4b15c4f02c844",
+    "services/api-tests/src/test/java/com/processing/api/AuthorizationTest.java": "3037f90eaddc0f2a8e76baa1299f564322aecafa43612607f6acbfc3ac27838b",
+    "services/api-tests/src/test/java/com/processing/api/BinsTest.java": "1c5794687d65ae1c7d4bd17a69640405ea1ec32858bd4fbe99cb6bac529e4a12",
+    "services/api-tests/src/test/java/com/processing/api/BusinessDeclinePathsIT.java": "1616b88e497e06f40b972036399d721ea41054e439a179bb92ebe2326bd55ef8",
+    "services/api-tests/src/test/java/com/processing/api/CardFiltersTest.java": "4b2b7c1c8ab7aa485f44c7535043f4bd00e5c04fae8ff0db5a90cfead1cedded",
+    "services/api-tests/src/test/java/com/processing/api/CardsTest.java": "79784ee5f00124cd8dcd06b6fdc0a7624ae70c870b01d7c704fac34b71434382",
+    "services/api-tests/src/test/java/com/processing/api/ContentNegotiationIT.java": "ef7b762b70b5250d86ebcc1a21be7eae676e7d9e127976199aaefd2454bf5ade",
+    "services/api-tests/src/test/java/com/processing/api/ContinuousSimulatorTest.java": "24a13bf3dc775ed32d14614503de561ee6495db2641706c4f2fe460a73b13e3e",
+    "services/api-tests/src/test/java/com/processing/api/DashboardTest.java": "34ffff74abcba22c4140b48bb77ad45afc88c0629eca55b697d910eaf51b7867",
+    "services/api-tests/src/test/java/com/processing/api/FilterCombinationsTest.java": "7ae704b804d0e930f1ad72f5f1578f5054920442853dad28878bf0fe8d29c15c",
+    "services/api-tests/src/test/java/com/processing/api/GatewayActuatorTest.java": "86eaeed94ab7117a9c0d6983262e74bc47299417e8716b2e896c78c53f5b767a",
+    "services/api-tests/src/test/java/com/processing/api/GatewayDocumentationTest.java": "93ccfed47a6f7d41b431844bb697542a73ac820d51e058d66b0fb7d756ed0561",
+    "services/api-tests/src/test/java/com/processing/api/GatewayTest.java": "7b8983afdd48645f4bb26907a0b2d4ab0e8cf48cc9d7de587a14f7d7668bf19f",
+    "services/api-tests/src/test/java/com/processing/api/HttpStatusContractsIT.java": "5bf09c6dd0f75dc0651fef2ee1e28823d6a2890445ba43f668141de8bf0f2392",
+    "services/api-tests/src/test/java/com/processing/api/InternalServiceEndpointsTest.java": "cbf6c476b5a18410c05b3d4fe862cf5256b7fe01a7a8b45c11de57445b7a7904",
+    "services/api-tests/src/test/java/com/processing/api/InternalValidationTest.java": "6c90c6e24ff4941ab56480ff03519be44fb6d56f360b3d689753080f319c54d5",
+    "services/api-tests/src/test/java/com/processing/api/LoggerTest.java": "7bda473ae5c760b54e2a7243e142496d3281b7a7f7b2380136192d510e58671b",
+    "services/api-tests/src/test/java/com/processing/api/OutageContractsIT.java": "cb5dc64cfd2efe2af46011ebd5cc4eb471133d5010b4b6a419bec4bb93fdca73",
+    "services/api-tests/src/test/java/com/processing/api/RateLimitIT.java": "11000ff30f53befb9a8dd2452dc025a5d5f61c60a72be7607f08e09d238cedee",
+    "services/api-tests/src/test/java/com/processing/api/RemainingContractsTest.java": "f4abaefe186deef79c661118ae856bf0e7e4f0d938b325341c0ad09c25337180",
+    "services/api-tests/src/test/java/com/processing/api/ReservationsTest.java": "a727f5ed9cb2b52d7ff7bc44225fd3fde3ec36d9301e83d78856a862c0a33048",
+    "services/api-tests/src/test/java/com/processing/api/RoutingTest.java": "027f552610363ab85a77e7fe82e4d6359644f0d3f4f2acf4ae9d08c167e3ac11",
+    "services/api-tests/src/test/java/com/processing/api/SearchTest.java": "b0f1462fa9c1d9320d3a6ec5947ea28b4384b6e776d3272665ce1ae296a28184",
+    "services/api-tests/src/test/java/com/processing/api/SimulatorTest.java": "a5c9153078608052ef37a70f304fc32306ab439b292844b85052eba148a26c2f",
+    "services/api-tests/src/test/java/com/processing/api/support/Api.java": "06f0f9fc9275e03d45b64183a8ebeadfcee191b6c498dbf04e34867fb45f2f98",
+    "services/api-tests/src/test/java/com/processing/api/support/Data.java": "765301c099b6fb4b5847f569742b2f3451ac1bba7da630a7406544cb68931c5a",
+    "services/api-tests/src/test/java/com/processing/api/support/QueryChecks.java": "4012fdd3876a22b665cbe18a72a57428701245e300f882ef1d5793455b8ecc0a",
+    "services/api-tests/src/test/java/com/processing/api/support/StatusFixtures.java": "90a9e219ec07257afafeaeef2fda588df96242fc4f95036b543caeaa0f264bcf",
+    "services/api-tests/src/test/java/com/processing/api/SwitchValidationIT.java": "34fa9693cbb503354b16c5d3f2b4f66171a6c0eef6f1fb2d6d1219f237505faf",
+    "services/api-tests/src/test/java/com/processing/api/ValidationContractsIT.java": "8fa2319eaee7f6b52d4fb6de59b8145d6e65446ec58644c89a06bfd80760007d",
+    "services/api-tests/src/test/resources/schemas/health.json": "2e0c74a3488d20f8dffcedb7763c74a2db24ace79a1619fb3217031793314d45",
+    "services/api-tests/src/test/resources/validation-cases.json": "cc52c084359d8b495daaf9adadb15a2fc1d250930827902a438b1615c76d47f1",
+    "services/pom.xml": "07c1c6a462b2e3cfc92a2060c0732aca95247e87e44aaa8efe9b2b02deb9ef6c"
+  },
+  "ci": {
+    "workflow": ".github/workflows/api-tests.yml",
+    "job": "api-contracts",
+    "hosted_run": null,
+    "actionlint_errors": 0,
+    "local_dry_runs": [
+      {
+        "event": "push",
+        "tool": "act --dryrun",
+        "steps": [
+          "actions/checkout@v4",
+          "actions/setup-java@v4",
+          "actions/setup-python@v5",
+          "Build stack and run API contracts three times",
+          "Prove three tests fail under intentional mutations",
+          "Remove isolated test stack",
+          "Upload HTTP test results and Compose diagnostics"
+        ]
+      },
+      {
+        "event": "pull_request",
+        "tool": "act --dryrun",
+        "steps": [
+          "actions/checkout@v4",
+          "actions/setup-java@v4",
+          "actions/setup-python@v5",
+          "Build stack and run API contracts three times",
+          "Prove three tests fail under intentional mutations",
+          "Remove isolated test stack",
+          "Upload HTTP test results and Compose diagnostics"
+        ]
+      }
+    ]
+  }
+}

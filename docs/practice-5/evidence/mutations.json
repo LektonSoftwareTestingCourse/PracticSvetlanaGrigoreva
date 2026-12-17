@@ -1,0 +1,68 @@
+[
+  {
+    "mutation": "health-service",
+    "red_exit": 1,
+    "red": [
+      {
+        "name": "com.processing.api.GatewayTest",
+        "tests": "1",
+        "failures": "1",
+        "errors": "0",
+        "skipped": "0"
+      }
+    ],
+    "restored": [
+      {
+        "name": "com.processing.api.GatewayTest",
+        "tests": "1",
+        "failures": "0",
+        "errors": "0",
+        "skipped": "0"
+      }
+    ]
+  },
+  {
+    "mutation": "card-balance",
+    "red_exit": 1,
+    "red": [
+      {
+        "name": "com.processing.api.CardsTest",
+        "tests": "1",
+        "failures": "1",
+        "errors": "0",
+        "skipped": "0"
+      }
+    ],
+    "restored": [
+      {
+        "name": "com.processing.api.CardsTest",
+        "tests": "1",
+        "failures": "0",
+        "errors": "0",
+        "skipped": "0"
+      }
+    ]
+  },
+  {
+    "mutation": "dedup-disabled",
+    "red_exit": 1,
+    "red": [
+      {
+        "name": "com.processing.api.LoggerTest",
+        "tests": "1",
+        "failures": "1",
+        "errors": "0",
+        "skipped": "0"
+      }
+    ],
+    "restored": [
+      {
+        "name": "com.processing.api.LoggerTest",
+        "tests": "1",
+        "failures": "0",
+        "errors": "0",
+        "skipped": "0"
+      }
+    ]
+  }
+]

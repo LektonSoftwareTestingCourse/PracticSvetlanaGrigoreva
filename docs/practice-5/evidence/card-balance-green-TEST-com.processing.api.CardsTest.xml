@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.2" name="com.processing.api.CardsTest" time="4.993" tests="1" errors="0" skipped="0" failures="0">
+  <properties/>
+  <testcase name="createReadPatchAndCache" classname="com.processing.api.CardsTest" time="4.958">
+    <system-out><![CDATA[Request method:	POST
+Request URI:	http://localhost:18080/api/cards
+Request method:	GET
+Request URI:	http://localhost:18080/api/cards/4000006049029092
+Request method:	GET
+Request URI:	http://localhost:18080/api/cards/4000006049029092
+Request method:	PATCH
+Request URI:	http://localhost:18080/api/cards/4000006049029092
+Request method:	GET
+Request URI:	http://localhost:18080/api/cards/4000006049029092
+]]></system-out>
+  </testcase>
+</testsuite>

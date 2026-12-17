@@ -1,0 +1,194 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.2" name="com.processing.api.ContentNegotiationIT" time="6.718" tests="46" errors="0" skipped="0" failures="0">
+  <properties/>
+  <testcase name="directContentNegotiation(Case)[1]" classname="com.processing.api.ContentNegotiationIT" time="0.402">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"service":"card-management","path":"/api/cards","status":406,"scenario":"unsupported-media-type-with-valid-service-result","method":"POST"}
+]]></system-out>
+  </testcase>
+  <testcase name="directContentNegotiation(Case)[2]" classname="com.processing.api.ContentNegotiationIT" time="0.119">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"service":"card-management","path":"/api/cards","status":406,"scenario":"unsupported-media-type-with-valid-service-result","method":"GET"}
+]]></system-out>
+  </testcase>
+  <testcase name="directContentNegotiation(Case)[3]" classname="com.processing.api.ContentNegotiationIT" time="0.107">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"service":"card-management","path":"/api/cards/{pan}","status":406,"scenario":"unsupported-media-type-with-valid-service-result","method":"GET"}
+]]></system-out>
+  </testcase>
+  <testcase name="directContentNegotiation(Case)[4]" classname="com.processing.api.ContentNegotiationIT" time="0.079">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"service":"card-management","path":"/api/cards/{pan}","status":406,"scenario":"unsupported-media-type-with-valid-service-result","method":"PATCH"}
+]]></system-out>
+  </testcase>
+  <testcase name="directContentNegotiation(Case)[5]" classname="com.processing.api.ContentNegotiationIT" time="0.075">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"service":"card-management","path":"/api/cards/{pan}/reserve","status":406,"scenario":"unsupported-media-type-with-valid-service-result","method":"POST"}
+]]></system-out>
+  </testcase>
+  <testcase name="directContentNegotiation(Case)[6]" classname="com.processing.api.ContentNegotiationIT" time="0.071">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"service":"card-management","path":"/api/cards/{pan}/rollback","status":406,"scenario":"unsupported-media-type-with-valid-service-result","method":"POST"}
+]]></system-out>
+  </testcase>
+  <testcase name="directContentNegotiation(Case)[7]" classname="com.processing.api.ContentNegotiationIT" time="0.112">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"service":"card-management","path":"/api/cards/bulk-update","status":406,"scenario":"unsupported-media-type-with-valid-service-result","method":"POST"}
+]]></system-out>
+  </testcase>
+  <testcase name="directContentNegotiation(Case)[8]" classname="com.processing.api.ContentNegotiationIT" time="0.111">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"service":"card-management","path":"/api/cards/generate","status":406,"scenario":"unsupported-media-type-with-valid-service-result","method":"POST"}
+]]></system-out>
+  </testcase>
+  <testcase name="directContentNegotiation(Case)[9]" classname="com.processing.api.ContentNegotiationIT" time="0.076">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"service":"card-management","path":"/api/bins","status":406,"scenario":"unsupported-media-type-with-valid-service-result","method":"GET"}
+]]></system-out>
+  </testcase>
+  <testcase name="directContentNegotiation(Case)[10]" classname="com.processing.api.ContentNegotiationIT" time="0.08">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"service":"card-management","path":"/api/bins/{bin}","status":406,"scenario":"unsupported-media-type-with-valid-service-result","method":"GET"}
+]]></system-out>
+  </testcase>
+  <testcase name="directContentNegotiation(Case)[11]" classname="com.processing.api.ContentNegotiationIT" time="0.094">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"service":"card-management","path":"/api/bins","status":406,"scenario":"unsupported-media-type-with-valid-service-result","method":"POST"}
+]]></system-out>
+  </testcase>
+  <testcase name="directContentNegotiation(Case)[12]" classname="com.processing.api.ContentNegotiationIT" time="0.066">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"service":"card-management","path":"/health","status":406,"scenario":"unsupported-media-type-with-valid-service-result","method":"GET"}
+]]></system-out>
+  </testcase>
+  <testcase name="directContentNegotiation(Case)[13]" classname="com.processing.api.ContentNegotiationIT" time="0.089">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"service":"authorization","path":"/api/internal/authorize","status":406,"scenario":"unsupported-media-type-with-valid-service-result","method":"POST"}
+]]></system-out>
+  </testcase>
+  <testcase name="directContentNegotiation(Case)[14]" classname="com.processing.api.ContentNegotiationIT" time="0.069">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"service":"authorization","path":"/api/internal/rollback","status":406,"scenario":"unsupported-media-type-with-valid-service-result","method":"POST"}
+]]></system-out>
+  </testcase>
+  <testcase name="directContentNegotiation(Case)[15]" classname="com.processing.api.ContentNegotiationIT" time="0.123">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"service":"authorization","path":"/health","status":406,"scenario":"unsupported-media-type-with-valid-service-result","method":"GET"}
+]]></system-out>
+  </testcase>
+  <testcase name="directContentNegotiation(Case)[16]" classname="com.processing.api.ContentNegotiationIT" time="0.343">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"service":"switch","path":"/api/internal/route","status":406,"scenario":"unsupported-media-type-with-valid-service-result","method":"POST"}
+]]></system-out>
+  </testcase>
+  <testcase name="directContentNegotiation(Case)[17]" classname="com.processing.api.ContentNegotiationIT" time="0.073">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"service":"switch","path":"/health","status":406,"scenario":"unsupported-media-type-with-valid-service-result","method":"GET"}
+]]></system-out>
+  </testcase>
+  <testcase name="directContentNegotiation(Case)[18]" classname="com.processing.api.ContentNegotiationIT" time="0.367">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"service":"transaction-logger","path":"/api/internal/log","status":406,"scenario":"unsupported-media-type-with-valid-service-result","method":"POST"}
+]]></system-out>
+  </testcase>
+  <testcase name="directContentNegotiation(Case)[19]" classname="com.processing.api.ContentNegotiationIT" time="0.092">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"service":"transaction-logger","path":"/api/transactions/search","status":406,"scenario":"unsupported-media-type-with-valid-service-result","method":"GET"}
+]]></system-out>
+  </testcase>
+  <testcase name="directContentNegotiation(Case)[20]" classname="com.processing.api.ContentNegotiationIT" time="0.133">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"service":"transaction-logger","path":"/api/dashboard/stats","status":406,"scenario":"unsupported-media-type-with-valid-service-result","method":"GET"}
+]]></system-out>
+  </testcase>
+  <testcase name="directContentNegotiation(Case)[21]" classname="com.processing.api.ContentNegotiationIT" time="0.078">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"service":"transaction-logger","path":"/api/dashboard/recent","status":406,"scenario":"unsupported-media-type-with-valid-service-result","method":"GET"}
+]]></system-out>
+  </testcase>
+  <testcase name="directContentNegotiation(Case)[22]" classname="com.processing.api.ContentNegotiationIT" time="0.107">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"service":"transaction-logger","path":"/api/dashboard/charts","status":406,"scenario":"unsupported-media-type-with-valid-service-result","method":"GET"}
+]]></system-out>
+  </testcase>
+  <testcase name="directContentNegotiation(Case)[23]" classname="com.processing.api.ContentNegotiationIT" time="0.138">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"service":"transaction-logger","path":"/health","status":406,"scenario":"unsupported-media-type-with-valid-service-result","method":"GET"}
+]]></system-out>
+  </testcase>
+  <testcase name="directContentNegotiation(Case)[24]" classname="com.processing.api.ContentNegotiationIT" time="0.465">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"service":"terminal-simulator","path":"/api/simulator/terminal/run","status":406,"scenario":"unsupported-media-type-with-valid-service-result","method":"POST"}
+]]></system-out>
+  </testcase>
+  <testcase name="directContentNegotiation(Case)[25]" classname="com.processing.api.ContentNegotiationIT" time="0.034">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"service":"terminal-simulator","path":"/health","status":406,"scenario":"unsupported-media-type-with-valid-service-result","method":"GET"}
+]]></system-out>
+  </testcase>
+  <testcase name="directContentNegotiation(Case)[26]" classname="com.processing.api.ContentNegotiationIT" time="0.424">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"service":"merchant-acquirer","path":"/api/simulator/merchant/run","status":406,"scenario":"unsupported-media-type-with-valid-service-result","method":"POST"}
+]]></system-out>
+  </testcase>
+  <testcase name="directContentNegotiation(Case)[27]" classname="com.processing.api.ContentNegotiationIT" time="0.123">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"service":"merchant-acquirer","path":"/api/simulator/merchant/fee","status":406,"scenario":"unsupported-media-type-with-valid-service-result","method":"POST"}
+]]></system-out>
+  </testcase>
+  <testcase name="directContentNegotiation(Case)[28]" classname="com.processing.api.ContentNegotiationIT" time="0.088">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"service":"merchant-acquirer","path":"/api/simulator/merchants","status":406,"scenario":"unsupported-media-type-with-valid-service-result","method":"GET"}
+]]></system-out>
+  </testcase>
+  <testcase name="directContentNegotiation(Case)[29]" classname="com.processing.api.ContentNegotiationIT" time="0.067">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"service":"merchant-acquirer","path":"/health","status":406,"scenario":"unsupported-media-type-with-valid-service-result","method":"GET"}
+]]></system-out>
+  </testcase>
+  <testcase name="directContentNegotiation(Case)[30]" classname="com.processing.api.ContentNegotiationIT" time="0.061">
+    <system-out><![CDATA[Request method:	GET
+Request URI:	http://localhost:18096/api/bin/400000
+Request method:	GET
+Request URI:	http://localhost:18096/api/bin/400000
+HTTP_STATUS_EVIDENCE {"service":"bin-lookup","path":"/api/bin/{bin}","status":406,"scenario":"unsupported-media-type-with-valid-service-result","method":"GET"}
+]]></system-out>
+  </testcase>
+  <testcase name="gatewayContentNegotiation(Case)[1]" classname="com.processing.api.ContentNegotiationIT" time="0.627">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"service":"gateway","path":"/api/cards","status":406,"scenario":"unsupported-media-type-with-valid-service-result","method":"POST"}
+]]></system-out>
+  </testcase>
+  <testcase name="gatewayContentNegotiation(Case)[2]" classname="com.processing.api.ContentNegotiationIT" time="0.178">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"service":"gateway","path":"/api/cards","status":200,"scenario":"cache-key-ignores-accept-known-discrepancy","method":"GET"}
+HTTP_STATUS_EVIDENCE {"service":"gateway","path":"/api/cards","status":406,"scenario":"unsupported-media-type-with-valid-service-result","method":"GET"}
+]]></system-out>
+  </testcase>
+  <testcase name="gatewayContentNegotiation(Case)[3]" classname="com.processing.api.ContentNegotiationIT" time="0.151">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"service":"gateway","path":"/api/cards/{pan}","status":200,"scenario":"cache-key-ignores-accept-known-discrepancy","method":"GET"}
+HTTP_STATUS_EVIDENCE {"service":"gateway","path":"/api/cards/{pan}","status":406,"scenario":"unsupported-media-type-with-valid-service-result","method":"GET"}
+]]></system-out>
+  </testcase>
+  <testcase name="gatewayContentNegotiation(Case)[4]" classname="com.processing.api.ContentNegotiationIT" time="0.103">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"service":"gateway","path":"/api/cards/{pan}","status":406,"scenario":"unsupported-media-type-with-valid-service-result","method":"PATCH"}
+]]></system-out>
+  </testcase>
+  <testcase name="gatewayContentNegotiation(Case)[5]" classname="com.processing.api.ContentNegotiationIT" time="0.088">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"service":"gateway","path":"/api/cards/{pan}/reserve","status":406,"scenario":"unsupported-media-type-with-valid-service-result","method":"POST"}
+]]></system-out>
+  </testcase>
+  <testcase name="gatewayContentNegotiation(Case)[6]" classname="com.processing.api.ContentNegotiationIT" time="0.118">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"service":"gateway","path":"/api/cards/{pan}/rollback","status":406,"scenario":"unsupported-media-type-with-valid-service-result","method":"POST"}
+]]></system-out>
+  </testcase>
+  <testcase name="gatewayContentNegotiation(Case)[7]" classname="com.processing.api.ContentNegotiationIT" time="0.097">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"service":"gateway","path":"/api/cards/bulk-update","status":406,"scenario":"unsupported-media-type-with-valid-service-result","method":"POST"}
+]]></system-out>
+  </testcase>
+  <testcase name="gatewayContentNegotiation(Case)[8]" classname="com.processing.api.ContentNegotiationIT" time="0.103">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"service":"gateway","path":"/api/cards/generate","status":406,"scenario":"unsupported-media-type-with-valid-service-result","method":"POST"}
+]]></system-out>
+  </testcase>
+  <testcase name="gatewayContentNegotiation(Case)[9]" classname="com.processing.api.ContentNegotiationIT" time="0.17">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"service":"gateway","path":"/api/transactions","status":406,"scenario":"unsupported-media-type-with-valid-service-result","method":"POST"}
+]]></system-out>
+  </testcase>
+  <testcase name="gatewayContentNegotiation(Case)[10]" classname="com.processing.api.ContentNegotiationIT" time="0.092">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"service":"gateway","path":"/api/transactions/search","status":406,"scenario":"unsupported-media-type-with-valid-service-result","method":"GET"}
+]]></system-out>
+  </testcase>
+  <testcase name="gatewayContentNegotiation(Case)[11]" classname="com.processing.api.ContentNegotiationIT" time="0.09">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"service":"gateway","path":"/api/dashboard/stats","status":406,"scenario":"unsupported-media-type-with-valid-service-result","method":"GET"}
+]]></system-out>
+  </testcase>
+  <testcase name="gatewayContentNegotiation(Case)[12]" classname="com.processing.api.ContentNegotiationIT" time="0.083">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"service":"gateway","path":"/api/dashboard/recent","status":406,"scenario":"unsupported-media-type-with-valid-service-result","method":"GET"}
+]]></system-out>
+  </testcase>
+  <testcase name="gatewayContentNegotiation(Case)[13]" classname="com.processing.api.ContentNegotiationIT" time="0.112">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"service":"gateway","path":"/api/dashboard/charts","status":406,"scenario":"unsupported-media-type-with-valid-service-result","method":"GET"}
+]]></system-out>
+  </testcase>
+  <testcase name="gatewayContentNegotiation(Case)[14]" classname="com.processing.api.ContentNegotiationIT" time="0.114">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"service":"gateway","path":"/api/simulator/terminal/run","status":406,"scenario":"unsupported-media-type-with-valid-service-result","method":"POST"}
+]]></system-out>
+  </testcase>
+  <testcase name="gatewayContentNegotiation(Case)[15]" classname="com.processing.api.ContentNegotiationIT" time="0.112">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"service":"gateway","path":"/api/simulator/merchant/run","status":406,"scenario":"unsupported-media-type-with-valid-service-result","method":"POST"}
+]]></system-out>
+  </testcase>
+  <testcase name="gatewayContentNegotiation(Case)[16]" classname="com.processing.api.ContentNegotiationIT" time="0.108">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"service":"gateway","path":"/api/simulator/merchant/fee","status":406,"scenario":"unsupported-media-type-with-valid-service-result","method":"POST"}
+]]></system-out>
+  </testcase>
+</testsuite>

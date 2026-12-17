@@ -1,0 +1,88 @@
+{
+  "expiryDate": "2029-12",
+  "approval": {
+    "status": 200,
+    "body": {
+      "mti": "0100",
+      "stan": "159554",
+      "rrn": "634400001131",
+      "authCode": "RW282R",
+      "responseCode": "00",
+      "status": "APPROVED",
+      "declineReason": null,
+      "processingTimeMs": 73
+    }
+  },
+  "invalidCard": {
+    "status": 400,
+    "body": {
+      "error": "MethodArgumentNotValidException",
+      "message": "The length must be exactly 3 symbols",
+      "timestamp": "2026-12-10T22:39:51.791889116Z",
+      "serviceName": "card-management",
+      "retryAfterMs": null
+    }
+  },
+  "invertedDateRange": {
+    "status": 400,
+    "body": {
+      "error": "Validation error",
+      "message": "",
+      "timestamp": "2026-12-10T22:39:51.805852651Z",
+      "serviceName": "transaction-logger",
+      "retryAfterMs": "0"
+    }
+  },
+  "nanosecondReplay": {
+    "request": {
+      "mti": "0100",
+      "stan": "159554",
+      "pan": "4000004296891827",
+      "processingCode": "000000",
+      "amount": 100,
+      "currencyCode": "643",
+      "transmissionDateTime": "2026-12-10T20:00:00.123456789Z",
+      "terminalId": "TERM0001",
+      "terminalType": "POS",
+      "merchantId": "Mf5121411462b48",
+      "mcc": "5411",
+      "acquirerId": "ACQ001",
+      "issuerId": "ISS001",
+      "id": "c60d561e-15fc-4beb-9930-6bda9366cdb0",
+      "rrn": "554351088232",
+      "status": "APPROVED",
+      "authCode": "AB1234",
+      "declineReason": null,
+      "acquiringFee": 0,
+      "processingTimeMs": 1,
+      "createdAt": "2026-12-10T20:00:00.123456789Z"
+    },
+    "first": {
+      "status": 201,
+      "body": {
+        "id": "c60d561e-15fc-4beb-9930-6bda9366cdb0",
+        "status": "stored"
+      }
+    },
+    "second": {
+      "status": 409,
+      "body": {
+        "error": "Transaction conflict",
+        "message": "Transaction with id c60d561e-15fc-4beb-9930-6bda9366cdb0 already exists with different data",
+        "timestamp": "2026-12-10T22:39:51.848392848Z",
+        "serviceName": "transaction-logger",
+        "retryAfterMs": "0"
+      }
+    }
+  },
+  "merchantGateway": {
+    "status": 404,
+    "body": {
+      "timestamp": "2026-12-10T22:39:51.857+00:00",
+      "path": "/api/simulator/merchants",
+      "status": 404,
+      "error": "Not Found",
+      "requestId": "b743e37a-3739"
+    }
+  }
+}

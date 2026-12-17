@@ -1,0 +1,978 @@
+{
+  "runs": [
+    {
+      "run": 1,
+      "tests": 39,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "scenarios": [
+        {
+          "service": "switch",
+          "path": "/api/internal/route",
+          "status": 200,
+          "scenario": "validation:switch-inactive-mti-null",
+          "method": "POST",
+          "test": "SwitchValidationIT.missingValidAllowsInvalidDtoToReachService(String, Object)[1]"
+        },
+        {
+          "service": "switch",
+          "path": "/api/internal/route",
+          "status": 200,
+          "scenario": "validation:switch-inactive-mti-",
+          "method": "POST",
+          "test": "SwitchValidationIT.missingValidAllowsInvalidDtoToReachService(String, Object)[2]"
+        },
+        {
+          "service": "switch",
+          "path": "/api/internal/route",
+          "status": 200,
+          "scenario": "validation:switch-inactive-stan-null",
+          "method": "POST",
+          "test": "SwitchValidationIT.missingValidAllowsInvalidDtoToReachService(String, Object)[3]"
+        },
+        {
+          "service": "switch",
+          "path": "/api/internal/route",
+          "status": 200,
+          "scenario": "validation:switch-inactive-stan-",
+          "method": "POST",
+          "test": "SwitchValidationIT.missingValidAllowsInvalidDtoToReachService(String, Object)[4]"
+        },
+        {
+          "service": "switch",
+          "path": "/api/internal/route",
+          "status": 200,
+          "scenario": "validation:switch-inactive-pan-null",
+          "method": "POST",
+          "test": "SwitchValidationIT.missingValidAllowsInvalidDtoToReachService(String, Object)[5]"
+        },
+        {
+          "service": "switch",
+          "path": "/api/internal/route",
+          "status": 200,
+          "scenario": "validation:switch-inactive-pan-",
+          "method": "POST",
+          "test": "SwitchValidationIT.missingValidAllowsInvalidDtoToReachService(String, Object)[6]"
+        },
+        {
+          "service": "switch",
+          "path": "/api/internal/route",
+          "status": 200,
+          "scenario": "validation:switch-inactive-processingCode-null",
+          "method": "POST",
+          "test": "SwitchValidationIT.missingValidAllowsInvalidDtoToReachService(String, Object)[7]"
+        },
+        {
+          "service": "switch",
+          "path": "/api/internal/route",
+          "status": 200,
+          "scenario": "validation:switch-inactive-processingCode-",
+          "method": "POST",
+          "test": "SwitchValidationIT.missingValidAllowsInvalidDtoToReachService(String, Object)[8]"
+        },
+        {
+          "service": "switch",
+          "path": "/api/internal/route",
+          "status": 200,
+          "scenario": "validation:switch-inactive-currencyCode-null",
+          "method": "POST",
+          "test": "SwitchValidationIT.missingValidAllowsInvalidDtoToReachService(String, Object)[9]"
+        },
+        {
+          "service": "switch",
+          "path": "/api/internal/route",
+          "status": 200,
+          "scenario": "validation:switch-inactive-currencyCode-",
+          "method": "POST",
+          "test": "SwitchValidationIT.missingValidAllowsInvalidDtoToReachService(String, Object)[10]"
+        },
+        {
+          "service": "switch",
+          "path": "/api/internal/route",
+          "status": 200,
+          "scenario": "validation:switch-inactive-terminalId-null",
+          "method": "POST",
+          "test": "SwitchValidationIT.missingValidAllowsInvalidDtoToReachService(String, Object)[11]"
+        },
+        {
+          "service": "switch",
+          "path": "/api/internal/route",
+          "status": 200,
+          "scenario": "validation:switch-inactive-terminalId-",
+          "method": "POST",
+          "test": "SwitchValidationIT.missingValidAllowsInvalidDtoToReachService(String, Object)[12]"
+        },
+        {
+          "service": "switch",
+          "path": "/api/internal/route",
+          "status": 200,
+          "scenario": "validation:switch-inactive-merchantId-null",
+          "method": "POST",
+          "test": "SwitchValidationIT.missingValidAllowsInvalidDtoToReachService(String, Object)[13]"
+        },
+        {
+          "service": "switch",
+          "path": "/api/internal/route",
+          "status": 200,
+          "scenario": "validation:switch-inactive-merchantId-",
+          "method": "POST",
+          "test": "SwitchValidationIT.missingValidAllowsInvalidDtoToReachService(String, Object)[14]"
+        },
+        {
+          "service": "switch",
+          "path": "/api/internal/route",
+          "status": 200,
+          "scenario": "validation:switch-inactive-mcc-null",
+          "method": "POST",
+          "test": "SwitchValidationIT.missingValidAllowsInvalidDtoToReachService(String, Object)[15]"
+        },
+        {
+          "service": "switch",
+          "path": "/api/internal/route",
+          "status": 200,
+          "scenario": "validation:switch-inactive-mcc-",
+          "method": "POST",
+          "test": "SwitchValidationIT.missingValidAllowsInvalidDtoToReachService(String, Object)[16]"
+        },
+        {
+          "service": "switch",
+          "path": "/api/internal/route",
+          "status": 200,
+          "scenario": "validation:switch-inactive-acquirerId-null",
+          "method": "POST",
+          "test": "SwitchValidationIT.missingValidAllowsInvalidDtoToReachService(String, Object)[17]"
+        },
+        {
+          "service": "switch",
+          "path": "/api/internal/route",
+          "status": 200,
+          "scenario": "validation:switch-inactive-acquirerId-",
+          "method": "POST",
+          "test": "SwitchValidationIT.missingValidAllowsInvalidDtoToReachService(String, Object)[18]"
+        },
+        {
+          "service": "switch",
+          "path": "/api/internal/route",
+          "status": 200,
+          "scenario": "validation:switch-inactive-issuerId-null",
+          "method": "POST",
+          "test": "SwitchValidationIT.missingValidAllowsInvalidDtoToReachService(String, Object)[19]"
+        },
+        {
+          "service": "switch",
+          "path": "/api/internal/route",
+          "status": 200,
+          "scenario": "validation:switch-inactive-issuerId-",
+          "method": "POST",
+          "test": "SwitchValidationIT.missingValidAllowsInvalidDtoToReachService(String, Object)[20]"
+        },
+        {
+          "service": "switch",
+          "path": "/api/internal/route",
+          "status": 200,
+          "scenario": "validation:switch-inactive-pan-111111111111111",
+          "method": "POST",
+          "test": "SwitchValidationIT.missingValidAllowsInvalidDtoToReachService(String, Object)[21]"
+        },
+        {
+          "service": "switch",
+          "path": "/api/internal/route",
+          "status": 200,
+          "scenario": "validation:switch-inactive-pan-11111111111111111",
+          "method": "POST",
+          "test": "SwitchValidationIT.missingValidAllowsInvalidDtoToReachService(String, Object)[22]"
+        },
+        {
+          "service": "switch",
+          "path": "/api/internal/route",
+          "status": 200,
+          "scenario": "validation:switch-inactive-stan-11111",
+          "method": "POST",
+          "test": "SwitchValidationIT.missingValidAllowsInvalidDtoToReachService(String, Object)[23]"
+        },
+        {
+          "service": "switch",
+          "path": "/api/internal/route",
+          "status": 200,
+          "scenario": "validation:switch-inactive-stan-1111111",
+          "method": "POST",
+          "test": "SwitchValidationIT.missingValidAllowsInvalidDtoToReachService(String, Object)[24]"
+        },
+        {
+          "service": "switch",
+          "path": "/api/internal/route",
+          "status": 200,
+          "scenario": "validation:switch-inactive-currencyCode-11",
+          "method": "POST",
+          "test": "SwitchValidationIT.missingValidAllowsInvalidDtoToReachService(String, Object)[25]"
+        },
+        {
+          "service": "switch",
+          "path": "/api/internal/route",
+          "status": 200,
+          "scenario": "validation:switch-inactive-currencyCode-1111",
+          "method": "POST",
+          "test": "SwitchValidationIT.missingValidAllowsInvalidDtoToReachService(String, Object)[26]"
+        },
+        {
+          "service": "switch",
+          "path": "/api/internal/route",
+          "status": 200,
+          "scenario": "validation:switch-inactive-processingCode-11111",
+          "method": "POST",
+          "test": "SwitchValidationIT.missingValidAllowsInvalidDtoToReachService(String, Object)[27]"
+        },
+        {
+          "service": "switch",
+          "path": "/api/internal/route",
+          "status": 200,
+          "scenario": "validation:switch-inactive-processingCode-1111111",
+          "method": "POST",
+          "test": "SwitchValidationIT.missingValidAllowsInvalidDtoToReachService(String, Object)[28]"
+        },
+        {
+          "service": "switch",
+          "path": "/api/internal/route",
+          "status": 200,
+          "scenario": "validation:switch-inactive-mcc-111",
+          "method": "POST",
+          "test": "SwitchValidationIT.missingValidAllowsInvalidDtoToReachService(String, Object)[29]"
+        },
+        {
+          "service": "switch",
+          "path": "/api/internal/route",
+          "status": 200,
+          "scenario": "validation:switch-inactive-mcc-11111",
+          "method": "POST",
+          "test": "SwitchValidationIT.missingValidAllowsInvalidDtoToReachService(String, Object)[30]"
+        },
+        {
+          "service": "switch",
+          "path": "/api/internal/route",
+          "status": 200,
+          "scenario": "validation:switch-inactive-mti-111",
+          "method": "POST",
+          "test": "SwitchValidationIT.missingValidAllowsInvalidDtoToReachService(String, Object)[31]"
+        },
+        {
+          "service": "switch",
+          "path": "/api/internal/route",
+          "status": 200,
+          "scenario": "validation:switch-inactive-mti-11111",
+          "method": "POST",
+          "test": "SwitchValidationIT.missingValidAllowsInvalidDtoToReachService(String, Object)[32]"
+        },
+        {
+          "service": "switch",
+          "path": "/api/internal/route",
+          "status": 200,
+          "scenario": "validation:switch-inactive-merchantId-11111111111111",
+          "method": "POST",
+          "test": "SwitchValidationIT.missingValidAllowsInvalidDtoToReachService(String, Object)[33]"
+        },
+        {
+          "service": "switch",
+          "path": "/api/internal/route",
+          "status": 200,
+          "scenario": "validation:switch-inactive-merchantId-1111111111111111",
+          "method": "POST",
+          "test": "SwitchValidationIT.missingValidAllowsInvalidDtoToReachService(String, Object)[34]"
+        },
+        {
+          "service": "switch",
+          "path": "/api/internal/route",
+          "status": 200,
+          "scenario": "validation:switch-inactive-terminalId-1111111",
+          "method": "POST",
+          "test": "SwitchValidationIT.missingValidAllowsInvalidDtoToReachService(String, Object)[35]"
+        },
+        {
+          "service": "switch",
+          "path": "/api/internal/route",
+          "status": 200,
+          "scenario": "validation:switch-inactive-terminalId-111111111",
+          "method": "POST",
+          "test": "SwitchValidationIT.missingValidAllowsInvalidDtoToReachService(String, Object)[36]"
+        },
+        {
+          "service": "switch",
+          "path": "/api/internal/route",
+          "status": 200,
+          "scenario": "validation:switch-inactive-amount-null",
+          "method": "POST",
+          "test": "SwitchValidationIT.missingValidAllowsInvalidDtoToReachService(String, Object)[37]"
+        },
+        {
+          "service": "switch",
+          "path": "/api/internal/route",
+          "status": 200,
+          "scenario": "validation:switch-inactive-amount--1",
+          "method": "POST",
+          "test": "SwitchValidationIT.missingValidAllowsInvalidDtoToReachService(String, Object)[38]"
+        },
+        {
+          "service": "switch",
+          "path": "/api/internal/route",
+          "status": 200,
+          "scenario": "validation:switch-inactive-transmissionDateTime-null",
+          "method": "POST",
+          "test": "SwitchValidationIT.missingValidAllowsInvalidDtoToReachService(String, Object)[39]"
+        }
+      ]
+    },
+    {
+      "run": 2,
+      "tests": 39,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "scenarios": [
+        {
+          "method": "POST",
+          "scenario": "validation:switch-inactive-mti-null",
+          "status": 200,
+          "path": "/api/internal/route",
+          "service": "switch",
+          "test": "SwitchValidationIT.missingValidAllowsInvalidDtoToReachService(String, Object)[1]"
+        },
+        {
+          "method": "POST",
+          "scenario": "validation:switch-inactive-mti-",
+          "status": 200,
+          "path": "/api/internal/route",
+          "service": "switch",
+          "test": "SwitchValidationIT.missingValidAllowsInvalidDtoToReachService(String, Object)[2]"
+        },
+        {
+          "method": "POST",
+          "scenario": "validation:switch-inactive-stan-null",
+          "status": 200,
+          "path": "/api/internal/route",
+          "service": "switch",
+          "test": "SwitchValidationIT.missingValidAllowsInvalidDtoToReachService(String, Object)[3]"
+        },
+        {
+          "method": "POST",
+          "scenario": "validation:switch-inactive-stan-",
+          "status": 200,
+          "path": "/api/internal/route",
+          "service": "switch",
+          "test": "SwitchValidationIT.missingValidAllowsInvalidDtoToReachService(String, Object)[4]"
+        },
+        {
+          "method": "POST",
+          "scenario": "validation:switch-inactive-pan-null",
+          "status": 200,
+          "path": "/api/internal/route",
+          "service": "switch",
+          "test": "SwitchValidationIT.missingValidAllowsInvalidDtoToReachService(String, Object)[5]"
+        },
+        {
+          "method": "POST",
+          "scenario": "validation:switch-inactive-pan-",
+          "status": 200,
+          "path": "/api/internal/route",
+          "service": "switch",
+          "test": "SwitchValidationIT.missingValidAllowsInvalidDtoToReachService(String, Object)[6]"
+        },
+        {
+          "method": "POST",
+          "scenario": "validation:switch-inactive-processingCode-null",
+          "status": 200,
+          "path": "/api/internal/route",
+          "service": "switch",
+          "test": "SwitchValidationIT.missingValidAllowsInvalidDtoToReachService(String, Object)[7]"
+        },
+        {
+          "method": "POST",
+          "scenario": "validation:switch-inactive-processingCode-",
+          "status": 200,
+          "path": "/api/internal/route",
+          "service": "switch",
+          "test": "SwitchValidationIT.missingValidAllowsInvalidDtoToReachService(String, Object)[8]"
+        },
+        {
+          "method": "POST",
+          "scenario": "validation:switch-inactive-currencyCode-null",
+          "status": 200,
+          "path": "/api/internal/route",
+          "service": "switch",
+          "test": "SwitchValidationIT.missingValidAllowsInvalidDtoToReachService(String, Object)[9]"
+        },
+        {
+          "method": "POST",
+          "scenario": "validation:switch-inactive-currencyCode-",
+          "status": 200,
+          "path": "/api/internal/route",
+          "service": "switch",
+          "test": "SwitchValidationIT.missingValidAllowsInvalidDtoToReachService(String, Object)[10]"
+        },
+        {
+          "method": "POST",
+          "scenario": "validation:switch-inactive-terminalId-null",
+          "status": 200,
+          "path": "/api/internal/route",
+          "service": "switch",
+          "test": "SwitchValidationIT.missingValidAllowsInvalidDtoToReachService(String, Object)[11]"
+        },
+        {
+          "method": "POST",
+          "scenario": "validation:switch-inactive-terminalId-",
+          "status": 200,
+          "path": "/api/internal/route",
+          "service": "switch",
+          "test": "SwitchValidationIT.missingValidAllowsInvalidDtoToReachService(String, Object)[12]"
+        },
+        {
+          "method": "POST",
+          "scenario": "validation:switch-inactive-merchantId-null",
+          "status": 200,
+          "path": "/api/internal/route",
+          "service": "switch",
+          "test": "SwitchValidationIT.missingValidAllowsInvalidDtoToReachService(String, Object)[13]"
+        },
+        {
+          "method": "POST",
+          "scenario": "validation:switch-inactive-merchantId-",
+          "status": 200,
+          "path": "/api/internal/route",
+          "service": "switch",
+          "test": "SwitchValidationIT.missingValidAllowsInvalidDtoToReachService(String, Object)[14]"
+        },
+        {
+          "method": "POST",
+          "scenario": "validation:switch-inactive-mcc-null",
+          "status": 200,
+          "path": "/api/internal/route",
+          "service": "switch",
+          "test": "SwitchValidationIT.missingValidAllowsInvalidDtoToReachService(String, Object)[15]"
+        },
+        {
+          "method": "POST",
+          "scenario": "validation:switch-inactive-mcc-",
+          "status": 200,
+          "path": "/api/internal/route",
+          "service": "switch",
+          "test": "SwitchValidationIT.missingValidAllowsInvalidDtoToReachService(String, Object)[16]"
+        },
+        {
+          "method": "POST",
+          "scenario": "validation:switch-inactive-acquirerId-null",
+          "status": 200,
+          "path": "/api/internal/route",
+          "service": "switch",
+          "test": "SwitchValidationIT.missingValidAllowsInvalidDtoToReachService(String, Object)[17]"
+        },
+        {
+          "method": "POST",
+          "scenario": "validation:switch-inactive-acquirerId-",
+          "status": 200,
+          "path": "/api/internal/route",
+          "service": "switch",
+          "test": "SwitchValidationIT.missingValidAllowsInvalidDtoToReachService(String, Object)[18]"
+        },
+        {
+          "method": "POST",
+          "scenario": "validation:switch-inactive-issuerId-null",
+          "status": 200,
+          "path": "/api/internal/route",
+          "service": "switch",
+          "test": "SwitchValidationIT.missingValidAllowsInvalidDtoToReachService(String, Object)[19]"
+        },
+        {
+          "method": "POST",
+          "scenario": "validation:switch-inactive-issuerId-",
+          "status": 200,
+          "path": "/api/internal/route",
+          "service": "switch",
+          "test": "SwitchValidationIT.missingValidAllowsInvalidDtoToReachService(String, Object)[20]"
+        },
+        {
+          "method": "POST",
+          "scenario": "validation:switch-inactive-terminalId-1111111",
+          "status": 200,
+          "path": "/api/internal/route",
+          "service": "switch",
+          "test": "SwitchValidationIT.missingValidAllowsInvalidDtoToReachService(String, Object)[21]"
+        },
+        {
+          "method": "POST",
+          "scenario": "validation:switch-inactive-terminalId-111111111",
+          "status": 200,
+          "path": "/api/internal/route",
+          "service": "switch",
+          "test": "SwitchValidationIT.missingValidAllowsInvalidDtoToReachService(String, Object)[22]"
+        },
+        {
+          "method": "POST",
+          "scenario": "validation:switch-inactive-merchantId-11111111111111",
+          "status": 200,
+          "path": "/api/internal/route",
+          "service": "switch",
+          "test": "SwitchValidationIT.missingValidAllowsInvalidDtoToReachService(String, Object)[23]"
+        },
+        {
+          "method": "POST",
+          "scenario": "validation:switch-inactive-merchantId-1111111111111111",
+          "status": 200,
+          "path": "/api/internal/route",
+          "service": "switch",
+          "test": "SwitchValidationIT.missingValidAllowsInvalidDtoToReachService(String, Object)[24]"
+        },
+        {
+          "method": "POST",
+          "scenario": "validation:switch-inactive-mti-111",
+          "status": 200,
+          "path": "/api/internal/route",
+          "service": "switch",
+          "test": "SwitchValidationIT.missingValidAllowsInvalidDtoToReachService(String, Object)[25]"
+        },
+        {
+          "method": "POST",
+          "scenario": "validation:switch-inactive-mti-11111",
+          "status": 200,
+          "path": "/api/internal/route",
+          "service": "switch",
+          "test": "SwitchValidationIT.missingValidAllowsInvalidDtoToReachService(String, Object)[26]"
+        },
+        {
+          "method": "POST",
+          "scenario": "validation:switch-inactive-mcc-111",
+          "status": 200,
+          "path": "/api/internal/route",
+          "service": "switch",
+          "test": "SwitchValidationIT.missingValidAllowsInvalidDtoToReachService(String, Object)[27]"
+        },
+        {
+          "method": "POST",
+          "scenario": "validation:switch-inactive-mcc-11111",
+          "status": 200,
+          "path": "/api/internal/route",
+          "service": "switch",
+          "test": "SwitchValidationIT.missingValidAllowsInvalidDtoToReachService(String, Object)[28]"
+        },
+        {
+          "method": "POST",
+          "scenario": "validation:switch-inactive-processingCode-11111",
+          "status": 200,
+          "path": "/api/internal/route",
+          "service": "switch",
+          "test": "SwitchValidationIT.missingValidAllowsInvalidDtoToReachService(String, Object)[29]"
+        },
+        {
+          "method": "POST",
+          "scenario": "validation:switch-inactive-processingCode-1111111",
+          "status": 200,
+          "path": "/api/internal/route",
+          "service": "switch",
+          "test": "SwitchValidationIT.missingValidAllowsInvalidDtoToReachService(String, Object)[30]"
+        },
+        {
+          "method": "POST",
+          "scenario": "validation:switch-inactive-currencyCode-11",
+          "status": 200,
+          "path": "/api/internal/route",
+          "service": "switch",
+          "test": "SwitchValidationIT.missingValidAllowsInvalidDtoToReachService(String, Object)[31]"
+        },
+        {
+          "method": "POST",
+          "scenario": "validation:switch-inactive-currencyCode-1111",
+          "status": 200,
+          "path": "/api/internal/route",
+          "service": "switch",
+          "test": "SwitchValidationIT.missingValidAllowsInvalidDtoToReachService(String, Object)[32]"
+        },
+        {
+          "method": "POST",
+          "scenario": "validation:switch-inactive-stan-11111",
+          "status": 200,
+          "path": "/api/internal/route",
+          "service": "switch",
+          "test": "SwitchValidationIT.missingValidAllowsInvalidDtoToReachService(String, Object)[33]"
+        },
+        {
+          "method": "POST",
+          "scenario": "validation:switch-inactive-stan-1111111",
+          "status": 200,
+          "path": "/api/internal/route",
+          "service": "switch",
+          "test": "SwitchValidationIT.missingValidAllowsInvalidDtoToReachService(String, Object)[34]"
+        },
+        {
+          "method": "POST",
+          "scenario": "validation:switch-inactive-pan-111111111111111",
+          "status": 200,
+          "path": "/api/internal/route",
+          "service": "switch",
+          "test": "SwitchValidationIT.missingValidAllowsInvalidDtoToReachService(String, Object)[35]"
+        },
+        {
+          "method": "POST",
+          "scenario": "validation:switch-inactive-pan-11111111111111111",
+          "status": 200,
+          "path": "/api/internal/route",
+          "service": "switch",
+          "test": "SwitchValidationIT.missingValidAllowsInvalidDtoToReachService(String, Object)[36]"
+        },
+        {
+          "method": "POST",
+          "scenario": "validation:switch-inactive-amount-null",
+          "status": 200,
+          "path": "/api/internal/route",
+          "service": "switch",
+          "test": "SwitchValidationIT.missingValidAllowsInvalidDtoToReachService(String, Object)[37]"
+        },
+        {
+          "method": "POST",
+          "scenario": "validation:switch-inactive-amount--1",
+          "status": 200,
+          "path": "/api/internal/route",
+          "service": "switch",
+          "test": "SwitchValidationIT.missingValidAllowsInvalidDtoToReachService(String, Object)[38]"
+        },
+        {
+          "method": "POST",
+          "scenario": "validation:switch-inactive-transmissionDateTime-null",
+          "status": 200,
+          "path": "/api/internal/route",
+          "service": "switch",
+          "test": "SwitchValidationIT.missingValidAllowsInvalidDtoToReachService(String, Object)[39]"
+        }
+      ]
+    },
+    {
+      "run": 3,
+      "tests": 39,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "scenarios": [
+        {
+          "status": 200,
+          "path": "/api/internal/route",
+          "service": "switch",
+          "method": "POST",
+          "scenario": "validation:switch-inactive-mti-null",
+          "test": "SwitchValidationIT.missingValidAllowsInvalidDtoToReachService(String, Object)[1]"
+        },
+        {
+          "status": 200,
+          "path": "/api/internal/route",
+          "service": "switch",
+          "method": "POST",
+          "scenario": "validation:switch-inactive-mti-",
+          "test": "SwitchValidationIT.missingValidAllowsInvalidDtoToReachService(String, Object)[2]"
+        },
+        {
+          "status": 200,
+          "path": "/api/internal/route",
+          "service": "switch",
+          "method": "POST",
+          "scenario": "validation:switch-inactive-stan-null",
+          "test": "SwitchValidationIT.missingValidAllowsInvalidDtoToReachService(String, Object)[3]"
+        },
+        {
+          "status": 200,
+          "path": "/api/internal/route",
+          "service": "switch",
+          "method": "POST",
+          "scenario": "validation:switch-inactive-stan-",
+          "test": "SwitchValidationIT.missingValidAllowsInvalidDtoToReachService(String, Object)[4]"
+        },
+        {
+          "status": 200,
+          "path": "/api/internal/route",
+          "service": "switch",
+          "method": "POST",
+          "scenario": "validation:switch-inactive-pan-null",
+          "test": "SwitchValidationIT.missingValidAllowsInvalidDtoToReachService(String, Object)[5]"
+        },
+        {
+          "status": 200,
+          "path": "/api/internal/route",
+          "service": "switch",
+          "method": "POST",
+          "scenario": "validation:switch-inactive-pan-",
+          "test": "SwitchValidationIT.missingValidAllowsInvalidDtoToReachService(String, Object)[6]"
+        },
+        {
+          "status": 200,
+          "path": "/api/internal/route",
+          "service": "switch",
+          "method": "POST",
+          "scenario": "validation:switch-inactive-processingCode-null",
+          "test": "SwitchValidationIT.missingValidAllowsInvalidDtoToReachService(String, Object)[7]"
+        },
+        {
+          "status": 200,
+          "path": "/api/internal/route",
+          "service": "switch",
+          "method": "POST",
+          "scenario": "validation:switch-inactive-processingCode-",
+          "test": "SwitchValidationIT.missingValidAllowsInvalidDtoToReachService(String, Object)[8]"
+        },
+        {
+          "status": 200,
+          "path": "/api/internal/route",
+          "service": "switch",
+          "method": "POST",
+          "scenario": "validation:switch-inactive-currencyCode-null",
+          "test": "SwitchValidationIT.missingValidAllowsInvalidDtoToReachService(String, Object)[9]"
+        },
+        {
+          "status": 200,
+          "path": "/api/internal/route",
+          "service": "switch",
+          "method": "POST",
+          "scenario": "validation:switch-inactive-currencyCode-",
+          "test": "SwitchValidationIT.missingValidAllowsInvalidDtoToReachService(String, Object)[10]"
+        },
+        {
+          "status": 200,
+          "path": "/api/internal/route",
+          "service": "switch",
+          "method": "POST",
+          "scenario": "validation:switch-inactive-terminalId-null",
+          "test": "SwitchValidationIT.missingValidAllowsInvalidDtoToReachService(String, Object)[11]"
+        },
+        {
+          "status": 200,
+          "path": "/api/internal/route",
+          "service": "switch",
+          "method": "POST",
+          "scenario": "validation:switch-inactive-terminalId-",
+          "test": "SwitchValidationIT.missingValidAllowsInvalidDtoToReachService(String, Object)[12]"
+        },
+        {
+          "status": 200,
+          "path": "/api/internal/route",
+          "service": "switch",
+          "method": "POST",
+          "scenario": "validation:switch-inactive-merchantId-null",
+          "test": "SwitchValidationIT.missingValidAllowsInvalidDtoToReachService(String, Object)[13]"
+        },
+        {
+          "status": 200,
+          "path": "/api/internal/route",
+          "service": "switch",
+          "method": "POST",
+          "scenario": "validation:switch-inactive-merchantId-",
+          "test": "SwitchValidationIT.missingValidAllowsInvalidDtoToReachService(String, Object)[14]"
+        },
+        {
+          "status": 200,
+          "path": "/api/internal/route",
+          "service": "switch",
+          "method": "POST",
+          "scenario": "validation:switch-inactive-mcc-null",
+          "test": "SwitchValidationIT.missingValidAllowsInvalidDtoToReachService(String, Object)[15]"
+        },
+        {
+          "status": 200,
+          "path": "/api/internal/route",
+          "service": "switch",
+          "method": "POST",
+          "scenario": "validation:switch-inactive-mcc-",
+          "test": "SwitchValidationIT.missingValidAllowsInvalidDtoToReachService(String, Object)[16]"
+        },
+        {
+          "status": 200,
+          "path": "/api/internal/route",
+          "service": "switch",
+          "method": "POST",
+          "scenario": "validation:switch-inactive-acquirerId-null",
+          "test": "SwitchValidationIT.missingValidAllowsInvalidDtoToReachService(String, Object)[17]"
+        },
+        {
+          "status": 200,
+          "path": "/api/internal/route",
+          "service": "switch",
+          "method": "POST",
+          "scenario": "validation:switch-inactive-acquirerId-",
+          "test": "SwitchValidationIT.missingValidAllowsInvalidDtoToReachService(String, Object)[18]"
+        },
+        {
+          "status": 200,
+          "path": "/api/internal/route",
+          "service": "switch",
+          "method": "POST",
+          "scenario": "validation:switch-inactive-issuerId-null",
+          "test": "SwitchValidationIT.missingValidAllowsInvalidDtoToReachService(String, Object)[19]"
+        },
+        {
+          "status": 200,
+          "path": "/api/internal/route",
+          "service": "switch",
+          "method": "POST",
+          "scenario": "validation:switch-inactive-issuerId-",
+          "test": "SwitchValidationIT.missingValidAllowsInvalidDtoToReachService(String, Object)[20]"
+        },
+        {
+          "status": 200,
+          "path": "/api/internal/route",
+          "service": "switch",
+          "method": "POST",
+          "scenario": "validation:switch-inactive-merchantId-11111111111111",
+          "test": "SwitchValidationIT.missingValidAllowsInvalidDtoToReachService(String, Object)[21]"
+        },
+        {
+          "status": 200,
+          "path": "/api/internal/route",
+          "service": "switch",
+          "method": "POST",
+          "scenario": "validation:switch-inactive-merchantId-1111111111111111",
+          "test": "SwitchValidationIT.missingValidAllowsInvalidDtoToReachService(String, Object)[22]"
+        },
+        {
+          "status": 200,
+          "path": "/api/internal/route",
+          "service": "switch",
+          "method": "POST",
+          "scenario": "validation:switch-inactive-mti-111",
+          "test": "SwitchValidationIT.missingValidAllowsInvalidDtoToReachService(String, Object)[23]"
+        },
+        {
+          "status": 200,
+          "path": "/api/internal/route",
+          "service": "switch",
+          "method": "POST",
+          "scenario": "validation:switch-inactive-mti-11111",
+          "test": "SwitchValidationIT.missingValidAllowsInvalidDtoToReachService(String, Object)[24]"
+        },
+        {
+          "status": 200,
+          "path": "/api/internal/route",
+          "service": "switch",
+          "method": "POST",
+          "scenario": "validation:switch-inactive-mcc-111",
+          "test": "SwitchValidationIT.missingValidAllowsInvalidDtoToReachService(String, Object)[25]"
+        },
+        {
+          "status": 200,
+          "path": "/api/internal/route",
+          "service": "switch",
+          "method": "POST",
+          "scenario": "validation:switch-inactive-mcc-11111",
+          "test": "SwitchValidationIT.missingValidAllowsInvalidDtoToReachService(String, Object)[26]"
+        },
+        {
+          "status": 200,
+          "path": "/api/internal/route",
+          "service": "switch",
+          "method": "POST",
+          "scenario": "validation:switch-inactive-processingCode-11111",
+          "test": "SwitchValidationIT.missingValidAllowsInvalidDtoToReachService(String, Object)[27]"
+        },
+        {
+          "status": 200,
+          "path": "/api/internal/route",
+          "service": "switch",
+          "method": "POST",
+          "scenario": "validation:switch-inactive-processingCode-1111111",
+          "test": "SwitchValidationIT.missingValidAllowsInvalidDtoToReachService(String, Object)[28]"
+        },
+        {
+          "status": 200,
+          "path": "/api/internal/route",
+          "service": "switch",
+          "method": "POST",
+          "scenario": "validation:switch-inactive-currencyCode-11",
+          "test": "SwitchValidationIT.missingValidAllowsInvalidDtoToReachService(String, Object)[29]"
+        },
+        {
+          "status": 200,
+          "path": "/api/internal/route",
+          "service": "switch",
+          "method": "POST",
+          "scenario": "validation:switch-inactive-currencyCode-1111",
+          "test": "SwitchValidationIT.missingValidAllowsInvalidDtoToReachService(String, Object)[30]"
+        },
+        {
+          "status": 200,
+          "path": "/api/internal/route",
+          "service": "switch",
+          "method": "POST",
+          "scenario": "validation:switch-inactive-stan-11111",
+          "test": "SwitchValidationIT.missingValidAllowsInvalidDtoToReachService(String, Object)[31]"
+        },
+        {
+          "status": 200,
+          "path": "/api/internal/route",
+          "service": "switch",
+          "method": "POST",
+          "scenario": "validation:switch-inactive-stan-1111111",
+          "test": "SwitchValidationIT.missingValidAllowsInvalidDtoToReachService(String, Object)[32]"
+        },
+        {
+          "status": 200,
+          "path": "/api/internal/route",
+          "service": "switch",
+          "method": "POST",
+          "scenario": "validation:switch-inactive-pan-111111111111111",
+          "test": "SwitchValidationIT.missingValidAllowsInvalidDtoToReachService(String, Object)[33]"
+        },
+        {
+          "status": 200,
+          "path": "/api/internal/route",
+          "service": "switch",
+          "method": "POST",
+          "scenario": "validation:switch-inactive-pan-11111111111111111",
+          "test": "SwitchValidationIT.missingValidAllowsInvalidDtoToReachService(String, Object)[34]"
+        },
+        {
+          "status": 200,
+          "path": "/api/internal/route",
+          "service": "switch",
+          "method": "POST",
+          "scenario": "validation:switch-inactive-terminalId-1111111",
+          "test": "SwitchValidationIT.missingValidAllowsInvalidDtoToReachService(String, Object)[35]"
+        },
+        {
+          "status": 200,
+          "path": "/api/internal/route",
+          "service": "switch",
+          "method": "POST",
+          "scenario": "validation:switch-inactive-terminalId-111111111",
+          "test": "SwitchValidationIT.missingValidAllowsInvalidDtoToReachService(String, Object)[36]"
+        },
+        {
+          "status": 200,
+          "path": "/api/internal/route",
+          "service": "switch",
+          "method": "POST",
+          "scenario": "validation:switch-inactive-amount-null",
+          "test": "SwitchValidationIT.missingValidAllowsInvalidDtoToReachService(String, Object)[37]"
+        },
+        {
+          "status": 200,
+          "path": "/api/internal/route",
+          "service": "switch",
+          "method": "POST",
+          "scenario": "validation:switch-inactive-amount--1",
+          "test": "SwitchValidationIT.missingValidAllowsInvalidDtoToReachService(String, Object)[38]"
+        },
+        {
+          "status": 200,
+          "path": "/api/internal/route",
+          "service": "switch",
+          "method": "POST",
+          "scenario": "validation:switch-inactive-transmissionDateTime-null",
+          "test": "SwitchValidationIT.missingValidAllowsInvalidDtoToReachService(String, Object)[39]"
+        }
+      ]
+    }
+  ],
+  "fixture_source_sha256": {
+    "services/api-tests/src/fixture/java/com/processing/apifixture/FaultFixtureLauncher.java": "f9bd2fd24442fe245096e6eb05b70b7110a9a2a0a1b38169b037691a5bea7b9a",
+    "services/api-tests/src/test/java/com/processing/api/HttpStatusContractsIT.java": "5bf09c6dd0f75dc0651fef2ee1e28823d6a2890445ba43f668141de8bf0f2392",
+    "services/api-tests/src/test/java/com/processing/api/ContentNegotiationIT.java": "ef7b762b70b5250d86ebcc1a21be7eae676e7d9e127976199aaefd2454bf5ade",
+    "services/api-tests/src/test/java/com/processing/api/BusinessDeclinePathsIT.java": "1616b88e497e06f40b972036399d721ea41054e439a179bb92ebe2326bd55ef8",
+    "services/api-tests/src/test/java/com/processing/api/ValidationContractsIT.java": "8fa2319eaee7f6b52d4fb6de59b8145d6e65446ec58644c89a06bfd80760007d",
+    "services/api-tests/src/test/java/com/processing/api/SwitchValidationIT.java": "34fa9693cbb503354b16c5d3f2b4f66171a6c0eef6f1fb2d6d1219f237505faf",
+    "services/api-tests/src/test/java/com/processing/api/InternalValidationTest.java": "6c90c6e24ff4941ab56480ff03519be44fb6d56f360b3d689753080f319c54d5",
+    "services/api-tests/src/test/resources/validation-cases.json": "cc52c084359d8b495daaf9adadb15a2fc1d250930827902a438b1615c76d47f1",
+    "services/api-tests/src/test/java/com/processing/api/support/StatusFixtures.java": "90a9e219ec07257afafeaeef2fda588df96242fc4f95036b543caeaa0f264bcf"
+  }
+}

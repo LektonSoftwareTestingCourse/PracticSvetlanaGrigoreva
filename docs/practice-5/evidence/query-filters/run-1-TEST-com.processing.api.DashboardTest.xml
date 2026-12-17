@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.2" name="com.processing.api.DashboardTest" time="0.602" tests="10" errors="0" skipped="0" failures="0">
+  <properties/>
+  <testcase name="statsInvariants" classname="com.processing.api.DashboardTest" time="0.179">
+    <system-out><![CDATA[Request method:	POST
+Request URI:	http://localhost:18088/api/internal/log
+Request method:	GET
+Request URI:	http://localhost:18080/api/dashboard/stats
+]]></system-out>
+  </testcase>
+  <testcase name="charts(String)[1]" classname="com.processing.api.DashboardTest" time="0.047">
+    <system-out><![CDATA[Request method:	GET
+Request URI:	http://localhost:18080/api/dashboard/charts?granularity=hour&from=2099-01-01T00%3A00%3A00Z&to=2099-01-02T00%3A00%3A00Z
+]]></system-out>
+  </testcase>
+  <testcase name="charts(String)[2]" classname="com.processing.api.DashboardTest" time="0.023">
+    <system-out><![CDATA[Request method:	GET
+Request URI:	http://localhost:18080/api/dashboard/charts?granularity=day&from=2099-01-01T00%3A00%3A00Z&to=2099-01-02T00%3A00%3A00Z
+]]></system-out>
+  </testcase>
+  <testcase name="recentBoundary(int)[1]" classname="com.processing.api.DashboardTest" time="0.046">
+    <system-out><![CDATA[Request method:	GET
+Request URI:	http://localhost:18080/api/dashboard/recent?limit=1
+]]></system-out>
+  </testcase>
+  <testcase name="recentBoundary(int)[2]" classname="com.processing.api.DashboardTest" time="0.055">
+    <system-out><![CDATA[Request method:	GET
+Request URI:	http://localhost:18080/api/dashboard/recent?limit=20
+]]></system-out>
+  </testcase>
+  <testcase name="recentBoundary(int)[3]" classname="com.processing.api.DashboardTest" time="0.05">
+    <system-out><![CDATA[Request method:	GET
+Request URI:	http://localhost:18080/api/dashboard/recent?limit=500
+]]></system-out>
+  </testcase>
+  <testcase name="invalidRecentLimit(int)[1]" classname="com.processing.api.DashboardTest" time="0.06">
+    <system-out><![CDATA[Request method:	GET
+Request URI:	http://localhost:18080/api/dashboard/recent?limit=0
+]]></system-out>
+  </testcase>
+  <testcase name="invalidRecentLimit(int)[2]" classname="com.processing.api.DashboardTest" time="0.046">
+    <system-out><![CDATA[Request method:	GET
+Request URI:	http://localhost:18080/api/dashboard/recent?limit=-1
+]]></system-out>
+  </testcase>
+  <testcase name="invalidRecentLimit(int)[3]" classname="com.processing.api.DashboardTest" time="0.037">
+    <system-out><![CDATA[Request method:	GET
+Request URI:	http://localhost:18080/api/dashboard/recent?limit=501
+]]></system-out>
+  </testcase>
+  <testcase name="invalidChartGranularity" classname="com.processing.api.DashboardTest" time="0.049">
+    <system-out><![CDATA[Request method:	GET
+Request URI:	http://localhost:18080/api/dashboard/charts?granularity=week
+]]></system-out>
+  </testcase>
+</testsuite>

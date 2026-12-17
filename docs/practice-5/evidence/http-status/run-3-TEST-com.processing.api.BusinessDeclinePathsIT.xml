@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.2" name="com.processing.api.BusinessDeclinePathsIT" time="8.413" tests="10" errors="0" skipped="0" failures="0">
+  <properties/>
+  <testcase name="unknownReasonForDeletedCardState" classname="com.processing.api.BusinessDeclinePathsIT" time="4.879">
+    <system-out><![CDATA[Request method:	POST
+Request URI:	http://localhost:18080/api/cards
+Request method:	PATCH
+Request URI:	http://localhost:18080/api/cards/4000008732756015
+Request method:	GET
+Request URI:	http://localhost:18081/api/cards/4000008732756015
+Request method:	GET
+Request URI:	http://localhost:18081/api/cards/4000008732756015
+HTTP_STATUS_EVIDENCE {"status":400,"path":"/api/internal/authorize","service":"authorization","method":"POST","scenario":"unknown-reason-deleted-card-state"}
+]]></system-out>
+  </testcase>
+  <testcase name="unavailableDependencyAtEachClientOperation(String)[1]" classname="com.processing.api.BusinessDeclinePathsIT" time="0.408">
+    <system-out><![CDATA[Request method:	POST
+Request URI:	http://localhost:18080/api/cards
+Request method:	PATCH
+Request URI:	http://localhost:18080/api/cards/4000001263398240
+Request method:	GET
+Request URI:	http://localhost:18081/api/cards/4000001263398240
+HTTP_STATUS_EVIDENCE {"status":503,"path":"/api/internal/authorize","service":"authorization","method":"POST","scenario":"service-unavailable-transport-at-getCard"}
+]]></system-out>
+  </testcase>
+  <testcase name="unavailableDependencyAtEachClientOperation(String)[2]" classname="com.processing.api.BusinessDeclinePathsIT" time="0.604">
+    <system-out><![CDATA[Request method:	POST
+Request URI:	http://localhost:18080/api/cards
+Request method:	PATCH
+Request URI:	http://localhost:18080/api/cards/4000001911342608
+Request method:	GET
+Request URI:	http://localhost:18081/api/cards/4000001911342608
+HTTP_STATUS_EVIDENCE {"status":503,"path":"/api/internal/authorize","service":"authorization","method":"POST","scenario":"service-unavailable-transport-at-reserve"}
+]]></system-out>
+  </testcase>
+  <testcase name="unavailableDependencyAtEachClientOperation(String)[3]" classname="com.processing.api.BusinessDeclinePathsIT" time="0.418">
+    <system-out><![CDATA[Request method:	POST
+Request URI:	http://localhost:18080/api/cards
+Request method:	PATCH
+Request URI:	http://localhost:18080/api/cards/4000008871128745
+Request method:	GET
+Request URI:	http://localhost:18081/api/cards/4000008871128745
+HTTP_STATUS_EVIDENCE {"status":503,"path":"/api/internal/rollback","service":"authorization","method":"POST","scenario":"service-unavailable-transport-at-rollback"}
+]]></system-out>
+  </testcase>
+  <testcase name="accumulatedDailyLimit" classname="com.processing.api.BusinessDeclinePathsIT" time="0.419">
+    <system-out><![CDATA[Request method:	POST
+Request URI:	http://localhost:18080/api/cards
+Request method:	PATCH
+Request URI:	http://localhost:18080/api/cards/4000001278024211
+Request method:	GET
+Request URI:	http://localhost:18081/api/cards/4000001278024211
+HTTP_STATUS_EVIDENCE {"status":400,"path":"/api/internal/authorize","service":"authorization","method":"POST","scenario":"cumulative-daily-limit"}
+]]></system-out>
+  </testcase>
+  <testcase name="unavailableDatabaseAfterRetry(String)[1]" classname="com.processing.api.BusinessDeclinePathsIT" time="0.304">
+    <system-out><![CDATA[Request method:	POST
+Request URI:	http://localhost:18080/api/cards
+Request method:	PATCH
+Request URI:	http://localhost:18080/api/cards/4000001633875299
+Request method:	GET
+Request URI:	http://localhost:18081/api/cards/4000001633875299
+HTTP_STATUS_EVIDENCE {"status":400,"path":"/api/internal/authorize","service":"authorization","method":"POST","scenario":"db-unavailable-after-retry-duplicate-key"}
+]]></system-out>
+  </testcase>
+  <testcase name="unavailableDatabaseAfterRetry(String)[2]" classname="com.processing.api.BusinessDeclinePathsIT" time="0.302">
+    <system-out><![CDATA[Request method:	POST
+Request URI:	http://localhost:18080/api/cards
+Request method:	PATCH
+Request URI:	http://localhost:18080/api/cards/4000007526355653
+Request method:	GET
+Request URI:	http://localhost:18081/api/cards/4000007526355653
+HTTP_STATUS_EVIDENCE {"status":400,"path":"/api/internal/authorize","service":"authorization","method":"POST","scenario":"db-unavailable-after-retry-constraint-violation"}
+]]></system-out>
+  </testcase>
+  <testcase name="unknownReasonAtEachClientOperation(String)[1]" classname="com.processing.api.BusinessDeclinePathsIT" time="0.354">
+    <system-out><![CDATA[Request method:	POST
+Request URI:	http://localhost:18080/api/cards
+Request method:	PATCH
+Request URI:	http://localhost:18080/api/cards/4000001919852939
+Request method:	GET
+Request URI:	http://localhost:18081/api/cards/4000001919852939
+HTTP_STATUS_EVIDENCE {"status":400,"path":"/api/internal/authorize","service":"authorization","method":"POST","scenario":"unknown-reason-at-getCard"}
+]]></system-out>
+  </testcase>
+  <testcase name="unknownReasonAtEachClientOperation(String)[2]" classname="com.processing.api.BusinessDeclinePathsIT" time="0.295">
+    <system-out><![CDATA[Request method:	POST
+Request URI:	http://localhost:18080/api/cards
+Request method:	PATCH
+Request URI:	http://localhost:18080/api/cards/4000002292331871
+Request method:	GET
+Request URI:	http://localhost:18081/api/cards/4000002292331871
+HTTP_STATUS_EVIDENCE {"status":400,"path":"/api/internal/authorize","service":"authorization","method":"POST","scenario":"unknown-reason-at-reserve"}
+]]></system-out>
+  </testcase>
+  <testcase name="unknownReasonAtEachClientOperation(String)[3]" classname="com.processing.api.BusinessDeclinePathsIT" time="0.297">
+    <system-out><![CDATA[Request method:	POST
+Request URI:	http://localhost:18080/api/cards
+Request method:	PATCH
+Request URI:	http://localhost:18080/api/cards/4000006534593651
+Request method:	GET
+Request URI:	http://localhost:18081/api/cards/4000006534593651
+HTTP_STATUS_EVIDENCE {"status":400,"path":"/api/internal/rollback","service":"authorization","method":"POST","scenario":"unknown-reason-at-rollback"}
+]]></system-out>
+  </testcase>
+</testsuite>

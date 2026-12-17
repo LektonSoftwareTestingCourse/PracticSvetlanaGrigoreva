@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.2" name="com.processing.api.SwitchValidationIT" time="2.937" tests="39" errors="0" skipped="0" failures="0">
+  <properties/>
+  <testcase name="missingValidAllowsInvalidDtoToReachService(String, Object)[1]" classname="com.processing.api.SwitchValidationIT" time="0.094">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":200,"path":"/api/internal/route","service":"switch","method":"POST","scenario":"validation:switch-inactive-mti-null"}
+]]></system-out>
+  </testcase>
+  <testcase name="missingValidAllowsInvalidDtoToReachService(String, Object)[2]" classname="com.processing.api.SwitchValidationIT" time="0.086">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":200,"path":"/api/internal/route","service":"switch","method":"POST","scenario":"validation:switch-inactive-mti-"}
+]]></system-out>
+  </testcase>
+  <testcase name="missingValidAllowsInvalidDtoToReachService(String, Object)[3]" classname="com.processing.api.SwitchValidationIT" time="0.077">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":200,"path":"/api/internal/route","service":"switch","method":"POST","scenario":"validation:switch-inactive-stan-null"}
+]]></system-out>
+  </testcase>
+  <testcase name="missingValidAllowsInvalidDtoToReachService(String, Object)[4]" classname="com.processing.api.SwitchValidationIT" time="0.058">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":200,"path":"/api/internal/route","service":"switch","method":"POST","scenario":"validation:switch-inactive-stan-"}
+]]></system-out>
+  </testcase>
+  <testcase name="missingValidAllowsInvalidDtoToReachService(String, Object)[5]" classname="com.processing.api.SwitchValidationIT" time="0.066">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":200,"path":"/api/internal/route","service":"switch","method":"POST","scenario":"validation:switch-inactive-pan-null"}
+]]></system-out>
+  </testcase>
+  <testcase name="missingValidAllowsInvalidDtoToReachService(String, Object)[6]" classname="com.processing.api.SwitchValidationIT" time="0.066">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":200,"path":"/api/internal/route","service":"switch","method":"POST","scenario":"validation:switch-inactive-pan-"}
+]]></system-out>
+  </testcase>
+  <testcase name="missingValidAllowsInvalidDtoToReachService(String, Object)[7]" classname="com.processing.api.SwitchValidationIT" time="0.076">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":200,"path":"/api/internal/route","service":"switch","method":"POST","scenario":"validation:switch-inactive-processingCode-null"}
+]]></system-out>
+  </testcase>
+  <testcase name="missingValidAllowsInvalidDtoToReachService(String, Object)[8]" classname="com.processing.api.SwitchValidationIT" time="0.118">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":200,"path":"/api/internal/route","service":"switch","method":"POST","scenario":"validation:switch-inactive-processingCode-"}
+]]></system-out>
+  </testcase>
+  <testcase name="missingValidAllowsInvalidDtoToReachService(String, Object)[9]" classname="com.processing.api.SwitchValidationIT" time="0.07">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":200,"path":"/api/internal/route","service":"switch","method":"POST","scenario":"validation:switch-inactive-currencyCode-null"}
+]]></system-out>
+  </testcase>
+  <testcase name="missingValidAllowsInvalidDtoToReachService(String, Object)[10]" classname="com.processing.api.SwitchValidationIT" time="0.068">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":200,"path":"/api/internal/route","service":"switch","method":"POST","scenario":"validation:switch-inactive-currencyCode-"}
+]]></system-out>
+  </testcase>
+  <testcase name="missingValidAllowsInvalidDtoToReachService(String, Object)[11]" classname="com.processing.api.SwitchValidationIT" time="0.066">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":200,"path":"/api/internal/route","service":"switch","method":"POST","scenario":"validation:switch-inactive-terminalId-null"}
+]]></system-out>
+  </testcase>
+  <testcase name="missingValidAllowsInvalidDtoToReachService(String, Object)[12]" classname="com.processing.api.SwitchValidationIT" time="0.087">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":200,"path":"/api/internal/route","service":"switch","method":"POST","scenario":"validation:switch-inactive-terminalId-"}
+]]></system-out>
+  </testcase>
+  <testcase name="missingValidAllowsInvalidDtoToReachService(String, Object)[13]" classname="com.processing.api.SwitchValidationIT" time="0.073">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":200,"path":"/api/internal/route","service":"switch","method":"POST","scenario":"validation:switch-inactive-merchantId-null"}
+]]></system-out>
+  </testcase>
+  <testcase name="missingValidAllowsInvalidDtoToReachService(String, Object)[14]" classname="com.processing.api.SwitchValidationIT" time="0.071">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":200,"path":"/api/internal/route","service":"switch","method":"POST","scenario":"validation:switch-inactive-merchantId-"}
+]]></system-out>
+  </testcase>
+  <testcase name="missingValidAllowsInvalidDtoToReachService(String, Object)[15]" classname="com.processing.api.SwitchValidationIT" time="0.065">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":200,"path":"/api/internal/route","service":"switch","method":"POST","scenario":"validation:switch-inactive-mcc-null"}
+]]></system-out>
+  </testcase>
+  <testcase name="missingValidAllowsInvalidDtoToReachService(String, Object)[16]" classname="com.processing.api.SwitchValidationIT" time="0.093">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":200,"path":"/api/internal/route","service":"switch","method":"POST","scenario":"validation:switch-inactive-mcc-"}
+]]></system-out>
+  </testcase>
+  <testcase name="missingValidAllowsInvalidDtoToReachService(String, Object)[17]" classname="com.processing.api.SwitchValidationIT" time="0.091">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":200,"path":"/api/internal/route","service":"switch","method":"POST","scenario":"validation:switch-inactive-acquirerId-null"}
+]]></system-out>
+  </testcase>
+  <testcase name="missingValidAllowsInvalidDtoToReachService(String, Object)[18]" classname="com.processing.api.SwitchValidationIT" time="0.114">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":200,"path":"/api/internal/route","service":"switch","method":"POST","scenario":"validation:switch-inactive-acquirerId-"}
+]]></system-out>
+  </testcase>
+  <testcase name="missingValidAllowsInvalidDtoToReachService(String, Object)[19]" classname="com.processing.api.SwitchValidationIT" time="0.056">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":200,"path":"/api/internal/route","service":"switch","method":"POST","scenario":"validation:switch-inactive-issuerId-null"}
+]]></system-out>
+  </testcase>
+  <testcase name="missingValidAllowsInvalidDtoToReachService(String, Object)[20]" classname="com.processing.api.SwitchValidationIT" time="0.061">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":200,"path":"/api/internal/route","service":"switch","method":"POST","scenario":"validation:switch-inactive-issuerId-"}
+]]></system-out>
+  </testcase>
+  <testcase name="missingValidAllowsInvalidDtoToReachService(String, Object)[21]" classname="com.processing.api.SwitchValidationIT" time="0.062">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":200,"path":"/api/internal/route","service":"switch","method":"POST","scenario":"validation:switch-inactive-merchantId-11111111111111"}
+]]></system-out>
+  </testcase>
+  <testcase name="missingValidAllowsInvalidDtoToReachService(String, Object)[22]" classname="com.processing.api.SwitchValidationIT" time="0.078">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":200,"path":"/api/internal/route","service":"switch","method":"POST","scenario":"validation:switch-inactive-merchantId-1111111111111111"}
+]]></system-out>
+  </testcase>
+  <testcase name="missingValidAllowsInvalidDtoToReachService(String, Object)[23]" classname="com.processing.api.SwitchValidationIT" time="0.084">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":200,"path":"/api/internal/route","service":"switch","method":"POST","scenario":"validation:switch-inactive-mti-111"}
+]]></system-out>
+  </testcase>
+  <testcase name="missingValidAllowsInvalidDtoToReachService(String, Object)[24]" classname="com.processing.api.SwitchValidationIT" time="0.063">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":200,"path":"/api/internal/route","service":"switch","method":"POST","scenario":"validation:switch-inactive-mti-11111"}
+]]></system-out>
+  </testcase>
+  <testcase name="missingValidAllowsInvalidDtoToReachService(String, Object)[25]" classname="com.processing.api.SwitchValidationIT" time="0.073">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":200,"path":"/api/internal/route","service":"switch","method":"POST","scenario":"validation:switch-inactive-mcc-111"}
+]]></system-out>
+  </testcase>
+  <testcase name="missingValidAllowsInvalidDtoToReachService(String, Object)[26]" classname="com.processing.api.SwitchValidationIT" time="0.072">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":200,"path":"/api/internal/route","service":"switch","method":"POST","scenario":"validation:switch-inactive-mcc-11111"}
+]]></system-out>
+  </testcase>
+  <testcase name="missingValidAllowsInvalidDtoToReachService(String, Object)[27]" classname="com.processing.api.SwitchValidationIT" time="0.072">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":200,"path":"/api/internal/route","service":"switch","method":"POST","scenario":"validation:switch-inactive-processingCode-11111"}
+]]></system-out>
+  </testcase>
+  <testcase name="missingValidAllowsInvalidDtoToReachService(String, Object)[28]" classname="com.processing.api.SwitchValidationIT" time="0.077">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":200,"path":"/api/internal/route","service":"switch","method":"POST","scenario":"validation:switch-inactive-processingCode-1111111"}
+]]></system-out>
+  </testcase>
+  <testcase name="missingValidAllowsInvalidDtoToReachService(String, Object)[29]" classname="com.processing.api.SwitchValidationIT" time="0.075">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":200,"path":"/api/internal/route","service":"switch","method":"POST","scenario":"validation:switch-inactive-currencyCode-11"}
+]]></system-out>
+  </testcase>
+  <testcase name="missingValidAllowsInvalidDtoToReachService(String, Object)[30]" classname="com.processing.api.SwitchValidationIT" time="0.068">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":200,"path":"/api/internal/route","service":"switch","method":"POST","scenario":"validation:switch-inactive-currencyCode-1111"}
+]]></system-out>
+  </testcase>
+  <testcase name="missingValidAllowsInvalidDtoToReachService(String, Object)[31]" classname="com.processing.api.SwitchValidationIT" time="0.094">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":200,"path":"/api/internal/route","service":"switch","method":"POST","scenario":"validation:switch-inactive-stan-11111"}
+]]></system-out>
+  </testcase>
+  <testcase name="missingValidAllowsInvalidDtoToReachService(String, Object)[32]" classname="com.processing.api.SwitchValidationIT" time="0.073">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":200,"path":"/api/internal/route","service":"switch","method":"POST","scenario":"validation:switch-inactive-stan-1111111"}
+]]></system-out>
+  </testcase>
+  <testcase name="missingValidAllowsInvalidDtoToReachService(String, Object)[33]" classname="com.processing.api.SwitchValidationIT" time="0.053">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":200,"path":"/api/internal/route","service":"switch","method":"POST","scenario":"validation:switch-inactive-pan-111111111111111"}
+]]></system-out>
+  </testcase>
+  <testcase name="missingValidAllowsInvalidDtoToReachService(String, Object)[34]" classname="com.processing.api.SwitchValidationIT" time="0.059">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":200,"path":"/api/internal/route","service":"switch","method":"POST","scenario":"validation:switch-inactive-pan-11111111111111111"}
+]]></system-out>
+  </testcase>
+  <testcase name="missingValidAllowsInvalidDtoToReachService(String, Object)[35]" classname="com.processing.api.SwitchValidationIT" time="0.054">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":200,"path":"/api/internal/route","service":"switch","method":"POST","scenario":"validation:switch-inactive-terminalId-1111111"}
+]]></system-out>
+  </testcase>
+  <testcase name="missingValidAllowsInvalidDtoToReachService(String, Object)[36]" classname="com.processing.api.SwitchValidationIT" time="0.064">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":200,"path":"/api/internal/route","service":"switch","method":"POST","scenario":"validation:switch-inactive-terminalId-111111111"}
+]]></system-out>
+  </testcase>
+  <testcase name="missingValidAllowsInvalidDtoToReachService(String, Object)[37]" classname="com.processing.api.SwitchValidationIT" time="0.082">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":200,"path":"/api/internal/route","service":"switch","method":"POST","scenario":"validation:switch-inactive-amount-null"}
+]]></system-out>
+  </testcase>
+  <testcase name="missingValidAllowsInvalidDtoToReachService(String, Object)[38]" classname="com.processing.api.SwitchValidationIT" time="0.066">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":200,"path":"/api/internal/route","service":"switch","method":"POST","scenario":"validation:switch-inactive-amount--1"}
+]]></system-out>
+  </testcase>
+  <testcase name="missingValidAllowsInvalidDtoToReachService(String, Object)[39]" classname="com.processing.api.SwitchValidationIT" time="0.071">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":200,"path":"/api/internal/route","service":"switch","method":"POST","scenario":"validation:switch-inactive-transmissionDateTime-null"}
+]]></system-out>
+  </testcase>
+</testsuite>

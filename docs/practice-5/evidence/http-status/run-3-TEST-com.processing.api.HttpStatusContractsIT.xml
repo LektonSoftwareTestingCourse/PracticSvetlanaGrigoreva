@@ -1,0 +1,606 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.2" name="com.processing.api.HttpStatusContractsIT" time="10.294" tests="148" errors="0" skipped="0" failures="0">
+  <properties/>
+  <testcase name="unsupportedRequestMediaTypeIs415(String, String)[1]" classname="com.processing.api.HttpStatusContractsIT" time="0.038">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":415,"path":"/api/internal/authorize","service":"authorization","method":"POST","scenario":"unsupported-request-media-type"}
+]]></system-out>
+  </testcase>
+  <testcase name="unsupportedRequestMediaTypeIs415(String, String)[2]" classname="com.processing.api.HttpStatusContractsIT" time="0.027">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":415,"path":"/api/internal/rollback","service":"authorization","method":"POST","scenario":"unsupported-request-media-type"}
+]]></system-out>
+  </testcase>
+  <testcase name="unsupportedRequestMediaTypeIs415(String, String)[3]" classname="com.processing.api.HttpStatusContractsIT" time="0.032">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":415,"path":"/api/internal/route","service":"switch","method":"POST","scenario":"unsupported-request-media-type"}
+]]></system-out>
+  </testcase>
+  <testcase name="terminalDependencyConnectionFailure(String, String)[1]" classname="com.processing.api.HttpStatusContractsIT" time="0.088">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":503,"path":"/api/simulator/terminal/run","service":"terminal-simulator","method":"POST","scenario":"dependency-connection-failure"}
+]]></system-out>
+  </testcase>
+  <testcase name="terminalDependencyConnectionFailure(String, String)[2]" classname="com.processing.api.HttpStatusContractsIT" time="0.074">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":503,"path":"/api/simulator/terminal/start-continuous","service":"terminal-simulator","method":"POST","scenario":"dependency-connection-failure"}
+]]></system-out>
+  </testcase>
+  <testcase name="invalidMetricTagIs400" classname="com.processing.api.HttpStatusContractsIT" time="0.095">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":400,"path":"/actuator/metrics/{requiredMetricName}","service":"gateway","method":"GET","scenario":"invalid-tag-syntax"}
+]]></system-out>
+  </testcase>
+  <testcase name="unexpectedExceptionUsesRealHandler(String, String, String, String, String)[1]" classname="com.processing.api.HttpStatusContractsIT" time="0.082">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":500,"path":"/api/cards","service":"card-management","method":"POST","scenario":"unexpected-application-exception"}
+]]></system-out>
+  </testcase>
+  <testcase name="unexpectedExceptionUsesRealHandler(String, String, String, String, String)[2]" classname="com.processing.api.HttpStatusContractsIT" time="0.074">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":500,"path":"/api/cards","service":"card-management","method":"GET","scenario":"unexpected-application-exception"}
+]]></system-out>
+  </testcase>
+  <testcase name="unexpectedExceptionUsesRealHandler(String, String, String, String, String)[3]" classname="com.processing.api.HttpStatusContractsIT" time="0.106">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":500,"path":"/api/cards/{pan}","service":"card-management","method":"GET","scenario":"unexpected-application-exception"}
+]]></system-out>
+  </testcase>
+  <testcase name="unexpectedExceptionUsesRealHandler(String, String, String, String, String)[4]" classname="com.processing.api.HttpStatusContractsIT" time="0.096">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":500,"path":"/api/cards/{pan}","service":"card-management","method":"PATCH","scenario":"unexpected-application-exception"}
+]]></system-out>
+  </testcase>
+  <testcase name="unexpectedExceptionUsesRealHandler(String, String, String, String, String)[5]" classname="com.processing.api.HttpStatusContractsIT" time="0.07">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":500,"path":"/api/cards/{pan}","service":"card-management","method":"DELETE","scenario":"unexpected-application-exception"}
+]]></system-out>
+  </testcase>
+  <testcase name="unexpectedExceptionUsesRealHandler(String, String, String, String, String)[6]" classname="com.processing.api.HttpStatusContractsIT" time="0.072">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":500,"path":"/api/cards/{pan}/reserve","service":"card-management","method":"POST","scenario":"unexpected-application-exception"}
+]]></system-out>
+  </testcase>
+  <testcase name="unexpectedExceptionUsesRealHandler(String, String, String, String, String)[7]" classname="com.processing.api.HttpStatusContractsIT" time="0.059">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":500,"path":"/api/cards/{pan}/rollback","service":"card-management","method":"POST","scenario":"unexpected-application-exception"}
+]]></system-out>
+  </testcase>
+  <testcase name="unexpectedExceptionUsesRealHandler(String, String, String, String, String)[8]" classname="com.processing.api.HttpStatusContractsIT" time="0.079">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":500,"path":"/api/cards/bulk-update","service":"card-management","method":"POST","scenario":"unexpected-application-exception"}
+]]></system-out>
+  </testcase>
+  <testcase name="unexpectedExceptionUsesRealHandler(String, String, String, String, String)[9]" classname="com.processing.api.HttpStatusContractsIT" time="0.07">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":500,"path":"/api/cards/generate","service":"card-management","method":"POST","scenario":"unexpected-application-exception"}
+]]></system-out>
+  </testcase>
+  <testcase name="unexpectedExceptionUsesRealHandler(String, String, String, String, String)[10]" classname="com.processing.api.HttpStatusContractsIT" time="0.078">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":500,"path":"/api/bins","service":"card-management","method":"GET","scenario":"unexpected-application-exception"}
+]]></system-out>
+  </testcase>
+  <testcase name="unexpectedExceptionUsesRealHandler(String, String, String, String, String)[11]" classname="com.processing.api.HttpStatusContractsIT" time="0.064">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":500,"path":"/api/bins/{bin}","service":"card-management","method":"GET","scenario":"unexpected-application-exception"}
+]]></system-out>
+  </testcase>
+  <testcase name="unexpectedExceptionUsesRealHandler(String, String, String, String, String)[12]" classname="com.processing.api.HttpStatusContractsIT" time="0.069">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":500,"path":"/api/bins","service":"card-management","method":"POST","scenario":"unexpected-application-exception"}
+]]></system-out>
+  </testcase>
+  <testcase name="unexpectedExceptionUsesRealHandler(String, String, String, String, String)[13]" classname="com.processing.api.HttpStatusContractsIT" time="0.07">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":500,"path":"/api/bins/{bin}","service":"card-management","method":"DELETE","scenario":"unexpected-application-exception"}
+]]></system-out>
+  </testcase>
+  <testcase name="unexpectedExceptionUsesRealHandler(String, String, String, String, String)[14]" classname="com.processing.api.HttpStatusContractsIT" time="0.065">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":500,"path":"/health","service":"card-management","method":"GET","scenario":"unexpected-application-exception"}
+]]></system-out>
+  </testcase>
+  <testcase name="unexpectedExceptionUsesRealHandler(String, String, String, String, String)[15]" classname="com.processing.api.HttpStatusContractsIT" time="0.09">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":500,"path":"/api/internal/log","service":"transaction-logger","method":"POST","scenario":"unexpected-application-exception"}
+]]></system-out>
+  </testcase>
+  <testcase name="unexpectedExceptionUsesRealHandler(String, String, String, String, String)[16]" classname="com.processing.api.HttpStatusContractsIT" time="0.083">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":500,"path":"/api/transactions/search","service":"transaction-logger","method":"GET","scenario":"unexpected-application-exception"}
+]]></system-out>
+  </testcase>
+  <testcase name="unexpectedExceptionUsesRealHandler(String, String, String, String, String)[17]" classname="com.processing.api.HttpStatusContractsIT" time="0.082">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":500,"path":"/api/transactions/export","service":"transaction-logger","method":"GET","scenario":"unexpected-application-exception"}
+]]></system-out>
+  </testcase>
+  <testcase name="unexpectedExceptionUsesRealHandler(String, String, String, String, String)[18]" classname="com.processing.api.HttpStatusContractsIT" time="0.098">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":500,"path":"/api/dashboard/stats","service":"transaction-logger","method":"GET","scenario":"unexpected-application-exception"}
+]]></system-out>
+  </testcase>
+  <testcase name="unexpectedExceptionUsesRealHandler(String, String, String, String, String)[19]" classname="com.processing.api.HttpStatusContractsIT" time="0.071">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":500,"path":"/api/dashboard/recent","service":"transaction-logger","method":"GET","scenario":"unexpected-application-exception"}
+]]></system-out>
+  </testcase>
+  <testcase name="unexpectedExceptionUsesRealHandler(String, String, String, String, String)[20]" classname="com.processing.api.HttpStatusContractsIT" time="0.053">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":500,"path":"/api/dashboard/charts","service":"transaction-logger","method":"GET","scenario":"unexpected-application-exception"}
+]]></system-out>
+  </testcase>
+  <testcase name="unexpectedExceptionUsesRealHandler(String, String, String, String, String)[21]" classname="com.processing.api.HttpStatusContractsIT" time="0.057">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":500,"path":"/health","service":"transaction-logger","method":"GET","scenario":"unexpected-application-exception"}
+]]></system-out>
+  </testcase>
+  <testcase name="unexpectedExceptionUsesRealHandler(String, String, String, String, String)[22]" classname="com.processing.api.HttpStatusContractsIT" time="0.086">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":500,"path":"/api/internal/authorize","service":"authorization","method":"POST","scenario":"unexpected-application-exception"}
+]]></system-out>
+  </testcase>
+  <testcase name="unexpectedExceptionUsesRealHandler(String, String, String, String, String)[23]" classname="com.processing.api.HttpStatusContractsIT" time="0.088">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":500,"path":"/api/internal/rollback","service":"authorization","method":"POST","scenario":"unexpected-application-exception"}
+]]></system-out>
+  </testcase>
+  <testcase name="unexpectedExceptionUsesRealHandler(String, String, String, String, String)[24]" classname="com.processing.api.HttpStatusContractsIT" time="0.083">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":500,"path":"/health","service":"authorization","method":"GET","scenario":"unexpected-application-exception"}
+]]></system-out>
+  </testcase>
+  <testcase name="unexpectedExceptionUsesRealHandler(String, String, String, String, String)[25]" classname="com.processing.api.HttpStatusContractsIT" time="0.104">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":500,"path":"/api/internal/route","service":"switch","method":"POST","scenario":"unexpected-application-exception"}
+]]></system-out>
+  </testcase>
+  <testcase name="unexpectedExceptionUsesRealHandler(String, String, String, String, String)[26]" classname="com.processing.api.HttpStatusContractsIT" time="0.089">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":500,"path":"/health","service":"switch","method":"GET","scenario":"unexpected-application-exception"}
+]]></system-out>
+  </testcase>
+  <testcase name="unexpectedExceptionUsesRealHandler(String, String, String, String, String)[27]" classname="com.processing.api.HttpStatusContractsIT" time="0.091">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":500,"path":"/api/simulator/merchant/run","service":"merchant-acquirer","method":"POST","scenario":"unexpected-application-exception"}
+]]></system-out>
+  </testcase>
+  <testcase name="unexpectedExceptionUsesRealHandler(String, String, String, String, String)[28]" classname="com.processing.api.HttpStatusContractsIT" time="0.08">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":500,"path":"/api/simulator/merchant/fee","service":"merchant-acquirer","method":"POST","scenario":"unexpected-application-exception"}
+]]></system-out>
+  </testcase>
+  <testcase name="unexpectedExceptionUsesRealHandler(String, String, String, String, String)[29]" classname="com.processing.api.HttpStatusContractsIT" time="0.08">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":500,"path":"/api/simulator/merchants","service":"merchant-acquirer","method":"GET","scenario":"unexpected-application-exception"}
+]]></system-out>
+  </testcase>
+  <testcase name="unexpectedExceptionUsesRealHandler(String, String, String, String, String)[30]" classname="com.processing.api.HttpStatusContractsIT" time="0.078">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":500,"path":"/health","service":"merchant-acquirer","method":"GET","scenario":"unexpected-application-exception"}
+]]></system-out>
+  </testcase>
+  <testcase name="unexpectedExceptionUsesRealHandler(String, String, String, String, String)[31]" classname="com.processing.api.HttpStatusContractsIT" time="0.081">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":500,"path":"/api/simulator/terminal/run","service":"terminal-simulator","method":"POST","scenario":"unexpected-application-exception"}
+]]></system-out>
+  </testcase>
+  <testcase name="unexpectedExceptionUsesRealHandler(String, String, String, String, String)[32]" classname="com.processing.api.HttpStatusContractsIT" time="0.074">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":500,"path":"/api/simulator/terminal/start-continuous","service":"terminal-simulator","method":"POST","scenario":"unexpected-application-exception"}
+]]></system-out>
+  </testcase>
+  <testcase name="unexpectedExceptionUsesRealHandler(String, String, String, String, String)[33]" classname="com.processing.api.HttpStatusContractsIT" time="0.064">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":500,"path":"/api/simulator/terminal/stop","service":"terminal-simulator","method":"POST","scenario":"unexpected-application-exception"}
+]]></system-out>
+  </testcase>
+  <testcase name="unexpectedExceptionUsesRealHandler(String, String, String, String, String)[34]" classname="com.processing.api.HttpStatusContractsIT" time="0.073">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":500,"path":"/health","service":"gateway","method":"GET","scenario":"unexpected-application-exception"}
+]]></system-out>
+  </testcase>
+  <testcase name="merchantUpstreamFailureIs502" classname="com.processing.api.HttpStatusContractsIT" time="0.074">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":502,"path":"/api/simulator/merchant/run","service":"merchant-acquirer","method":"POST","scenario":"external-dependency-failure"}
+]]></system-out>
+  </testcase>
+  <testcase name="gatewayPreservesSimulator502(String, String, String, String, String)[1]" classname="com.processing.api.HttpStatusContractsIT" time="0.121">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":502,"path":"/api/simulator/terminal/run","service":"gateway","method":"POST","scenario":"real-simulator-dependency-failure-forwarded"}
+]]></system-out>
+  </testcase>
+  <testcase name="gatewayPreservesSimulator502(String, String, String, String, String)[2]" classname="com.processing.api.HttpStatusContractsIT" time="0.083">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":502,"path":"/api/simulator/terminal/start-continuous","service":"gateway","method":"POST","scenario":"real-simulator-dependency-failure-forwarded"}
+]]></system-out>
+  </testcase>
+  <testcase name="gatewayPreservesSimulator502(String, String, String, String, String)[3]" classname="com.processing.api.HttpStatusContractsIT" time="0.073">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":502,"path":"/api/simulator/merchant/run","service":"gateway","method":"POST","scenario":"real-simulator-dependency-failure-forwarded"}
+]]></system-out>
+  </testcase>
+  <testcase name="openApiDuringGatewayShutdown(String)[1]" classname="com.processing.api.HttpStatusContractsIT" time="0.074">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":503,"path":"/switch-docs","service":"gateway","method":"GET","scenario":"gateway-graceful-shutdown"}
+]]></system-out>
+  </testcase>
+  <testcase name="openApiDuringGatewayShutdown(String)[2]" classname="com.processing.api.HttpStatusContractsIT" time="0.066">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":503,"path":"/logger-docs","service":"gateway","method":"GET","scenario":"gateway-graceful-shutdown"}
+]]></system-out>
+  </testcase>
+  <testcase name="openApiDuringGatewayShutdown(String)[3]" classname="com.processing.api.HttpStatusContractsIT" time="0.071">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":503,"path":"/terminal-docs","service":"gateway","method":"GET","scenario":"gateway-graceful-shutdown"}
+]]></system-out>
+  </testcase>
+  <testcase name="openApiDuringGatewayShutdown(String)[4]" classname="com.processing.api.HttpStatusContractsIT" time="0.07">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":503,"path":"/merchant-docs","service":"gateway","method":"GET","scenario":"gateway-graceful-shutdown"}
+]]></system-out>
+  </testcase>
+  <testcase name="openApiDuringGatewayShutdown(String)[5]" classname="com.processing.api.HttpStatusContractsIT" time="0.078">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":503,"path":"/cards-docs","service":"gateway","method":"GET","scenario":"gateway-graceful-shutdown"}
+]]></system-out>
+  </testcase>
+  <testcase name="gatewayPreservesProduction500(String, String, String, String)[1]" classname="com.processing.api.HttpStatusContractsIT" time="0.098">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":500,"path":"/api/transactions","service":"gateway","method":"POST","scenario":"real-downstream-controller-500-forwarded"}
+]]></system-out>
+  </testcase>
+  <testcase name="gatewayPreservesProduction500(String, String, String, String)[2]" classname="com.processing.api.HttpStatusContractsIT" time="0.096">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":500,"path":"/api/cards","service":"gateway","method":"POST","scenario":"real-downstream-controller-500-forwarded"}
+]]></system-out>
+  </testcase>
+  <testcase name="gatewayPreservesProduction500(String, String, String, String)[3]" classname="com.processing.api.HttpStatusContractsIT" time="0.088">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":500,"path":"/api/cards","service":"gateway","method":"GET","scenario":"real-downstream-controller-500-forwarded"}
+]]></system-out>
+  </testcase>
+  <testcase name="gatewayPreservesProduction500(String, String, String, String)[4]" classname="com.processing.api.HttpStatusContractsIT" time="0.106">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":500,"path":"/api/cards/{pan}","service":"gateway","method":"GET","scenario":"real-downstream-controller-500-forwarded"}
+]]></system-out>
+  </testcase>
+  <testcase name="gatewayPreservesProduction500(String, String, String, String)[5]" classname="com.processing.api.HttpStatusContractsIT" time="0.122">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":500,"path":"/api/cards/{pan}","service":"gateway","method":"PATCH","scenario":"real-downstream-controller-500-forwarded"}
+]]></system-out>
+  </testcase>
+  <testcase name="gatewayPreservesProduction500(String, String, String, String)[6]" classname="com.processing.api.HttpStatusContractsIT" time="0.1">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":500,"path":"/api/cards/{pan}","service":"gateway","method":"DELETE","scenario":"real-downstream-controller-500-forwarded"}
+]]></system-out>
+  </testcase>
+  <testcase name="gatewayPreservesProduction500(String, String, String, String)[7]" classname="com.processing.api.HttpStatusContractsIT" time="0.102">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":500,"path":"/api/cards/{pan}/reserve","service":"gateway","method":"POST","scenario":"real-downstream-controller-500-forwarded"}
+]]></system-out>
+  </testcase>
+  <testcase name="gatewayPreservesProduction500(String, String, String, String)[8]" classname="com.processing.api.HttpStatusContractsIT" time="0.092">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":500,"path":"/api/cards/{pan}/rollback","service":"gateway","method":"POST","scenario":"real-downstream-controller-500-forwarded"}
+]]></system-out>
+  </testcase>
+  <testcase name="gatewayPreservesProduction500(String, String, String, String)[9]" classname="com.processing.api.HttpStatusContractsIT" time="0.083">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":500,"path":"/api/cards/bulk-update","service":"gateway","method":"POST","scenario":"real-downstream-controller-500-forwarded"}
+]]></system-out>
+  </testcase>
+  <testcase name="gatewayPreservesProduction500(String, String, String, String)[10]" classname="com.processing.api.HttpStatusContractsIT" time="0.071">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":500,"path":"/api/cards/generate","service":"gateway","method":"POST","scenario":"real-downstream-controller-500-forwarded"}
+]]></system-out>
+  </testcase>
+  <testcase name="gatewayPreservesProduction500(String, String, String, String)[11]" classname="com.processing.api.HttpStatusContractsIT" time="0.07">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":500,"path":"/api/transactions/search","service":"gateway","method":"GET","scenario":"real-downstream-controller-500-forwarded"}
+]]></system-out>
+  </testcase>
+  <testcase name="gatewayPreservesProduction500(String, String, String, String)[12]" classname="com.processing.api.HttpStatusContractsIT" time="0.075">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":500,"path":"/api/transactions/export","service":"gateway","method":"GET","scenario":"real-downstream-controller-500-forwarded"}
+]]></system-out>
+  </testcase>
+  <testcase name="gatewayPreservesProduction500(String, String, String, String)[13]" classname="com.processing.api.HttpStatusContractsIT" time="0.09">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":500,"path":"/api/dashboard/stats","service":"gateway","method":"GET","scenario":"real-downstream-controller-500-forwarded"}
+]]></system-out>
+  </testcase>
+  <testcase name="gatewayPreservesProduction500(String, String, String, String)[14]" classname="com.processing.api.HttpStatusContractsIT" time="0.1">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":500,"path":"/api/dashboard/recent","service":"gateway","method":"GET","scenario":"real-downstream-controller-500-forwarded"}
+]]></system-out>
+  </testcase>
+  <testcase name="gatewayPreservesProduction500(String, String, String, String)[15]" classname="com.processing.api.HttpStatusContractsIT" time="0.112">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":500,"path":"/api/dashboard/charts","service":"gateway","method":"GET","scenario":"real-downstream-controller-500-forwarded"}
+]]></system-out>
+  </testcase>
+  <testcase name="gatewayPreservesProduction500(String, String, String, String)[16]" classname="com.processing.api.HttpStatusContractsIT" time="0.127">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":500,"path":"/api/simulator/terminal/run","service":"gateway","method":"POST","scenario":"real-downstream-controller-500-forwarded"}
+]]></system-out>
+  </testcase>
+  <testcase name="gatewayPreservesProduction500(String, String, String, String)[17]" classname="com.processing.api.HttpStatusContractsIT" time="0.067">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":500,"path":"/api/simulator/terminal/start-continuous","service":"gateway","method":"POST","scenario":"real-downstream-controller-500-forwarded"}
+]]></system-out>
+  </testcase>
+  <testcase name="gatewayPreservesProduction500(String, String, String, String)[18]" classname="com.processing.api.HttpStatusContractsIT" time="0.065">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":500,"path":"/api/simulator/terminal/stop","service":"gateway","method":"POST","scenario":"real-downstream-controller-500-forwarded"}
+]]></system-out>
+  </testcase>
+  <testcase name="gatewayPreservesProduction500(String, String, String, String)[19]" classname="com.processing.api.HttpStatusContractsIT" time="0.078">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":500,"path":"/api/simulator/merchant/run","service":"gateway","method":"POST","scenario":"real-downstream-controller-500-forwarded"}
+]]></system-out>
+  </testcase>
+  <testcase name="gatewayPreservesProduction500(String, String, String, String)[20]" classname="com.processing.api.HttpStatusContractsIT" time="0.096">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":500,"path":"/api/simulator/merchant/fee","service":"gateway","method":"POST","scenario":"real-downstream-controller-500-forwarded"}
+]]></system-out>
+  </testcase>
+  <testcase name="gatewayPreservesTerminalRejection(String, String, int)[1]" classname="com.processing.api.HttpStatusContractsIT" time="0.089">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":404,"path":"/api/simulator/terminal/run","service":"gateway","method":"POST","scenario":"real-terminal-rejection-forwarded"}
+]]></system-out>
+  </testcase>
+  <testcase name="gatewayPreservesTerminalRejection(String, String, int)[2]" classname="com.processing.api.HttpStatusContractsIT" time="0.075">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":404,"path":"/api/simulator/terminal/start-continuous","service":"gateway","method":"POST","scenario":"real-terminal-rejection-forwarded"}
+]]></system-out>
+  </testcase>
+  <testcase name="gatewayPreservesTerminalRejection(String, String, int)[3]" classname="com.processing.api.HttpStatusContractsIT" time="0.096">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":413,"path":"/api/simulator/terminal/run","service":"gateway","method":"POST","scenario":"real-terminal-rejection-forwarded"}
+]]></system-out>
+  </testcase>
+  <testcase name="gatewayPreservesTerminalRejection(String, String, int)[4]" classname="com.processing.api.HttpStatusContractsIT" time="0.072">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":413,"path":"/api/simulator/terminal/start-continuous","service":"gateway","method":"POST","scenario":"real-terminal-rejection-forwarded"}
+]]></system-out>
+  </testcase>
+  <testcase name="gatewayPreservesTerminalRejection(String, String, int)[5]" classname="com.processing.api.HttpStatusContractsIT" time="0.086">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":422,"path":"/api/simulator/terminal/run","service":"gateway","method":"POST","scenario":"real-terminal-rejection-forwarded"}
+]]></system-out>
+  </testcase>
+  <testcase name="binLookupNotFound" classname="com.processing.api.HttpStatusContractsIT" time="0.013">
+    <system-out><![CDATA[Request method:	GET
+Request URI:	http://localhost:18096/api/bin/999999
+HTTP_STATUS_EVIDENCE {"status":404,"path":"/api/bin/{bin}","service":"bin-lookup","method":"GET","scenario":"unknown-bin"}
+]]></system-out>
+  </testcase>
+  <testcase name="databaseAccessFailureIs503(String, String, String)[1]" classname="com.processing.api.HttpStatusContractsIT" time="0.098">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":503,"path":"/api/internal/log","service":"transaction-logger","method":"POST","scenario":"data-access-failure-at-repository-boundary"}
+]]></system-out>
+  </testcase>
+  <testcase name="databaseAccessFailureIs503(String, String, String)[2]" classname="com.processing.api.HttpStatusContractsIT" time="0.119">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":503,"path":"/api/transactions/search","service":"transaction-logger","method":"GET","scenario":"data-access-failure-at-repository-boundary"}
+]]></system-out>
+  </testcase>
+  <testcase name="databaseAccessFailureIs503(String, String, String)[3]" classname="com.processing.api.HttpStatusContractsIT" time="0.089">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":503,"path":"/api/transactions/export","service":"transaction-logger","method":"GET","scenario":"data-access-failure-at-repository-boundary"}
+]]></system-out>
+  </testcase>
+  <testcase name="databaseAccessFailureIs503(String, String, String)[4]" classname="com.processing.api.HttpStatusContractsIT" time="0.083">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":503,"path":"/api/dashboard/stats","service":"transaction-logger","method":"GET","scenario":"data-access-failure-at-repository-boundary"}
+]]></system-out>
+  </testcase>
+  <testcase name="databaseAccessFailureIs503(String, String, String)[5]" classname="com.processing.api.HttpStatusContractsIT" time="0.087">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":503,"path":"/api/dashboard/recent","service":"transaction-logger","method":"GET","scenario":"data-access-failure-at-repository-boundary"}
+]]></system-out>
+  </testcase>
+  <testcase name="databaseAccessFailureIs503(String, String, String)[6]" classname="com.processing.api.HttpStatusContractsIT" time="0.067">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":503,"path":"/api/dashboard/charts","service":"transaction-logger","method":"GET","scenario":"data-access-failure-at-repository-boundary"}
+]]></system-out>
+  </testcase>
+  <testcase name="databaseAccessFailureIs503(String, String, String)[7]" classname="com.processing.api.HttpStatusContractsIT" time="0.061">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":503,"path":"/health","service":"transaction-logger","method":"GET","scenario":"data-access-failure-at-repository-boundary"}
+]]></system-out>
+  </testcase>
+  <testcase name="binLookupInvalidQueryType" classname="com.processing.api.HttpStatusContractsIT" time="0.034">
+    <system-out><![CDATA[Request method:	GET
+Request URI:	http://localhost:18096/api/bin/400000?delay=NOT_AN_INTEGER
+HTTP_STATUS_EVIDENCE {"status":400,"path":"/api/bin/{bin}","service":"bin-lookup","method":"GET","scenario":"query-parameter-binding"}
+]]></system-out>
+  </testcase>
+  <testcase name="unavailableOpenApiCurrentlyUsesDefault500(String)[1]" classname="com.processing.api.HttpStatusContractsIT" time="0.04">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":500,"path":"/switch-docs","service":"gateway","method":"GET","scenario":"docs-route-without-service-metadata"}
+]]></system-out>
+  </testcase>
+  <testcase name="unavailableOpenApiCurrentlyUsesDefault500(String)[2]" classname="com.processing.api.HttpStatusContractsIT" time="0.037">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":500,"path":"/logger-docs","service":"gateway","method":"GET","scenario":"docs-route-without-service-metadata"}
+]]></system-out>
+  </testcase>
+  <testcase name="unavailableOpenApiCurrentlyUsesDefault500(String)[3]" classname="com.processing.api.HttpStatusContractsIT" time="0.034">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":500,"path":"/terminal-docs","service":"gateway","method":"GET","scenario":"docs-route-without-service-metadata"}
+]]></system-out>
+  </testcase>
+  <testcase name="unavailableOpenApiCurrentlyUsesDefault500(String)[4]" classname="com.processing.api.HttpStatusContractsIT" time="0.035">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":500,"path":"/merchant-docs","service":"gateway","method":"GET","scenario":"docs-route-without-service-metadata"}
+]]></system-out>
+  </testcase>
+  <testcase name="unavailableOpenApiCurrentlyUsesDefault500(String)[5]" classname="com.processing.api.HttpStatusContractsIT" time="0.029">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":500,"path":"/cards-docs","service":"gateway","method":"GET","scenario":"docs-route-without-service-metadata"}
+]]></system-out>
+  </testcase>
+  <testcase name="invalidBinIssuerBodyIs400" classname="com.processing.api.HttpStatusContractsIT" time="0.054">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":400,"path":"/api/bins","service":"card-management","method":"POST","scenario":"bin-field-validation"}
+]]></system-out>
+  </testcase>
+  <testcase name="terminalWithoutUsableCards" classname="com.processing.api.HttpStatusContractsIT" time="0.072">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":422,"path":"/api/simulator/terminal/run","service":"terminal-simulator","method":"POST","scenario":"no-usable-cards"}
+]]></system-out>
+  </testcase>
+  <testcase name="gatewayCannotConnectToDependency(String, String, String, String)[1]" classname="com.processing.api.HttpStatusContractsIT" time="0.048">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":503,"path":"/api/transactions","service":"gateway","method":"POST","scenario":"actual-upstream-connection-refused"}
+]]></system-out>
+  </testcase>
+  <testcase name="gatewayCannotConnectToDependency(String, String, String, String)[2]" classname="com.processing.api.HttpStatusContractsIT" time="0.049">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":503,"path":"/api/cards","service":"gateway","method":"POST","scenario":"actual-upstream-connection-refused"}
+]]></system-out>
+  </testcase>
+  <testcase name="gatewayCannotConnectToDependency(String, String, String, String)[3]" classname="com.processing.api.HttpStatusContractsIT" time="0.06">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":503,"path":"/api/cards","service":"gateway","method":"GET","scenario":"actual-upstream-connection-refused"}
+]]></system-out>
+  </testcase>
+  <testcase name="gatewayCannotConnectToDependency(String, String, String, String)[4]" classname="com.processing.api.HttpStatusContractsIT" time="0.043">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":503,"path":"/api/cards/{pan}","service":"gateway","method":"GET","scenario":"actual-upstream-connection-refused"}
+]]></system-out>
+  </testcase>
+  <testcase name="gatewayCannotConnectToDependency(String, String, String, String)[5]" classname="com.processing.api.HttpStatusContractsIT" time="0.108">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":503,"path":"/api/cards/{pan}","service":"gateway","method":"PATCH","scenario":"actual-upstream-connection-refused"}
+]]></system-out>
+  </testcase>
+  <testcase name="gatewayCannotConnectToDependency(String, String, String, String)[6]" classname="com.processing.api.HttpStatusContractsIT" time="0.066">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":503,"path":"/api/cards/{pan}","service":"gateway","method":"DELETE","scenario":"actual-upstream-connection-refused"}
+]]></system-out>
+  </testcase>
+  <testcase name="gatewayCannotConnectToDependency(String, String, String, String)[7]" classname="com.processing.api.HttpStatusContractsIT" time="0.044">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":503,"path":"/api/cards/{pan}/reserve","service":"gateway","method":"POST","scenario":"actual-upstream-connection-refused"}
+]]></system-out>
+  </testcase>
+  <testcase name="gatewayCannotConnectToDependency(String, String, String, String)[8]" classname="com.processing.api.HttpStatusContractsIT" time="0.039">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":503,"path":"/api/cards/{pan}/rollback","service":"gateway","method":"POST","scenario":"actual-upstream-connection-refused"}
+]]></system-out>
+  </testcase>
+  <testcase name="gatewayCannotConnectToDependency(String, String, String, String)[9]" classname="com.processing.api.HttpStatusContractsIT" time="0.038">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":503,"path":"/api/cards/bulk-update","service":"gateway","method":"POST","scenario":"actual-upstream-connection-refused"}
+]]></system-out>
+  </testcase>
+  <testcase name="gatewayCannotConnectToDependency(String, String, String, String)[10]" classname="com.processing.api.HttpStatusContractsIT" time="0.036">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":503,"path":"/api/cards/generate","service":"gateway","method":"POST","scenario":"actual-upstream-connection-refused"}
+]]></system-out>
+  </testcase>
+  <testcase name="gatewayCannotConnectToDependency(String, String, String, String)[11]" classname="com.processing.api.HttpStatusContractsIT" time="0.033">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":503,"path":"/api/transactions/search","service":"gateway","method":"GET","scenario":"actual-upstream-connection-refused"}
+]]></system-out>
+  </testcase>
+  <testcase name="gatewayCannotConnectToDependency(String, String, String, String)[12]" classname="com.processing.api.HttpStatusContractsIT" time="0.036">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":503,"path":"/api/transactions/export","service":"gateway","method":"GET","scenario":"actual-upstream-connection-refused"}
+]]></system-out>
+  </testcase>
+  <testcase name="gatewayCannotConnectToDependency(String, String, String, String)[13]" classname="com.processing.api.HttpStatusContractsIT" time="0.042">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":503,"path":"/api/dashboard/stats","service":"gateway","method":"GET","scenario":"actual-upstream-connection-refused"}
+]]></system-out>
+  </testcase>
+  <testcase name="gatewayCannotConnectToDependency(String, String, String, String)[14]" classname="com.processing.api.HttpStatusContractsIT" time="0.051">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":503,"path":"/api/dashboard/recent","service":"gateway","method":"GET","scenario":"actual-upstream-connection-refused"}
+]]></system-out>
+  </testcase>
+  <testcase name="gatewayCannotConnectToDependency(String, String, String, String)[15]" classname="com.processing.api.HttpStatusContractsIT" time="0.048">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":503,"path":"/api/dashboard/charts","service":"gateway","method":"GET","scenario":"actual-upstream-connection-refused"}
+]]></system-out>
+  </testcase>
+  <testcase name="gatewayCannotConnectToDependency(String, String, String, String)[16]" classname="com.processing.api.HttpStatusContractsIT" time="0.046">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":503,"path":"/api/simulator/terminal/run","service":"gateway","method":"POST","scenario":"actual-upstream-connection-refused"}
+]]></system-out>
+  </testcase>
+  <testcase name="gatewayCannotConnectToDependency(String, String, String, String)[17]" classname="com.processing.api.HttpStatusContractsIT" time="0.043">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":503,"path":"/api/simulator/terminal/start-continuous","service":"gateway","method":"POST","scenario":"actual-upstream-connection-refused"}
+]]></system-out>
+  </testcase>
+  <testcase name="gatewayCannotConnectToDependency(String, String, String, String)[18]" classname="com.processing.api.HttpStatusContractsIT" time="0.12">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":503,"path":"/api/simulator/terminal/stop","service":"gateway","method":"POST","scenario":"actual-upstream-connection-refused"}
+]]></system-out>
+  </testcase>
+  <testcase name="gatewayCannotConnectToDependency(String, String, String, String)[19]" classname="com.processing.api.HttpStatusContractsIT" time="0.055">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":503,"path":"/api/simulator/merchant/run","service":"gateway","method":"POST","scenario":"actual-upstream-connection-refused"}
+]]></system-out>
+  </testcase>
+  <testcase name="gatewayCannotConnectToDependency(String, String, String, String)[20]" classname="com.processing.api.HttpStatusContractsIT" time="0.048">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":503,"path":"/api/simulator/merchant/fee","service":"gateway","method":"POST","scenario":"actual-upstream-connection-refused"}
+]]></system-out>
+  </testcase>
+  <testcase name="unhealthyIndicatorIs503(String)[1]" classname="com.processing.api.HttpStatusContractsIT" time="0.058">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":503,"path":"/actuator/health","service":"gateway","method":"GET","scenario":"controlled-health-indicator-threshold"}
+]]></system-out>
+  </testcase>
+  <testcase name="unhealthyIndicatorIs503(String)[2]" classname="com.processing.api.HttpStatusContractsIT" time="0.031">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":503,"path":"/actuator/health/{*path}","service":"gateway","method":"GET","scenario":"controlled-health-indicator-threshold"}
+]]></system-out>
+  </testcase>
+  <testcase name="unsupportedResponseMediaTypeIs406(String)[1]" classname="com.processing.api.HttpStatusContractsIT" time="0.097">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":406,"path":"/health","service":"gateway","method":"GET","scenario":"unsupported-response-media-type"}
+]]></system-out>
+  </testcase>
+  <testcase name="unsupportedResponseMediaTypeIs406(String)[2]" classname="com.processing.api.HttpStatusContractsIT" time="0.031">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":406,"path":"/v3/api-docs","service":"gateway","method":"GET","scenario":"unsupported-response-media-type"}
+]]></system-out>
+  </testcase>
+  <testcase name="unsupportedResponseMediaTypeIs406(String)[3]" classname="com.processing.api.HttpStatusContractsIT" time="0.025">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":406,"path":"/v3/api-docs.yaml","service":"gateway","method":"GET","scenario":"unsupported-response-media-type"}
+]]></system-out>
+  </testcase>
+  <testcase name="unsupportedResponseMediaTypeIs406(String)[4]" classname="com.processing.api.HttpStatusContractsIT" time="0.021">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":406,"path":"/v3/api-docs/swagger-config","service":"gateway","method":"GET","scenario":"unsupported-response-media-type"}
+]]></system-out>
+  </testcase>
+  <testcase name="unsupportedResponseMediaTypeIs406(String)[5]" classname="com.processing.api.HttpStatusContractsIT" time="0.025">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":406,"path":"/actuator","service":"gateway","method":"GET","scenario":"unsupported-response-media-type"}
+]]></system-out>
+  </testcase>
+  <testcase name="unsupportedResponseMediaTypeIs406(String)[6]" classname="com.processing.api.HttpStatusContractsIT" time="0.02">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":406,"path":"/actuator/health","service":"gateway","method":"GET","scenario":"unsupported-response-media-type"}
+]]></system-out>
+  </testcase>
+  <testcase name="unsupportedResponseMediaTypeIs406(String)[7]" classname="com.processing.api.HttpStatusContractsIT" time="0.029">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":406,"path":"/actuator/health/{*path}","service":"gateway","method":"GET","scenario":"unsupported-response-media-type"}
+]]></system-out>
+  </testcase>
+  <testcase name="unsupportedResponseMediaTypeIs406(String)[8]" classname="com.processing.api.HttpStatusContractsIT" time="0.027">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":406,"path":"/actuator/info","service":"gateway","method":"GET","scenario":"unsupported-response-media-type"}
+]]></system-out>
+  </testcase>
+  <testcase name="unsupportedResponseMediaTypeIs406(String)[9]" classname="com.processing.api.HttpStatusContractsIT" time="0.026">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":406,"path":"/actuator/metrics","service":"gateway","method":"GET","scenario":"unsupported-response-media-type"}
+]]></system-out>
+  </testcase>
+  <testcase name="unsupportedResponseMediaTypeIs406(String)[10]" classname="com.processing.api.HttpStatusContractsIT" time="0.022">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":406,"path":"/actuator/metrics/{requiredMetricName}","service":"gateway","method":"GET","scenario":"unsupported-response-media-type"}
+]]></system-out>
+  </testcase>
+  <testcase name="unsupportedResponseMediaTypeIs406(String)[11]" classname="com.processing.api.HttpStatusContractsIT" time="0.02">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":406,"path":"/actuator/prometheus","service":"gateway","method":"GET","scenario":"unsupported-response-media-type"}
+]]></system-out>
+  </testcase>
+  <testcase name="authorizationHealthDegradedIs503" classname="com.processing.api.HttpStatusContractsIT" time="0.043">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":503,"path":"/health","service":"authorization","method":"GET","scenario":"health-dependency-connection-refused"}
+]]></system-out>
+  </testcase>
+  <testcase name="binLookupArtificialFailure" classname="com.processing.api.HttpStatusContractsIT" time="0.016">
+    <system-out><![CDATA[Request method:	GET
+Request URI:	http://localhost:18096/api/bin/400000?fail=true
+HTTP_STATUS_EVIDENCE {"status":500,"path":"/api/bin/{bin}","service":"bin-lookup","method":"GET","scenario":"documented-fail-query-parameter"}
+]]></system-out>
+  </testcase>
+  <testcase name="generateUnknownBinIs404" classname="com.processing.api.HttpStatusContractsIT" time="0.346">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":404,"path":"/api/cards/generate","service":"card-management","method":"POST","scenario":"unknown-bin-on-generation"}
+]]></system-out>
+  </testcase>
+  <testcase name="malformedInternalSwitchJsonIs400" classname="com.processing.api.HttpStatusContractsIT" time="0.032">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":400,"path":"/api/internal/route","service":"switch","method":"POST","scenario":"malformed-json-before-service"}
+]]></system-out>
+  </testcase>
+  <testcase name="missingManagementItemIs404(String)[1]" classname="com.processing.api.HttpStatusContractsIT" time="0.009">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":404,"path":"/actuator/health/{*path}","service":"gateway","method":"GET","scenario":"unknown-management-item"}
+]]></system-out>
+  </testcase>
+  <testcase name="missingManagementItemIs404(String)[2]" classname="com.processing.api.HttpStatusContractsIT" time="0.011">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":404,"path":"/actuator/metrics/{requiredMetricName}","service":"gateway","method":"GET","scenario":"unknown-management-item"}
+]]></system-out>
+  </testcase>
+  <testcase name="terminalPreservesDependencyClientStatus(String, String, int)[1]" classname="com.processing.api.HttpStatusContractsIT" time="0.057">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":404,"path":"/api/simulator/terminal/run","service":"terminal-simulator","method":"POST","scenario":"dependency-http-client-status"}
+]]></system-out>
+  </testcase>
+  <testcase name="terminalPreservesDependencyClientStatus(String, String, int)[2]" classname="com.processing.api.HttpStatusContractsIT" time="0.05">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":404,"path":"/api/simulator/terminal/start-continuous","service":"terminal-simulator","method":"POST","scenario":"dependency-http-client-status"}
+]]></system-out>
+  </testcase>
+  <testcase name="terminalPreservesDependencyClientStatus(String, String, int)[3]" classname="com.processing.api.HttpStatusContractsIT" time="0.058">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":413,"path":"/api/simulator/terminal/run","service":"terminal-simulator","method":"POST","scenario":"dependency-http-client-status"}
+]]></system-out>
+  </testcase>
+  <testcase name="terminalPreservesDependencyClientStatus(String, String, int)[4]" classname="com.processing.api.HttpStatusContractsIT" time="0.058">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":413,"path":"/api/simulator/terminal/start-continuous","service":"terminal-simulator","method":"POST","scenario":"dependency-http-client-status"}
+]]></system-out>
+  </testcase>
+  <testcase name="gatewayPreservesLogger503(String)[1]" classname="com.processing.api.HttpStatusContractsIT" time="0.079">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":503,"path":"/api/transactions/search","service":"gateway","method":"GET","scenario":"real-logger-data-access-response-forwarded"}
+]]></system-out>
+  </testcase>
+  <testcase name="gatewayPreservesLogger503(String)[2]" classname="com.processing.api.HttpStatusContractsIT" time="0.08">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":503,"path":"/api/transactions/export","service":"gateway","method":"GET","scenario":"real-logger-data-access-response-forwarded"}
+]]></system-out>
+  </testcase>
+  <testcase name="gatewayPreservesLogger503(String)[3]" classname="com.processing.api.HttpStatusContractsIT" time="0.11">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":503,"path":"/api/dashboard/stats","service":"gateway","method":"GET","scenario":"real-logger-data-access-response-forwarded"}
+]]></system-out>
+  </testcase>
+  <testcase name="gatewayPreservesLogger503(String)[4]" classname="com.processing.api.HttpStatusContractsIT" time="0.135">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":503,"path":"/api/dashboard/recent","service":"gateway","method":"GET","scenario":"real-logger-data-access-response-forwarded"}
+]]></system-out>
+  </testcase>
+  <testcase name="gatewayPreservesLogger503(String)[5]" classname="com.processing.api.HttpStatusContractsIT" time="0.082">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":503,"path":"/api/dashboard/charts","service":"gateway","method":"GET","scenario":"real-logger-data-access-response-forwarded"}
+]]></system-out>
+  </testcase>
+  <testcase name="authorizationLimitRepositoryFailure" classname="com.processing.api.HttpStatusContractsIT" time="0.195">
+    <system-out><![CDATA[Request method:	POST
+Request URI:	http://localhost:18080/api/cards
+Request method:	PATCH
+Request URI:	http://localhost:18080/api/cards/4000004468987486
+HTTP_STATUS_EVIDENCE {"status":400,"path":"/api/internal/authorize","service":"authorization","method":"POST","scenario":"actual-limit-repository-catch-branch"}
+]]></system-out>
+  </testcase>
+  <testcase name="gatewayPreservesSwitchUnsupportedContentType" classname="com.processing.api.HttpStatusContractsIT" time="0.047">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":415,"path":"/api/transactions","service":"gateway","method":"POST","scenario":"real-switch-unsupported-content-type-forwarded"}
+]]></system-out>
+  </testcase>
+  <testcase name="gatewayHealthDegraded" classname="com.processing.api.HttpStatusContractsIT" time="0.052">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":503,"path":"/health","service":"gateway","method":"GET","scenario":"dependency-health-connection-refused"}
+]]></system-out>
+  </testcase>
+  <testcase name="terminalDependencyProtocolFailure(String, String)[1]" classname="com.processing.api.HttpStatusContractsIT" time="0.049">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":502,"path":"/api/simulator/terminal/run","service":"terminal-simulator","method":"POST","scenario":"dependency-protocol-failure"}
+]]></system-out>
+  </testcase>
+  <testcase name="terminalDependencyProtocolFailure(String, String)[2]" classname="com.processing.api.HttpStatusContractsIT" time="0.045">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":502,"path":"/api/simulator/terminal/start-continuous","service":"terminal-simulator","method":"POST","scenario":"dependency-protocol-failure"}
+]]></system-out>
+  </testcase>
+  <testcase name="malformedUpstreamOpenApiIs502(String)[1]" classname="com.processing.api.HttpStatusContractsIT" time="0.061">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":502,"path":"/switch-docs","service":"gateway","method":"GET","scenario":"malformed-upstream-openapi"}
+]]></system-out>
+  </testcase>
+  <testcase name="malformedUpstreamOpenApiIs502(String)[2]" classname="com.processing.api.HttpStatusContractsIT" time="0.023">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":502,"path":"/logger-docs","service":"gateway","method":"GET","scenario":"malformed-upstream-openapi"}
+]]></system-out>
+  </testcase>
+  <testcase name="malformedUpstreamOpenApiIs502(String)[3]" classname="com.processing.api.HttpStatusContractsIT" time="0.022">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":502,"path":"/terminal-docs","service":"gateway","method":"GET","scenario":"malformed-upstream-openapi"}
+]]></system-out>
+  </testcase>
+  <testcase name="malformedUpstreamOpenApiIs502(String)[4]" classname="com.processing.api.HttpStatusContractsIT" time="0.023">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":502,"path":"/merchant-docs","service":"gateway","method":"GET","scenario":"malformed-upstream-openapi"}
+]]></system-out>
+  </testcase>
+  <testcase name="malformedUpstreamOpenApiIs502(String)[5]" classname="com.processing.api.HttpStatusContractsIT" time="0.032">
+    <system-out><![CDATA[HTTP_STATUS_EVIDENCE {"status":502,"path":"/cards-docs","service":"gateway","method":"GET","scenario":"malformed-upstream-openapi"}
+]]></system-out>
+  </testcase>
+</testsuite>

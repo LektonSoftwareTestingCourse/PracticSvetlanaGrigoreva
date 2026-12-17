@@ -1,0 +1,296 @@
+{
+  "scope": "Пути достижения исходов AuthServiceImpl.authorize/rollback: состояние карты, данные запроса, ошибки CMS, лимиты и оба обработчика retry.",
+  "source_sha256": {
+    "services/authorization/src/main/java/com/processing/authorization/services/AuthServiceImpl.java": "a48c0d2771b08804c8f18188eb497aa0190a11510fb68f14804c4df35f53e4c4",
+    "services/authorization/src/main/java/com/processing/authorization/client/CardManagementClientImpl.java": "17ecaff94a64a8cf056f513073f510137c550ef1bf2c42f280007f108584ef64",
+    "services/authorization/src/main/java/com/processing/authorization/constants/DeclineOutcome.java": "f75b868f7cb0aa3108f018b12790a7a4d1fee9dda31a78743315b5ed33fc5737",
+    "services/authorization/src/main/java/com/processing/authorization/controller/AuthControllerImpl.java": "a26edafd510063241ba873ca3fd08185c2b19b2c493eabc4987b85f706f05986",
+    "services/common/src/main/java/com/processing/common/dto/authorization/RollbackResponse.java": "779d376c25904ed78d04e7b737c200e128df9ceca16e1e4e9d5ef2b592159de2"
+  },
+  "baseline_evidence": "evidence/verification.json",
+  "additional_evidence": "evidence/http-status/observed-statuses.json",
+  "outcomes": [
+    {
+      "reason": "CARD_NOT_FOUND",
+      "code": "14",
+      "paths": [
+        {
+          "trigger": "Нет карты в CMS",
+          "test": "AuthorizationTest.missingCard"
+        },
+        {
+          "trigger": "CMS GET 400/404",
+          "test": "AuthorizationFailuresTest.cardLookupFailures"
+        },
+        {
+          "trigger": "CMS reserve 400/404",
+          "test": "AuthorizationFailuresTest.reservationFailures"
+        }
+      ]
+    },
+    {
+      "reason": "CARD_BLOCKED",
+      "code": "05",
+      "paths": [
+        {
+          "trigger": "Статус BLOCKED",
+          "test": "AuthorizationTest.businessDeclines"
+        },
+        {
+          "trigger": "CMS GET 402",
+          "test": "AuthorizationFailuresTest.cardLookupFailures"
+        }
+      ]
+    },
+    {
+      "reason": "CARD_INACTIVE",
+      "code": "05",
+      "paths": [
+        {
+          "trigger": "Статус INACTIVE",
+          "test": "AuthorizationTest.businessDeclines"
+        }
+      ]
+    },
+    {
+      "reason": "CARD_EXPIRED",
+      "code": "54",
+      "paths": [
+        {
+          "trigger": "Статус EXPIRED",
+          "test": "AuthorizationTest.businessDeclines"
+        },
+        {
+          "trigger": "ACTIVE, но дата запроса после срока карты",
+          "test": "AuthorizationTest.expiredByRequestDate"
+        }
+      ]
+    },
+    {
+      "reason": "INSUFFICIENT_FUNDS",
+      "code": "51",
+      "paths": [
+        {
+          "trigger": "Сумма выше баланса",
+          "test": "AuthorizationTest.businessDeclines"
+        },
+        {
+          "trigger": "CMS reserve 402",
+          "test": "AuthorizationFailuresTest.reservationFailures"
+        }
+      ]
+    },
+    {
+      "reason": "EXCEEDS_AMOUNT_LIMIT",
+      "code": "61",
+      "paths": [
+        {
+          "trigger": "Сумма одной операции выше дневного лимита",
+          "test": "AuthorizationTest.businessDeclines"
+        },
+        {
+          "trigger": "Накопленный месячный лимит в разные дни",
+          "test": "AuthorizationTest.monthlyCumulativeLimit"
+        },
+        {
+          "trigger": "Накопленный дневной лимит в один день",
+          "test": "BusinessDeclinePathsIT.accumulatedDailyLimit"
+        }
+      ]
+    },
+    {
+      "reason": "SERVICE_UNAVAILABLE",
+      "code": "96",
+      "paths": [
+        {
+          "trigger": "CMS GET 500/503 и другой неуспешный HTTP-код",
+          "test": "AuthorizationFailuresTest.cardLookupFailures"
+        },
+        {
+          "trigger": "CMS reserve 500/503",
+          "test": "AuthorizationFailuresTest.reservationFailures"
+        },
+        {
+          "trigger": "CMS rollback 500/503",
+          "test": "AuthorizationFailuresTest.rollbackFailures"
+        },
+        {
+          "trigger": "ResourceAccessException при getCard/reserve/rollback",
+          "test": "BusinessDeclinePathsIT.unavailableDependencyAtEachClientOperation"
+        }
+      ]
+    },
+    {
+      "reason": "RESERVATION_FAILED",
+      "code": "96",
+      "paths": [
+        {
+          "trigger": "CMS reserve 409",
+          "test": "AuthorizationFailuresTest.reservationFailures"
+        }
+      ]
+    },
+    {
+      "reason": "TRANSACTION_NOT_FOUND",
+      "code": "14",
+      "paths": [
+        {
+          "trigger": "Резервация с RRN отсутствует",
+          "test": "AuthorizationTest.rollbackMissingReservation"
+        },
+        {
+          "trigger": "CMS rollback 400/404",
+          "test": "AuthorizationFailuresTest.rollbackFailures"
+        }
+      ]
+    },
+    {
+      "reason": "ALREADY_ROLLED_BACK",
+      "code": "05",
+      "paths": [
+        {
+          "trigger": "Повтор после успешного возврата",
+          "test": "AuthorizationTest.rollbackAndNoDelayedDebit"
+        },
+        {
+          "trigger": "CMS rollback 409",
+          "test": "AuthorizationFailuresTest.rollbackFailures"
+        }
+      ]
+    },
+    {
+      "reason": "ROLLBACK_FAILED",
+      "code": "96",
+      "paths": [
+        {
+          "trigger": "CMS rollback 418",
+          "test": "AuthorizationFailuresTest.rollbackFailures"
+        }
+      ]
+    },
+    {
+      "reason": "DB_UNAVAILABLE",
+      "code": "96",
+      "paths": [
+        {
+          "trigger": "Сбой первой попытки upsertLimitUsage",
+          "test": "HttpStatusContractsIT.authorizationLimitRepositoryFailure"
+        },
+        {
+          "trigger": "DuplicateKeyException, затем DataAccessException при повторе; matchedCalls=2",
+          "test": "BusinessDeclinePathsIT.unavailableDatabaseAfterRetry"
+        },
+        {
+          "trigger": "ConstraintViolationException, затем DataAccessException при повторе; matchedCalls=2",
+          "test": "BusinessDeclinePathsIT.unavailableDatabaseAfterRetry"
+        }
+      ]
+    },
+    {
+      "reason": "UNKNOWN_REASON",
+      "code": "05",
+      "paths": [
+        {
+          "trigger": "Ошибка разбора JSON CMS",
+          "test": "AuthorizationFailuresTest.unknownReason"
+        },
+        {
+          "trigger": "null в статусе карты",
+          "test": "AuthorizationFailuresTest.unknownReason"
+        },
+        {
+          "trigger": "Статус DELETED: default ветвь switch",
+          "test": "BusinessDeclinePathsIT.unknownReasonForDeletedCardState"
+        },
+        {
+          "trigger": "Непредвиденное исключение при getCard/reserve/rollback",
+          "test": "BusinessDeclinePathsIT.unknownReasonAtEachClientOperation"
+        }
+      ]
+    }
+  ],
+  "new_path_observations": [
+    {
+      "status": 400,
+      "path": "/api/internal/authorize",
+      "service": "authorization",
+      "method": "POST",
+      "scenario": "unknown-reason-deleted-card-state",
+      "test": "BusinessDeclinePathsIT.unknownReasonForDeletedCardState"
+    },
+    {
+      "status": 503,
+      "path": "/api/internal/authorize",
+      "service": "authorization",
+      "method": "POST",
+      "scenario": "service-unavailable-transport-at-getCard",
+      "test": "BusinessDeclinePathsIT.unavailableDependencyAtEachClientOperation(String)[1]"
+    },
+    {
+      "status": 503,
+      "path": "/api/internal/authorize",
+      "service": "authorization",
+      "method": "POST",
+      "scenario": "service-unavailable-transport-at-reserve",
+      "test": "BusinessDeclinePathsIT.unavailableDependencyAtEachClientOperation(String)[2]"
+    },
+    {
+      "status": 503,
+      "path": "/api/internal/rollback",
+      "service": "authorization",
+      "method": "POST",
+      "scenario": "service-unavailable-transport-at-rollback",
+      "test": "BusinessDeclinePathsIT.unavailableDependencyAtEachClientOperation(String)[3]"
+    },
+    {
+      "status": 400,
+      "path": "/api/internal/authorize",
+      "service": "authorization",
+      "method": "POST",
+      "scenario": "cumulative-daily-limit",
+      "test": "BusinessDeclinePathsIT.accumulatedDailyLimit"
+    },
+    {
+      "status": 400,
+      "path": "/api/internal/authorize",
+      "service": "authorization",
+      "method": "POST",
+      "scenario": "db-unavailable-after-retry-duplicate-key",
+      "test": "BusinessDeclinePathsIT.unavailableDatabaseAfterRetry(String)[1]"
+    },
+    {
+      "status": 400,
+      "path": "/api/internal/authorize",
+      "service": "authorization",
+      "method": "POST",
+      "scenario": "db-unavailable-after-retry-constraint-violation",
+      "test": "BusinessDeclinePathsIT.unavailableDatabaseAfterRetry(String)[2]"
+    },
+    {
+      "status": 400,
+      "path": "/api/internal/authorize",
+      "service": "authorization",
+      "method": "POST",
+      "scenario": "unknown-reason-at-getCard",
+      "test": "BusinessDeclinePathsIT.unknownReasonAtEachClientOperation(String)[1]"
+    },
+    {
+      "status": 400,
+      "path": "/api/internal/authorize",
+      "service": "authorization",
+      "method": "POST",
+      "scenario": "unknown-reason-at-reserve",
+      "test": "BusinessDeclinePathsIT.unknownReasonAtEachClientOperation(String)[2]"
+    },
+    {
+      "status": 400,
+      "path": "/api/internal/rollback",
+      "service": "authorization",
+      "method": "POST",
+      "scenario": "unknown-reason-at-rollback",
+      "test": "BusinessDeclinePathsIT.unknownReasonAtEachClientOperation(String)[3]"
+    }
+  ],
+  "uncovered_paths": [],
+  "notes": "В каждом сценарии responseCode и declineReason проверяются совместно. Тестовая последовательность исключений действует только на выбранный метод зависимости отдельной JVM; сервисный алгоритм и HTTP-контроллер исходные. Для отказа rollback дополнительно проверяется сохранение RRN из запроса; состояние карты читается через API."
+}
